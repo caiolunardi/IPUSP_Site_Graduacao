@@ -16,8 +16,8 @@ Proposta de reorganização e atualização do conteúdo da seção de Graduaç�
 
 | Etapa | Entrega | Situação |
 | --- | --- | --- |
-| 1 | Inventário comparativo de páginas, assuntos, links, lacunas e duplicidades | A iniciar |
-| 2 | Mapa de navegação e definição dos destinos das páginas atuais | A iniciar |
+| 1 | [Inventário comparativo](planejamento/INVENTARIO_COMPARATIVO.md) e [registro de referências](planejamento/REFERENCIAS_LEGADAS.md) | Proposta concluída; em revisão |
+| 2 | [Mapa de navegação e destinos de migração](planejamento/MAPA_DE_NAVEGACAO.md) | Proposta concluída; em revisão |
 | 3 | Padrão editorial e página-modelo | A iniciar |
 | 4 | Textos sobre o curso e ingresso | A iniciar |
 | 5 | Textos sobre vida acadêmica e serviços | A iniciar |
@@ -47,4 +47,4 @@ As referências de trabalho e as observações que não constituem conteúdo par
 
 ## Próximo passo
 
-Concluir o inventário comparativo e apresentar a proposta de navegação para validação antes de iniciar a redação definitiva.
+Validar as etapas 1 e 2, especialmente o mapa de navegação e as decisões da seção 6, antes de iniciar a etapa 3. Nenhum texto foi aprovado para publicação ainda.
