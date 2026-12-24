@@ -23,7 +23,7 @@
 | AUD-05 | Condicionado | C03 informa o recorte de AAC do PPP 47012/47013; A06/O02 remetem à matriz, O04 distingue AEX de AAC. CG confirma regras e transições; sem números conflitantes. |
 | AUD-06 | Condicionado | C03 explicita as três coortes: 47011 até 2021, 47012 de 2022 a 2026, 47013 a partir de 2027; prevalece vínculo no Júpiter. Confirmar a coorte intermediária e exceções. |
 | AUD-07 | Condicionado | A06 apresenta as janelas de abertura citadas no Júpiter, C02 remete ao procedimento. CG e CoC ratificam regras por matriz e janela efetiva do formulário. |
-| AUD-08 | Corrigido | S04 reescrito: perguntas respondidas antes de remeter. Confirmar a orientação local sobre ouvinte (FAQ anterior). |
+| AUD-08 | Corrigido | S04 reescrito: perguntas respondidas antes de remeter. Orientação local sobre ausência de matrícula como ouvinte confirmada em 24/12/2026. |
 | AUD-09 | Corrigido | A05 distingue fim voluntário, causas administrativas e matrícula condicionada à CG. Resumo conferido nos arts. 75, 76 e 80 do Regimento Geral consolidado. |
 | AUD-10 | Condicionado | A04 explicita limite de dois anos mais um justificado, com link da Res. 4811/2000, e canal pretendido. Validar marca definitiva T no histórico, hipóteses e formulários. |
 | AUD-11 | Corrigido após validação | Em 24/12/2026, o responsável confirmou a reativação após trancamento total por e-mail até uma semana antes da primeira interação do semestre de retorno. A05 e S04 refletem a regra; eventual substituição pelo sistema de chamados depende de implantação. |
@@ -57,7 +57,7 @@
 
 | Identificador | Disposição |
 | --- | --- |
-| PEND-01 | Média 3,0 para recuperação: não reproduzir até localizar norma aplicável. |
+| PEND-01 | Fonte localizada: Res. CoG 3583/1989, arts. 2–3, prevê nota final mínima 3,0 e frequência regimental, observadas as condições do programa. A redação pública e o fluxo ficam na pauta N03 para validação. |
 | PEND-02 | Passe escolar 18/01/2027: confirmar atualização institucional antes de cravar data. |
 | PEND-03 | Regras GRADIP 47012: investigar Bacharelado (máximo 15 × 12 semestres e estágio 360 × 364 h) e Licenciatura (AEX 335 × 303 h, total créditos-aula 146 × 104 e eletivas 14 × 4). Distinguir fórmula/semântica dos campos de erro numérico. Não validar os números pelo gráfico. |
 | PEND-04 | PPP 47013: estágio 579 × 639 h; Bacharelado 4.230 × 4.455 h no Júpiter. CG deve reconciliar. |
@@ -70,6 +70,10 @@
 | SUSP-01 | Não concluído: revisar em navegador o conteúdo efetivamente apresentado na grade, com dados autorizados. |
 | SUSP-02 | Revalidar destinos externos na implantação, incluindo os 503 anteriores e a rota de revalidação de diplomas. |
 | SUSP-03 | Confirmar iniciativas de P21 ativas e autorizadas. |
+
+## Conferência normativa complementar (24/12/2026)
+
+O [cruzamento das 37 páginas com o Regimento Geral e pauta da CG](PAUTA_VALIDACAO_CG_E_REGIMENTO.md) registra novos achados N01–N14 e os respectivos encaminhamentos. A aplicação de alterações normativas fica condicionada à revisão da área competente. A04 registra a janela contínua confirmada pelo responsável; I03 e A01 esclarecem a ausência de oferta atual de estudante especial/ouvinte.
 
 ## Roteiro de aceite
 

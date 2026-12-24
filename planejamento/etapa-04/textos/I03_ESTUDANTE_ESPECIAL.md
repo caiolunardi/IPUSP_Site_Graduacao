@@ -1,6 +1,6 @@
 # Estudante especial
 
-**Atualmente, o Instituto de Psicologia não oferece vagas para estudantes especiais na graduação.** Não há processo de inscrição aberto para essa modalidade.
+**Atualmente, o Instituto de Psicologia não oferece vagas para estudantes especiais na graduação.** Não há processo de inscrição aberto para essa modalidade, nem matrícula como aluno ouvinte.
 
 Estudantes especiais podem cursar disciplinas isoladas da graduação, quando há vagas e aprovação no processo seletivo. A matrícula é formal e permite obter certificado após aprovação, mas não dá direito ao diploma de graduação.
 

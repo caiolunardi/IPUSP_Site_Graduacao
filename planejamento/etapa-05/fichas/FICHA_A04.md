@@ -43,3 +43,5 @@ Usar o título como título nativo WordPress, subtítulos hierárquicos, listas 
 ### Condição específica desta revisão
 
 Res. 4811/2000 mantém até dois anos sem justificativa e mais um mediante justificativa e decisão da CG. Confirmar lançamento T definitivo e canal por procedimento (exclusão Júpiter quando ofertada; trancamentos no novo portal) em produção.
+
+**Validação operacional de 24/12/2026:** formulário de trancamento total aberto o ano inteiro, confirmado pelo Serviço de Graduação; a regra tem suporte no art. 2º, §1º, da Res. 3761 consolidada (alterada em 2025). Requisitos, autorização e prorrogação não foram alterados. Ver [pauta normativa e conferência do Regimento](../../../entrega/PAUTA_VALIDACAO_CG_E_REGIMENTO.md).

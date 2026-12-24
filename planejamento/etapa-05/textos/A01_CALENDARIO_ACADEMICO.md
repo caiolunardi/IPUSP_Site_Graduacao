@@ -14,7 +14,7 @@ Você também pode consultar o [Calendário Escolar de 2027 no JúpiterWeb](http
 | --- | --- | --- |
 | Última interação de matrícula | 11 a 18 de janeiro | 5 a 12 de julho |
 | Exclusão de disciplinas pelo Júpiter (unidades participantes) | 1 e 2 de fevereiro | 19 e 20 de julho |
-| Inscrição de estudante especial, se houver vagas | 3 e 4 de fevereiro | 14 e 15 de julho |
+| Inscrição de estudante especial (calendário geral USP; sem oferta atual no IPUSP) | 3 e 4 de fevereiro | 14 e 15 de julho |
 | Requerimentos e retificação (a critério da unidade) | 15 a 22 de fevereiro | 26 de julho a 2 de agosto |
 | Início das aulas | 1 de março | 2 de agosto |
 | Data máxima de trancamento parcial | 5 de abril | 13 de setembro |

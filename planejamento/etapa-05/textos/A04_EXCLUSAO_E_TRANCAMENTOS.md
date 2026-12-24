@@ -16,7 +16,7 @@ Solicite até o limite previsto no [Calendário acadêmico](A01_CALENDARIO_ACADE
 
 ## Trancamento total
 
-É possível apresentar o requerimento em qualquer época do ano. Em regra, o estudante deve ter obtido 24 créditos ou mais no currículo; casos excepcionais são avaliados pela [Comissão de Graduação](S06_SOBRE_A_COMISSAO_DE_GRADUACAO.md).
+O formulário de trancamento total do GRADIP fica disponível durante todo o ano, inclusive fora do período letivo. Em regra, o estudante deve ter obtido 24 créditos ou mais no currículo; casos excepcionais são avaliados pela [Comissão de Graduação](S06_SOBRE_A_COMISSAO_DE_GRADUACAO.md).
 
 Se o semestre já começou, há uma restrição ligada à reprovação por faltas: o total de créditos das disciplinas já reprovadas por frequência não pode ultrapassar 25% dos créditos da matrícula. O trancamento total pode durar até dois anos; é possível solicitar mais um ano à CG, com justificativa.
 
