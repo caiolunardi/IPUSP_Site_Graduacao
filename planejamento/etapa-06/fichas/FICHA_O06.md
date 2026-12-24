@@ -40,3 +40,5 @@ Confirmar denominação e contatos atuais CCInt/cooperação nacional, vigência
 Usar o título como título nativo WordPress, subseções hierárquicas, listas e links descritivos. Não inserir esta ficha no site. Ao publicar, confirmar edição e situação de editais e documentos, não copiar prazos e valores em várias páginas e designar titular e substituto da manutenção.
 
 **Revisão editorial de 24/12/2026:** as alterações e condições de aceite estão na [matriz de tratamento da auditoria](../../../entrega/TRATAMENTO_AUDITORIA.md). A página continua sendo proposta, sujeita à validação institucional.
+
+**Complemento de 24/12/2026:** orientação autorizada pelo responsável para intercambistas já vinculados ao IPUSP solicitarem inclusão ou exclusão de disciplinas pelo Portal GRADIP, na janela divulgada. Confirmar funcionamento real e público elegível antes da publicação.

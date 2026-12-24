@@ -50,3 +50,5 @@ Usar o título como título nativo WordPress, subtítulos hierárquicos, listas 
 Confirmação das janelas de abertura de habilitação por currículo na CG/CoC; o Júpiter indica 7º e 2º semestres, com limite na Licenciatura. Não presumir que o novo portal dispõe de todos os tipos de requerimento; validar catálogos, registro de atividades e canais alternativos.
 
 **Revisão editorial AUD-02 (24/12/2026):** Canais confirmados na tabela e no texto; sem sugerir formulário inexistente. AEX instrução oficial Júpiter; não inferir que PCC não exige pedido. Elegibilidade e janelas Bach/Lic ainda aguardam confirmação por matriz; não prometer prazo de resposta. A página permanece em revisão; nenhuma liberação de produção ocorreu.
+
+**Complemento de 24/12/2026:** encerramento de habilitação por e-mail autorizado pelo responsável. A definição da janela de abertura de habilitação segue pendente; ajustar a configuração do portal ao calendário aprovado.

@@ -12,7 +12,7 @@ A modalidade de estudante especial existe na USP, mas o IPUSP não oferece vagas
 
 ### Como faço minha matrícula ou solicito uma disciplina?
 
-Entre no Júpiter durante a interação de matrícula, escolha as turmas e salve a inscrição. Na fase de requerimentos ou retificação, utilize o Júpiter e siga os prazos do semestre. Veja [Matrícula e retificação](../../etapa-05/textos/A03_MATRICULA_E_RETIFICACAO.md). Se você acabou de ingressar, siga o [roteiro para ingressantes](../../etapa-04/textos/I04_PRIMEIROS_PASSOS_DOS_INGRESSANTES.md).
+Entre no Júpiter durante a interação de matrícula, escolha as turmas e salve a inscrição. Na fase de requerimentos ou retificação, utilize o Júpiter e siga os prazos do semestre. Veja [Matrícula e retificação](../../etapa-05/textos/A03_MATRICULA_E_RETIFICACAO.md). Se você acabou de ingressar, siga o [roteiro para ingressantes](../../etapa-04/textos/I04_PRIMEIROS_PASSOS_DOS_INGRESSANTES.md). Para inclusão ou exclusão de disciplinas como intercambista, veja [Intercâmbio e mobilidade](../../etapa-06/textos/O06_INTERCAMBIO_E_MOBILIDADE.md).
 
 ### Como saber em quais disciplinas estou matriculado?
 
@@ -36,9 +36,9 @@ O trancamento parcial permite deixar algumas disciplinas mantendo outras na matr
 
 Após trancamento total, peça a reativação por e-mail com pelo menos uma semana de antecedência da primeira interação de matrícula do semestre de retorno. As primeiras interações estão no [Calendário acadêmico](../../etapa-05/textos/A01_CALENDARIO_ACADEMICO.md). Já o cancelamento encerra o vínculo: o retorno depende das hipóteses previstas no Regimento Geral e da decisão da CG. Veja [Cancelamento, reativação e retorno](../../etapa-05/textos/A05_CANCELAMENTO_REATIVACAO_E_RETORNO.md).
 
-### Como solicito aproveitamento de estudos, abertura de habilitação ou registro de atividades?
+### Como solicito aproveitamento de estudos, abertura ou encerramento de habilitação e registro de atividades?
 
-Para aproveitamento de estudos, encaminhe o pedido por e-mail ao Serviço de Graduação. Para AAC, cadastre o pedido no Júpiter. A abertura de Bacharelado ou Licenciatura é pedida pelo formulário do GRADIP. A inscrição em AEX é feita pelo Júpiter. A avaliação dos pedidos não é automática. Em [Requerimentos acadêmicos](../../etapa-05/textos/A06_REQUERIMENTOS_ACADEMICOS.md) estão as orientações por tipo de pedido.
+Para aproveitamento de estudos, encaminhe o pedido por e-mail ao Serviço de Graduação. Para AAC, cadastre o pedido no Júpiter. A abertura de Bacharelado ou Licenciatura é pedida pelo formulário do GRADIP; o encerramento de habilitação, por e-mail ao Serviço de Graduação. A inscrição em AEX é feita pelo Júpiter. A avaliação dos pedidos não é automática. Em [Requerimentos acadêmicos](../../etapa-05/textos/A06_REQUERIMENTOS_ACADEMICOS.md) estão as orientações por tipo de pedido.
 
 ### Onde solicito o Cartão USP ou BUSP?
 

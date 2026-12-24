@@ -31,6 +31,8 @@ Procure o escritório de relações internacionais ou setor de mobilidade de sua
 
 [Orientações para estudantes internacionais de graduação que desejam estudar na USP](https://internationaloffice.usp.br/new/intercambio/comunidade-estrangeira/graduacao/).
 
+Se você já está no IPUSP como intercambista, solicite a inclusão ou a exclusão de disciplinas pelo [Portal GRADIP](https://gradip-plataforma-beta.gradip-usp.workers.dev/), no período divulgado pelo Serviço de Graduação.
+
 ## Atendimento
 
 [Comissão de Cooperação Internacional do IPUSP](https://www.ip.usp.br/site/ccint/). Para assuntos de matrícula e aproveitamento após mobilidade, consulte [Requerimentos acadêmicos](../../etapa-05/textos/A06_REQUERIMENTOS_ACADEMICOS.md) e o [Serviço de Graduação](../../etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).

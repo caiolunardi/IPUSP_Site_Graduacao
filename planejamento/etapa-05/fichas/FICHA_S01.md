@@ -30,7 +30,7 @@ Página de produção acessada: informa atendimento 14h–18h desde 09/02/2026, 
 
 ## Pendências antes de aprovar
 
-Horário (14h–18h), endereço completo, telefone/e-mail e WhatsApp institucional confirmados pelo responsável em 24/12/2026. WhatsApp é o canal preferencial para dúvidas e orientações; requerimentos formais seguem o procedimento próprio. Prazos da tabela (inclusive início da contagem no primeiro dia útil seguinte) e canal de solicitação de documentos por e-mail confirmados pelo responsável em 24/12/2026. Confirmar identificação, formatos e composição da equipe; nomes completos e funções aguardam informação do responsável.
+Horários (presencial das 14h às 18h; WhatsApp em horário comercial), endereço completo, telefone/e-mail e WhatsApp institucional confirmados pelo responsável em 24/12/2026. WhatsApp é o canal preferencial para dúvidas e orientações; requerimentos formais seguem o procedimento próprio. Prazos da tabela (inclusive início da contagem no primeiro dia útil seguinte) e canal de solicitação de documentos por e-mail confirmados pelo responsável em 24/12/2026. Confirmar identificação, formatos e composição da equipe; nomes completos e funções aguardam informação do responsável.
 
 ## Inserção e manutenção
 
@@ -40,6 +40,6 @@ Usar o título como título nativo WordPress, subtítulos hierárquicos, listas 
 
 ### Condição específica desta revisão
 
-Endereço Bloco G, 1º andar, sala 14 e horário 14h–18h ratificados pelo Serviço de Graduação. O modelo de atendimento online do antigo Painel de Solicitações (arquivo PainelAtendimento.html e configuração ATENDIMENTO_ONLINE) foi usado como referência de redação e do número internacional, sem transportar seu horário antigo de 9h–17h. Confirmada a preferência por atendimento via mensagens e o atalho da página inicial. Não há aprovação integral da página: identificação, formatos e equipe seguem pendentes. Um canal futuro de chamados só deverá substituir o e-mail após implantação e validação do novo fluxo.
+Endereço Bloco G, 1º andar, sala 14 e horário presencial das 14h às 18h ratificados pelo Serviço de Graduação. O modelo de atendimento online do antigo Painel de Solicitações (arquivo PainelAtendimento.html e configuração ATENDIMENTO_ONLINE) foi usado como referência de redação e do número internacional, sem fixar o horário antigo de 9h–17h. Em 24/12/2026 o responsável confirmou atendimento pelo WhatsApp em horário comercial, distinto do balcão. Confirmada a preferência por atendimento via mensagens e o atalho da página inicial. Não há aprovação integral da página: identificação, formatos e equipe seguem pendentes. Um canal futuro de chamados só deverá substituir o e-mail após implantação e validação do novo fluxo.
 
 **Revisão editorial AUD-02 (24/12/2026):** Orientação contra envio de atestado médico pelo WhatsApp; e-mail para orientações sobre certificado, sem prometer emissão imediata. O02 remete à página atual da área; equipe ainda pendente. A página permanece em revisão; nenhuma liberação de produção ocorreu.

@@ -24,6 +24,7 @@ O [FAQ antigo](https://www.ip.usp.br/site/faq-2/) mistura datas 2020/2021, curr�
 | Estudante especial | I03 |
 | Matrícula e retificação | A03 |
 | roteiro para ingressantes | I04 |
+| Intercâmbio e mobilidade | O06 |
 | Calendário acadêmico | A01 |
 | Grade horária | A02 |
 | matriz correspondente ao seu vínculo | C03 |
@@ -52,3 +53,5 @@ Usar título nativo WordPress, subtítulos hierárquicos e links descritivos; de
 **Revisão editorial de 24/12/2026:** as alterações e condições de aceite estão na [matriz de tratamento da auditoria](../../../entrega/TRATAMENTO_AUDITORIA.md). A página continua sendo proposta, sujeita à validação institucional.
 
 **Revisão editorial AUD-02 (24/12/2026):** Respostas diretas sobre AAC, AEX, abertura de habilitação, reativação e segunda via BUSP; O02 remete à página atual, S07 não aparece. A página permanece em revisão; nenhuma liberação de produção ocorreu.
+
+**Complemento de 24/12/2026:** FAQ aponta o fluxo próprio dos intercambistas e distingue abertura (formulário GRADIP) e encerramento de habilitação (e-mail). As páginas A06 e O06 conservam a orientação canônica.
