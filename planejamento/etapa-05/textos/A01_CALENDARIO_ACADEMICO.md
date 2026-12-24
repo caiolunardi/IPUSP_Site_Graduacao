@@ -21,7 +21,7 @@ Você também pode consultar o [Calendário Escolar de 2027 no JúpiterWeb](http
 
 ## Prazos específicos do IPUSP
 
-Alguns procedimentos da graduação seguem orientações específicas do Instituto de Psicologia, além das datas gerais da Universidade. Consulte os [editais e avisos](../../etapa-08/textos/S05_EDITAIS_E_AVISOS.md) do [Serviço de Graduação](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) e da Comissão de Graduação referentes ao procedimento de seu interesse.
+Além das datas gerais da USP, o IPUSP abre um período complementar de exclusão de disciplinas pelo formulário do GRADIP. As datas desse período serão divulgadas a cada semestre. Consulte os [editais e avisos](../../etapa-08/textos/S05_EDITAIS_E_AVISOS.md) do [Serviço de Graduação](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) e da Comissão de Graduação referentes ao procedimento de seu interesse.
 
 Os candidatos a ingresso ou transferência devem observar também as datas do edital do respectivo processo seletivo. Consulte [Formas de ingresso](../../etapa-04/textos/I01_FORMAS_DE_INGRESSO.md) e [Transferência interna e externa](../../etapa-04/textos/I02_TRANSFERENCIA_INTERNA_E_EXTERNA.md).
 

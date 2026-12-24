@@ -25,6 +25,10 @@ O período ideal calculado pelo Júpiter considera seu progresso nas disciplinas
 
 ## Notas e frequência
 
-De modo geral, para aprovação em uma disciplina, é necessário obter nota final de pelo menos 5,0 e frequência mínima de 70%. Consulte o programa da disciplina e o calendário para orientações sobre avaliação e recuperação.
+Para aprovação em uma disciplina, é necessário obter nota final de pelo menos 5,0 e frequência mínima de 70%, conforme o Regimento Geral da USP.
+
+### Recuperação
+
+Se não obteve nota suficiente para aprovação, pode fazer recuperação quando ela estiver prevista no programa da disciplina, desde que tenha obtido nota final de pelo menos 3,0 e a frequência mínima exigida. As datas, atividades e critérios de avaliação são informados no programa da disciplina e no calendário acadêmico, nos termos da [Resolução CoG nº 3583/1989](https://leginf.usp.br/resolucoes/resolucao-cog-no-3583-de-29-de-setembro-de1989/).
 
 Quando estiver perto de concluir, confira as orientações em [Conclusão e colação de grau](../../etapa-07/textos/D01_CONCLUSAO_E_COLACAO_DE_GRAU.md).

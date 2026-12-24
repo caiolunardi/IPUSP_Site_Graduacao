@@ -57,7 +57,7 @@
 
 | Identificador | Disposição |
 | --- | --- |
-| PEND-01 | Fonte localizada: Res. CoG 3583/1989, arts. 2–3, prevê nota final mínima 3,0 e frequência regimental, observadas as condições do programa. A redação pública e o fluxo ficam na pauta N03 para validação. |
+| PEND-01 | Fonte localizada: Res. CoG 3583/1989, arts. 2–3; nota final mínima 3,0 e frequência regimental, observadas as condições do programa, confirmadas pelo Serviço de Graduação. Texto A07 atualizado; datas e fluxo local ficam na pauta N03. |
 | PEND-02 | Passe escolar 18/01/2027: confirmar atualização institucional antes de cravar data. |
 | PEND-03 | Regras GRADIP 47012: investigar Bacharelado (máximo 15 × 12 semestres e estágio 360 × 364 h) e Licenciatura (AEX 335 × 303 h, total créditos-aula 146 × 104 e eletivas 14 × 4). Distinguir fórmula/semântica dos campos de erro numérico. Não validar os números pelo gráfico. |
 | PEND-04 | PPP 47013: estágio 579 × 639 h; Bacharelado 4.230 × 4.455 h no Júpiter. CG deve reconciliar. |

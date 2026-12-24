@@ -45,3 +45,5 @@ Usar o título como título nativo WordPress, subtítulos hierárquicos, listas 
 ### Condição específica desta revisão
 
 Quadro transcrito em síntese do Calendário Escolar USP 2027 (PDF PRG). Exclusão para unidades participantes; estudante especial depende de vaga; requerimento e retificação a critério da unidade. Atualizar após retificação.
+
+**Validação operacional de 24/12/2026:** IPUSP adere à exclusão direta no Júpiter e oferece período complementar posterior pelo formulário de exclusão do GRADIP. Datas específicas a definir na programação anual; não anunciar formulário aberto fora da janela.

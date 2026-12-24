@@ -4,11 +4,15 @@ Precisa deixar de cursar uma disciplina ou interromper o semestre? Há três pro
 
 ## Qual procedimento utilizar?
 
-- **Exclusão de disciplina:** retirada de uma disciplina no período de exclusão, quando previsto para a Unidade.
+- **Exclusão de disciplina:** retirada de uma disciplina no período oficial do Júpiter ou no período complementar do IPUSP.
 - **Trancamento parcial:** interrupção de uma ou mais disciplinas, mantendo outras na matrícula.
 - **Trancamento total:** interrupção temporária de todas as atividades escolares da matrícula.
 
 O cancelamento do vínculo com a USP é outro procedimento. Consulte [Cancelamento, reativação e retorno](A05_CANCELAMENTO_REATIVACAO_E_RETORNO.md).
+
+## Exclusão de disciplinas
+
+O IPUSP oferece dois períodos de exclusão. No primeiro, siga o calendário da USP e exclua diretamente pelo Júpiter. Depois desse prazo, o Serviço de Graduação abre um período complementar no GRADIP para quem ainda precisa excluir disciplinas. As datas desse segundo período são divulgadas pelo Instituto a cada semestre.
 
 ## Trancamento parcial
 
@@ -22,8 +26,8 @@ Se o semestre já começou, há uma restrição ligada à reprovação por falta
 
 ## Como solicitar
 
-1. Para exclusão de disciplinas pelo Júpiter, siga o prazo divulgado no [Calendário acadêmico](A01_CALENDARIO_ACADEMICO.md) e as orientações do semestre.
-2. Para trancamento, acesse o [Portal de Serviços dos Alunos](https://gradip-plataforma-beta.gradip-usp.workers.dev/), selecione o pedido correspondente ao seu caso e preencha as informações solicitadas.
+1. No período oficial, faça a exclusão diretamente pelo Júpiter. Veja o [Calendário acadêmico](A01_CALENDARIO_ACADEMICO.md).
+2. No período complementar do IPUSP, use o formulário de exclusão no [Portal de Serviços dos Alunos](https://gradip-plataforma-beta.gradip-usp.workers.dev/). O portal também reúne os pedidos de trancamento parcial e total. Selecione o formulário correspondente.
 3. Acompanhe a análise e confirme o registro no Júpiter. O protocolo não significa que o pedido já foi deferido.
 
 Se não encontrar o serviço ou não souber qual procedimento utilizar, fale com o [Serviço de Graduação](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md). Para voltar ao curso após um afastamento, veja [Cancelamento, reativação e retorno](A05_CANCELAMENTO_REATIVACAO_E_RETORNO.md).
