@@ -34,7 +34,7 @@ O trancamento parcial permite deixar algumas disciplinas mantendo outras na matr
 
 ### Como volto ao curso depois de trancar ou cancelar a matrícula?
 
-Após trancamento, peça a reativação antes da primeira interação do semestre de retorno. Já o cancelamento encerra o vínculo: o retorno depende das hipóteses previstas no Regimento Geral e da decisão da CG. Veja [Cancelamento, reativação e retorno](../../etapa-05/textos/A05_CANCELAMENTO_REATIVACAO_E_RETORNO.md).
+Após trancamento total, peça a reativação por e-mail com pelo menos uma semana de antecedência da primeira interação de matrícula do semestre de retorno. Já o cancelamento encerra o vínculo: o retorno depende das hipóteses previstas no Regimento Geral e da decisão da CG. Veja [Cancelamento, reativação e retorno](../../etapa-05/textos/A05_CANCELAMENTO_REATIVACAO_E_RETORNO.md).
 
 ### Como solicito aproveitamento de estudos, abertura de habilitação ou registro de atividades?
 

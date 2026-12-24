@@ -23,7 +23,7 @@ Para identificar a situação registrada no seu vínculo, fale com o [Serviço d
 
 ## Quero voltar depois de um trancamento
 
-Solicite a reativação antes da primeira interação de matrícula do semestre em que pretende voltar. O Serviço de Graduação verifica o período de afastamento e se há necessidade de adaptação curricular.
+Solicite a reativação pelo e-mail [gradip@usp.br](mailto:gradip@usp.br) até uma semana antes da primeira interação de matrícula do semestre em que pretende voltar. O Serviço de Graduação verifica o período de afastamento e se há necessidade de adaptação curricular.
 
 ## Minha matrícula foi cancelada
 
@@ -33,6 +33,6 @@ Nessas hipóteses, o pedido pode ser realizado uma vez, até cinco anos após o 
 
 ## Como proceder
 
-O [Portal de Serviços dos Alunos](https://gradip-plataforma-beta.gradip-usp.workers.dev/) reúne os requerimentos disponíveis. Se sua situação envolver cancelamento administrativo ou adaptação curricular, fale com o Serviço de Graduação antes de encaminhar o pedido. Aguarde a decisão e, se autorizado o retorno, acompanhe a matrícula no Júpiter.
+Para reativação após trancamento total, utilize o e-mail conforme indicado acima. O [Portal de Serviços dos Alunos](https://gradip-plataforma-beta.gradip-usp.workers.dev/) reúne os demais requerimentos disponíveis. Se sua situação envolver cancelamento administrativo ou adaptação curricular, fale com o Serviço de Graduação antes de encaminhar o pedido. Aguarde a decisão e, se autorizado o retorno, acompanhe a matrícula no Júpiter.
 
 [Regimento Geral da USP — artigos 75, 76 e 80](https://leginf.usp.br/resolucoes/consolidada-resolucao-no-3745-de-19-de-outubro-de-1990/).
