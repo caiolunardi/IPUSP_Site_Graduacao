@@ -59,7 +59,7 @@ ENSINO
         └── Editais e avisos [S05]
 ```
 
-**Atalhos destacados em G00:** Portal GRADIP (destino A08 ou acesso vigente diretamente), calendário A01, grade A02, atendimento S01, editais S05 e comunicados da CG S07. Não inserir novos itens de primeiro nível para funcionalidades que já tenham uma página principal. Os links contextuais devem apontar a ela.
+**Atalhos destacados em G00:** [Portal de Serviços dos Alunos (GRADIP)](https://gradip-plataforma-beta.gradip-usp.workers.dev/) (acesso oficial direto; A08 é a página-guia), calendário A01, grade A02, atendimento S01, editais S05 e comunicados da CG S07. Não inserir novos itens de primeiro nível para funcionalidades que já tenham uma página principal. Os links contextuais devem apontar a ela.
 
 ## 3. Contrato de conteúdo por página
 
@@ -82,7 +82,7 @@ Os caminhos abaixo são identificadores propostos para a equipe de informática,
 | A05 | `vida-academica/cancelamento-e-retorno/` | Cancelamento do vínculo, desligamento, hipóteses de retorno e reativação após trancamento; via de solicitação e condições. | A04, A01, S01; Regimento e normas CoG |
 | A06 | `vida-academica/requerimentos/` | Solicitações diversas: aproveitamento, abertura de habilitação, equivalências, AAC/AEX/ATPA/PCC quando pertinentes e outros requerimentos com fluxo validado. As regras de integralização permanecem em C03. | A08, C03, S01; CG/CoC e Serviço |
 | A07 | `vida-academica/creditos-e-acompanhamento/` | Entender créditos e horas, interpretar histórico, verificar requisitos, usar calculadora homologada quando disponível; não duplicar totais de C03. | C03, A08, D01; Júpiter e GRADIP |
-| A08 | `vida-academica/portal-e-sistemas/` | Lista simples de serviços efetivamente disponíveis: Portal GRADIP, Júpiter, conta e sistemas USP. Indicar público, tarefa e link; o Portal dos Servidores só em acesso apropriado ao público interno. | Serviço/TI; páginas específicas; endereço estável a confirmar |
+| A08 | `vida-academica/portal-e-sistemas/` | Lista simples de serviços efetivamente disponíveis: Portal GRADIP, Júpiter, conta e sistemas USP. Indicar público, tarefa e link; o Portal dos Servidores só em acesso apropriado ao público interno. | Serviço/TI; páginas específicas; URL discente confirmada em 24/12/2026; validar implantação e módulos |
 | O01 | `oportunidades/estagios-curriculares/` | Estágios supervisionados que integram a formação, como identificá-los e como proceder, com remissão aos requisitos da matriz. | C03, A02, Serviço/CG e responsáveis por estágio |
 | O02 | `oportunidades/estagios-nao-obrigatorios/` | Passos completos para estudante, parceiro concedente e orientador; planos, TCE, assinaturas, alterações, relatórios, encerramento, normas e contatos confirmados. | O01, A06, S01; Área de Estágio e normas oficiais |
 | O03 | `oportunidades/iniciacao-cientifica/` | Iniciação com/sem bolsa, PIBIC, PIBITI, orientação/grupos, encaminhamento de pesquisa; pré-IC como modalidade externa se pertinente. | Pesquisa e Inovação/PRPI, O07, S05 |
@@ -185,7 +185,7 @@ Também mapear, no momento da publicação, outras variantes de URL do site atua
 2. Aprovar os oito grupos e seus rótulos, incluindo a fusão de conclusão com egressos, a área própria da Comissão de Graduação e a retirada de Comissões da apresentação.
 3. Aprovar a separação entre estágios curriculares e não obrigatórios, ingresso regular e estudante especial, bolsas acadêmicas e permanência.
 4. Confirmar se a identificação do currículo e o conteúdo de memória de turmas poderão ser oferecidos publicamente e como; sem listas de dados pessoais neste repositório.
-5. Confirmar o endereço estável do Portal GRADIP e a política de transição. Enquanto não existir destino definitivo, não inventar URL nem anunciar módulos não implantados.
+5. O endereço oficial discente do Portal GRADIP foi confirmado em 24/12/2026; confirmar a transição para produção prevista para o início de 2027, perfis e módulos efetivamente disponíveis. Não anunciar módulos não implantados.
 6. Confirmar a capacidade do template de exibir links principais e grupos expansíveis, mantendo navegação por teclado, indicação de página ativa e leitura responsiva. Proposta compatível com o modelo geral observado, mas não testada na interface.
 
 7. Validar com a CG o protocolo de divulgação: publicar apenas materiais formalmente públicos e autorizados, com data, número ou título, situação de vigência e responsável pela atualização. Atas, pautas ou decisões individuais só entram quando autorizadas e adequadas à divulgação pública. Não expor dados pessoais de requerimentos, pareceres restritos, minutas ou documentos internos. Comunicados vigentes são exibidos em S07, os anteriores permanecem em arquivo identificado segundo a política de guarda. A TI deve permitir atualização simples pela equipe responsável.

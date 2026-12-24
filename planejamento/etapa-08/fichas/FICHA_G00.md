@@ -15,6 +15,8 @@
 
 O [mapa de navegação](../../MAPA_DE_NAVEGACAO.md) organiza grupos e seis atalhos principais. G00 é entrada por tarefa: usa seleção reduzida de atalhos além do menu completo, sem reproduzir as instruções das páginas de destino. A URL /site/graduacao/ atualmente serve a CCInt: preservar esse conteúdo e decidir com TI uma base sem colisão. [Site institucional](https://www.ip.usp.br/site/).
 
+Em 24/12/2026, o Serviço de Graduação confirmou [o endereço oficial do Portal de Serviços dos Alunos](https://gradip-plataforma-beta.gradip-usp.workers.dev/), com entrada em produção prevista para o início de 2027. A tentativa HTTP direta retornou 200 com título GRADIP — Plataforma Beta; não houve autenticação nem homologação de funcionalidades. O primeiro atalho é direto ao portal; A08 continua o guia de sistemas.
+
 ## Links internos a resolver na entrega
 
 | Rótulo no texto | Destino |
@@ -47,7 +49,7 @@ O [mapa de navegação](../../MAPA_DE_NAVEGACAO.md) organiza grupos e seis atalh
 
 ## Pendências antes de aprovar
 
-Confirmar base de rotas e acesso aos seis atalhos prioritários no template; GRADIP aponta para A08 até ser homologado endereço estável. Verificar navegação por teclado e celular. Não usar banners ou imagens que ocultem os atalhos principais.
+Confirmar base de rotas e acesso aos seis atalhos prioritários no template; Preservar o endereço oficial indicado do Portal de Serviços dos Alunos no primeiro atalho e reconfirmar disponibilidade na implantação do novo site; A08 permanece o guia de sistemas. Verificar navegação por teclado e celular. Não usar banners ou imagens que ocultem os atalhos principais.
 
 ## Inserção e manutenção
 

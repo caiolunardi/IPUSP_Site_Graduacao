@@ -44,3 +44,7 @@ Entregar primeiro ao Serviço de Graduação para revisão. Somente após regist
 ## Complemento de revisão — 24/12/2026
 
 A pedido do responsável pela revisão, as remissões foram transformadas em links Markdown relativos nos próprios 37 textos. Foram inseridos **201 links internos**, cobrindo os 194 pares rótulo/destino das fichas (há repetições úteis em listas, FAQ e linhas de editais). Todos resolvem para arquivos de texto do corpus, sem autorreferência. Retirando apenas os novos marcadores de link, o texto anteriormente integrado é recuperado integralmente; nenhum link externo, regra, prazo ou conteúdo foi modificado. Esta melhoria permite navegar na proposta pelo GitHub; a implantação continua dependente de aprovação e substituição dos caminhos por URLs WordPress definitivas.
+
+## Complemento — acesso oficial ao Portal GRADIP (24/12/2026)
+
+O Serviço de Graduação confirmou `https://gradip-plataforma-beta.gradip-usp.workers.dev/` como endereço oficial do Portal de Serviços dos Alunos, com entrada em produção prevista para o início de 2027. Acrescentado link direto em G00 (primeiro atalho) e A08 (ação principal); o guia A08 e os 201 links internos foram preservados. Consulta direta retornou HTTP 200, título GRADIP — Plataforma Beta, sem autenticação. Os destinos HTTPS distintos passam de 97 para 98, sendo 92 com retorno 200/206 nas checagens registradas e seis com 503. A confirmação da URL não comprova lançamento em produção ou disponibilidade de todas as funções; validar no momento da implantação institucional.

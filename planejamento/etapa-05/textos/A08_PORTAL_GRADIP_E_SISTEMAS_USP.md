@@ -2,9 +2,11 @@
 
 Encontre o sistema adequado para cada tarefa acadêmica.
 
-## Portal GRADIP
+## Portal de Serviços dos Alunos (GRADIP)
 
-Para utilizar o Portal GRADIP, confirme os serviços disponíveis e o canal de acesso com o [Serviço de Graduação](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md). Os contatos e o atendimento estão em [Serviço de Graduação e documentos](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md). Para identificar o tipo de solicitação, consulte [Requerimentos acadêmicos](A06_REQUERIMENTOS_ACADEMICOS.md).
+**[Acessar o Portal de Serviços dos Alunos](https://gradip-plataforma-beta.gradip-usp.workers.dev/)**
+
+Canal oficial de serviços digitais do Serviço de Graduação do IPUSP para estudantes. Acesse o portal para consultar os serviços disponíveis e acompanhar suas solicitações quando o recurso estiver disponível. Para identificar o procedimento desejado, consulte [Requerimentos acadêmicos](A06_REQUERIMENTOS_ACADEMICOS.md). Caso necessite de orientação, procure o [Serviço de Graduação](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md). Os contatos estão em [Serviço de Graduação e documentos](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).
 
 ## JúpiterWeb
 
