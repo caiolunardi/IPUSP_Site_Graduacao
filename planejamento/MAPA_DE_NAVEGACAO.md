@@ -8,6 +8,8 @@ O site institucional explica o curso, seus procedimentos e oportunidades; o Port
 
 O índice abaixo preserva a navegação vertical por grupos já utilizada pelo template WordPress. Recomenda-se que os grupos funcionem como seções expansíveis, e não como novas páginas apenas para repetir listas. Há uma página inicial de Graduação, permanente, que acolhe os diferentes públicos e oferece atalhos às páginas existentes. O mapa propõe **37 páginas de conteúdo**, incluindo essa entrada, distribuídas em oito grupos. O número pode ser reduzido ou ampliado após a aprovação das divisões, sem perder cobertura.
 
+A mesma navegação vertical deve acompanhar G00 e todas as páginas internas. O [esquema de menu lateral, versão móvel e comportamento](../entrega/MENU_LATERAL.md) detalha como implementar esta árvore no tema institucional, sem criar páginas adicionais.
+
 ## 2. Árvore proposta
 
 ```text

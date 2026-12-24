@@ -9,6 +9,10 @@
 - Criar backup do conteúdo e registrar URLs atuais de produção; usar ambiente de homologação sem indexação pública. Não utilizar dados pessoais reais para testes.
 - O menu Ensino → Graduação deve abrir G00. Preservar a ordem dos oito grupos conforme o mapa, com indicação de página ativa e expansão por teclado. Não criar páginas vazias só para representar os grupos.
 
+### Menu lateral da Graduação
+
+Usar o [menu lateral especificado](MENU_LATERAL.md) em G00 e em todas as páginas internas. Reaproveitar a navegação vertical do tema: início clicável, oito grupos expansíveis, seção ativa aberta e item atual destacado. Em telas estreitas, apresentar o botão expansível “Menu da Graduação” antes do conteúdo. Renderizar a mesma árvore de destinos aprovados, sem duplicá-la dentro dos textos. A home mantém seus atalhos, e o menu permite navegar sem voltar a ela.
+
 ## 2. Inserir os textos
 
 | Elemento no Markdown | Elemento WordPress |
@@ -45,6 +49,7 @@ Usar a [matriz das 24 rotas e destinos complementares](../planejamento/MAPA_DE_N
 ## 4. Aceite de implementação
 
 - [ ] Todas as páginas autorizadas possuem título, caminho definitivo, menu e conteúdo correspondentes ao aceite.
+- [ ] As verificações do [menu lateral](MENU_LATERAL.md#5-conferência-antes-da-publicação) foram realizadas, incluindo acesso direto, retorno pelo histórico, celular e teclado.
 - [ ] Links internos levam ao conteúdo correto, externos são verificados, documentos abrem e não há destinos provisórios.
 - [ ] Assuntos repetidos remetem ao conteúdo canônico em vez de replicar instruções.
 - [ ] Desktop e celular: testar largura de 320 CSS px e zoom de 200%; texto e controles não se sobrepõem, tabelas largas podem rolar dentro do próprio bloco.
