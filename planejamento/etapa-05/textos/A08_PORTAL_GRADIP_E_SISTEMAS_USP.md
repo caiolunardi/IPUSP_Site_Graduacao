@@ -4,7 +4,7 @@ Encontre o sistema adequado para cada tarefa acadêmica.
 
 ## Portal GRADIP
 
-O Serviço de Graduação orienta sobre as solicitações acadêmicas e os canais de atendimento do Instituto de Psicologia. Consulte Requerimentos acadêmicos para identificar o procedimento desejado e Serviço de Graduação e documentos para obter ajuda e confirmar os canais disponíveis.
+Para utilizar o Portal GRADIP, confirme os serviços disponíveis e o canal de acesso com o Serviço de Graduação. Os contatos e o atendimento estão em Serviço de Graduação e documentos. Para identificar o tipo de solicitação, consulte Requerimentos acadêmicos.
 
 ## JúpiterWeb
 

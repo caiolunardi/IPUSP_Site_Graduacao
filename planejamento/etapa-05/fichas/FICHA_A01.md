@@ -28,7 +28,8 @@ Calendário PRG 2027 confirmado novamente na fonte oficial; conservar as duas ed
 | Editais e avisos | S05 |
 | Comunicados e deliberações da Comissão de Graduação | S07 |
 | Serviço de Graduação | S01 |
-| edital do respectivo processo seletivo | I01/I02 |
+| Formas de ingresso | I01 |
+| Transferência interna e externa | I02 |
 
 Resolver no índice final; não criar hiperlinks fictícios ou publicar conteúdo enquanto a informação e os destinos estiverem pendentes. Links a fontes e serviços externos não equivalem a teste autenticado nem a aprovação institucional.
 

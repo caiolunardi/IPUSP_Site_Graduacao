@@ -26,7 +26,8 @@ O inventário registrou índice de turmas 1960–2019 em P22 e referência à pr
 | Rótulo no texto | Destino |
 | --- | --- |
 | Diplomas | D02 |
-| Serviço de Graduação / Serviço de Graduação e documentos | S01 |
+| Serviço de Graduação e documentos | S01 |
+| Serviço de Graduação | S01 |
 
 Resolver links internos somente no mapa final; o link a uma fonte oficial não constitui teste autenticado ou aprovação de um procedimento.
 

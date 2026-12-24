@@ -28,7 +28,8 @@ A página atual de colação informa convocação dos aptos, organização da Di
 | Créditos e acompanhamento curricular | A07 |
 | JúpiterWeb | A08 |
 | Portal GRADIP e sistemas USP | A08 |
-| Serviço de Graduação / Serviço de Graduação e documentos | S01 |
+| Serviço de Graduação e documentos | S01 |
+| Serviço de Graduação | S01 |
 | Diplomas | D02 |
 
 Resolver links internos somente no mapa final; o link a uma fonte oficial não constitui teste autenticado ou aprovação de um procedimento.

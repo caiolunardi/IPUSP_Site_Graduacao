@@ -2,7 +2,9 @@
 
 Proposta de reorganização e atualização do conteúdo da seção de Graduação do site institucional, destinada à análise do Serviço de Graduação e à implementação pela equipe de informática em WordPress.
 
-**Situação:** planejamento editorial. Este repositório não é o site oficial nem representa conteúdo já aprovado para publicação.
+**Situação:** proposta completa para revisão institucional. Este repositório não é o site oficial nem representa conteúdo já aprovado para publicação.
+
+**Comece aqui:** [Índice das 37 páginas para revisão](entrega/INDICE_PARA_REVISAO.md). Consulte também [decisões pendentes](entrega/PENDENCIAS_DE_VALIDACAO.md) e [instruções de implantação](entrega/GUIA_WORDPRESS.md).
 
 ## Objetivos
 
@@ -24,8 +26,8 @@ Proposta de reorganização e atualização do conteúdo da seção de Graduaç�
 | 5 | [Textos e fichas de vida acadêmica, atendimento, normas, gestão e CG (A01–A08, S01–S03, S06–S07)](planejamento/etapa-05/README.md) | Proposta concluída; em revisão |
 | 6 | [Textos e fichas de formação, oportunidades, vida universitária e permanência (O01–O07, V01–V04)](planejamento/etapa-06/README.md) | Proposta concluída; em revisão |
 | 7 | [Textos e fichas de conclusão de curso e egressos (D01–D03)](planejamento/etapa-07/README.md) | Proposta concluída; em revisão |
-| 8 | Página inicial, perguntas frequentes, editais e avisos (G00, S04, S05) e auditoria editorial das 37 páginas | A iniciar |
-| 9 | Entrega organizada para a equipe de informática | A iniciar |
+| 8 | [Página inicial, perguntas frequentes, editais e avisos e auditoria editorial das 37 páginas](planejamento/etapa-08/README.md) | Proposta concluída; em revisão |
+| 9 | [Pacote de revisão e preparação para entrega](entrega/INDICE_PARA_REVISAO.md) | Preparado; aguardando aceite institucional |
 
 As etapas 1 e 2 precedem a redação definitiva. A produção seguirá por lotes, com revisão antes de consolidar a versão final.
 
@@ -48,4 +50,4 @@ As referências de trabalho e as observações que não constituem conteúdo par
 
 ## Próximo passo
 
-Validar os lotes das etapas 4 a 7, incluindo os procedimentos locais e as pendências registradas nas fichas. A proposta de estágios não obrigatórios permanece preliminar até a revisão da área responsável. O próximo lote é a etapa 8 (página inicial, perguntas frequentes, editais e avisos e auditoria editorial das 37 páginas). Há 34 textos propostos; nenhum foi homologado para publicação ainda.
+Revisar a estrutura e os 37 textos pelo índice, resolver as pendências aplicáveis com as áreas responsáveis, confirmar URLs da informática e registrar a aprovação de cada página. O pacote está organizado; a publicação no WordPress e a consolidação de textos aprovados em `paginas/` permanecem condicionadas ao aceite. A proposta de Estágios não obrigatórios seguirá para revisão da Área de Estágios.

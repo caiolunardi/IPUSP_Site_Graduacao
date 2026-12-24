@@ -13,7 +13,7 @@ No edital de cada edição, confira:
 - Etapas da seleção, critérios de classificação e recursos.
 - Convocações, confirmação de interesse e efetivação da matrícula.
 
-**Edição para ingresso em 2027:** [Consultar o processo de transferência interna IPUSP 2027 — FUVEST](https://www.fuvest.br/transferencia-interna-ipusp-2027-aberto-o-processo-seletivo-de-transferencia-interna-para-psicologia/).
+**Edição para ingresso em 2027:** [Consultar o processo de transferência interna IPUSP 2027 — FUVEST](https://www.fuvest.br/transferencia-ipusp/).
 
 [Consultar o edital IP/ATAC 43/2026 — Transferência Interna 2027 (PDF)](https://www.ip.usp.br/site/wp-content/uploads/2026/12/Edital-Transferencia-Interna-IP.pdf)
 
