@@ -2,16 +2,18 @@
 
 **Preparado para a equipe de informática, a ser utilizado somente após o aceite editorial.** A proposta contém 37 textos; nenhum é declarado homologado neste pacote. O site institucional explica, o Portal GRADIP será o canal de serviços digitais na estreia e o Júpiter mantém registros e operações acadêmicas.
 
+**Escopo da entrega:** alimentação dos títulos, textos, imagens autorizadas, links, documentos e estrutura de navegação no WordPress. A interface, a identidade visual, os componentes e a responsividade seguem o tema institucional já definido pela Informática. Não se propõem alterações no tema nem testes de homologação de seus componentes.
+
 ## 1. Preparação
 
 - Usar a versão aprovada do [índice](INDICE_PARA_REVISAO.md), com um arquivo por página. As fichas são documentos de conferência, não conteúdo público.
-- Confirmar a base e os endereços definitivos, incluindo a página inicial G00 e as oito seções expansíveis. Não assumir que `/site/graduacao/` esteja livre: é conteúdo da CCInt. Havendo conflito, selecionar nova rota e manter a mobilidade acessível no seu destino.
+- Confirmar a base e os endereços definitivos, incluindo a página inicial G00 e os oito grupos de conteúdo. Não assumir que `/site/graduacao/` esteja livre: é conteúdo da CCInt. Havendo conflito, selecionar nova rota e manter a mobilidade acessível no seu destino.
 - Criar backup do conteúdo e registrar URLs atuais de produção; usar ambiente de homologação sem indexação pública. Não utilizar dados pessoais reais para testes.
-- O menu Ensino → Graduação deve abrir G00. Preservar a ordem dos oito grupos conforme o mapa, com indicação de página ativa e expansão por teclado. Não criar páginas vazias só para representar os grupos.
+- O item Ensino → Graduação tem G00 como destino. Alimentar o menu existente com a ordem, os rótulos e os destinos dos oito grupos do mapa. Não criar páginas vazias só para representar os grupos.
 
 ### Menu lateral da Graduação
 
-Usar o [menu lateral especificado](MENU_LATERAL.md) em G00 e em todas as páginas internas. Reaproveitar a navegação vertical do tema: início clicável, oito grupos expansíveis, seção ativa aberta e item atual destacado. Em telas estreitas, apresentar o botão expansível “Menu da Graduação” antes do conteúdo. Renderizar a mesma árvore de destinos aprovados, sem duplicá-la dentro dos textos. A home mantém seus atalhos, e o menu permite navegar sem voltar a ela.
+O [menu lateral](MENU_LATERAL.md) reúne os rótulos e destinos para alimentar a navegação já existente no tema. A home e o menu remetem às mesmas páginas aprovadas, sem duplicar textos. A apresentação em computador e em celular segue a organização responsiva do tema institucional.
 
 ## 2. Inserir os textos
 
@@ -19,7 +21,7 @@ Usar o [menu lateral especificado](MENU_LATERAL.md) em G00 e em todas as página
 | --- | --- |
 | Título `#` | Título nativo da página (não repetir no corpo). |
 | `##` e `###` | Blocos de título H2/H3 em sequência. |
-| Parágrafo, lista e tabela | Blocos semânticos nativos; evitar HTML/CSS customizado desnecessário. |
+| Parágrafo, lista e tabela | Blocos correspondentes disponíveis no editor do WordPress. |
 | Link externo | Preservar URL verificada e rótulo descritivo; revalidar antes de publicar. |
 | Link interno relativo no Markdown | Manter o rótulo clicável; identificar a página pelo ID do arquivo, resolver com o [mapa de vínculos](MAPA_DE_LINKS_INTERNOS.md) e substituir o caminho relativo pela URL definitiva do WordPress. Não apontar ao GitHub ou à prévia. |
 
@@ -29,7 +31,7 @@ O conteúdo de `paginas/` será consolidado só depois do aceite. Até lá, use 
 
 ### G00 — entrada principal
 
-Abertura breve, seguida pelos sete atalhos principais (portal GRADIP, grade visual, contagem de créditos, calendário, atendimento, editais, CG). O restante pode ser organizado em blocos por público/tarefa e links simples. Evitar banner dominante, carrossel ou imagem contendo instruções; preservar a leitura inicial e a navegação responsiva. O primeiro atalho é o [Portal de Serviços dos Alunos (GRADIP)](https://gradip-plataforma-beta.gradip-usp.workers.dev/), com destino confirmado pelo Serviço de Graduação em 24/12/2026. O segundo e o terceiro atalhos são [Grade horária visual](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/grade-aluno) e [Contagem de créditos](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/contagem-creditos). Preservar esses três links HTTPS diretos, inclusive os fragmentos `#/aluno/…`, sem convertê-los em rotas internas do WordPress. A02 e A07 permanecem páginas-guia. A08 continua a página-guia. Reconfirmar disponibilidade em produção antes da publicação institucional.
+Abertura breve, seguida pelos sete atalhos principais (portal GRADIP, grade visual, contagem de créditos, calendário, atendimento, editais, CG). Os demais links estão organizados no texto por público e necessidade. Inserir no formato disponibilizado pelo tema. O primeiro atalho é o [Portal de Serviços dos Alunos (GRADIP)](https://gradip-plataforma-beta.gradip-usp.workers.dev/), com destino confirmado pelo Serviço de Graduação em 24/12/2026. O segundo e o terceiro atalhos são [Grade horária visual](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/grade-aluno) e [Contagem de créditos](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/contagem-creditos). Preservar esses três links HTTPS diretos, inclusive os fragmentos `#/aluno/…`, sem convertê-los em rotas internas do WordPress. A02 e A07 permanecem páginas-guia. A08 continua a página-guia. Reconfirmar disponibilidade em produção antes da publicação institucional.
 
 ### Publicações, avisos e CG
 
@@ -40,7 +42,7 @@ Abertura breve, seguida pelos sete atalhos principais (portal GRADIP, grade visu
 
 ### Documentos e arquivos
 
-Inserir somente versões oficialmente aprovadas; preferir link à fonte responsável. Rotular PDF/DOCX com assunto, versão e formato, conferir abertura, leitura acessível e vigência. A área de estágios ainda prepara sua proposta; nenhum modelo preliminar deve ser publicado. Não republicar listas nominais, dados pessoais e documentos internos. 
+Inserir somente versões oficialmente aprovadas; preferir link à fonte responsável. Rotular PDF/DOCX com assunto, versão e formato, conferir abertura, leitura acessível e vigência. A área de estágios ainda prepara sua proposta; nenhum modelo preliminar deve ser publicado. Não republicar listas nominais, dados pessoais e documentos internos. Na página de atendimento, identificar a equipe somente por nome e contato institucional, sem fotografias individuais. 
 
 ## 3. Redirecionamentos e preservação
 
@@ -49,15 +51,11 @@ Usar a [matriz das 24 rotas e destinos complementares](../planejamento/MAPA_DE_N
 ## 4. Aceite de implementação
 
 - [ ] Todas as páginas autorizadas possuem título, caminho definitivo, menu e conteúdo correspondentes ao aceite.
-- [ ] As verificações do [menu lateral](MENU_LATERAL.md#5-conferência-antes-da-publicação) foram realizadas, incluindo acesso direto, retorno pelo histórico, celular e teclado.
+- [ ] A hierarquia, os rótulos e os destinos do [menu lateral](MENU_LATERAL.md) correspondem às páginas aprovadas; home e menu apontam ao mesmo conteúdo.
 - [ ] Links internos levam ao conteúdo correto, externos são verificados, documentos abrem e não há destinos provisórios.
 - [ ] Assuntos repetidos remetem ao conteúdo canônico em vez de replicar instruções.
-- [ ] Desktop e celular: testar largura de 320 CSS px e zoom de 200%; texto e controles não se sobrepõem, tabelas largas podem rolar dentro do próprio bloco.
-- [ ] Navegar apenas por Tab, Shift+Tab, Enter e Espaço; menu e acordeões operáveis, foco visível e ordem coerente, sem armadilha de teclado.
-- [ ] Testar com leitor de tela uma jornada de ingresso, busca de grade e documentos; títulos, links, tabelas e estados são anunciados de forma compreensível.
-- [ ] Conferir contraste (WCAG AA: texto comum 4,5:1, grande 3:1), imagens com alternativa adequada e ausência de informação transmitida apenas pela cor.
-- [ ] Títulos hierárquicos, links descritivos, textos alternativos, contraste e tabelas de leitura adequada; não depender de cor ou imagem para dados essenciais.
-- [ ] Testes de jornada: candidato encontra ingresso; aluno encontra grade, matrícula, solicitação e estágio; concluinte encontra colação e diploma; cidadão encontra CG e atendimento.
+- [ ] Conferir os conteúdos inseridos no tema existente: títulos, links descritivos, descrições de imagens informativas e cabeçalhos de tabelas; não depender de imagens para transmitir instruções indispensáveis.
+- [ ] Verificar se os links para ingresso, grade, matrícula, solicitação, estágio, colação, diploma, CG e atendimento encaminham ao conteúdo aprovado.
 - [ ] GRADIP está em produção, com os serviços discente anunciados testados de ponta a ponta com dados sintéticos; nenhum link operacional encaminha ao ensaio ou à prévia de grade. A07/G00/A08 indicam exatamente os currículos homologados. Teste a consulta oficial, as três URLs diretas, solicitação e acompanhamento. Confirmar o tratamento dos protocolos anteriores e atualizar os endereços se houver domínio institucional definitivo.
 - [ ] Conteúdo e procedimentos locais foram conferidos; S05 e S07 têm responsáveis que podem atualizar avisos e documentos.
 - [ ] Redirecionamentos conferidos e sem ciclos; páginas existentes preservadas onde necessário; plano de reversão disponível.

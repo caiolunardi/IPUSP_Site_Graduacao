@@ -12,7 +12,7 @@
 
 ## Tratamento dos 36 achados
 
-**Corrigido** = alteração editorial conferida na proposta, não autorização para publicar. **Condicionado** = melhoria feita, mas exige prova ou confirmação. **Pendente** = a informação não foi introduzida como fato por faltar confirmação. Os códigos remetem aos arquivos do [índice](INDICE_PARA_REVISAO.md).
+**Corrigido** = alteração editorial conferida na proposta, não autorização para publicar. **Condicionado** = melhoria feita, mas exige prova ou confirmação. **Pendente** = a informação não foi introduzida como fato por faltar confirmação. **Fora do escopo editorial** = o achado diz respeito ao tema institucional, não à alimentação de conteúdo. Os códigos remetem aos arquivos do [índice](INDICE_PARA_REVISAO.md).
 
 | Achado | Estado | Tratamento e critério restante |
 | --- | --- | --- |
@@ -44,7 +44,7 @@
 | AUD-26 | Corrigido | S02 incorpora normas de estudante especial, estágio, colação, segunda via e duração do trancamento. Conferir todos os links antes da entrega. |
 | AUD-27 | Corrigido | G00 acrescenta habilitações, estrutura curricular, trancamentos, retorno, pesquisa, intercâmbio e gestão do curso sem duplicar o menu inteiro. |
 | AUD-28 | Condicionado | A02 esclarece grade de horário fixo e práticas variáveis. Mapa incorpora rota histórica 2016/2; decidir arquivo e verificar escopo da grade antes de publicar. |
-| AUD-29 | Corrigido documentalmente | Guia WordPress registra testes de largura, zoom, teclado, leitor de tela e contraste. O aceite real depende da interface implementada. |
+| AUD-29 | Fora do escopo editorial | Em 24/12/2026, definiu-se que a entrega apenas alimenta o tema institucional já estabelecido. Mantêm-se as orientações de acessibilidade do conteúdo; eventuais verificações técnicas do tema são de competência da Informática e não fazem parte deste pacote. A interface não foi homologada nesta revisão. |
 | AUD-30 | Corrigido documentalmente | O05 informa dedicação e público pertinentes à edição 2027/1 (Monitoria/PAP). Valores ficam nos editais; datas em S05. Revalidar ao encerrar edição. |
 | AUD-31 | Pendente | O04 referencia a página AEX; CCEx confirma se Janus é consulta e Júpiter é inscrição. Não generalizar orientação enquanto houver divergência. |
 | AUD-32 | Condicionado | O02 separa jornada local e regras gerais e simplifica a redação. Área de Estágios valida contato, documentos, assinaturas, prazos, AAC e versão definitiva. |
@@ -76,7 +76,7 @@
 1. **Caio/Serviço de Graduação:** revisar as 37 páginas pelo índice. Confirmar canais específicos, normas operacionais, calendário e texto. A cada ponto não confirmado alterar a página e sua ficha, sem criar cópia de instrução.
 2. **CG, CoC e demais áreas:** validar currículos, ATPA, abertura de habilitações, ouvinte/estudante especial, área de estágios, colação, composição e comunicados.
 3. **GRADIP:** antes do lançamento, conferir catálogo de formulários, grade ratificada, cálculo por matriz e habilitação, interfaces discentes, protocolos legados e links; remover marcações de ensaio das funções homologadas, sem ocultar limitações reais. Se algum requisito estiver fora de produção, adequar o texto e o atalho, não divulgar função como disponível.
-4. **Informática:** preparar a versão aprovada em WordPress, restaurar/rever arquivos, redirecionar as rotas antigas sem afetar CCInt, testar acessibilidade e navegar em celular/desktop. Revalidar editais e links externos no dia da implantação.
+4. **Informática:** preparar a versão aprovada em WordPress, restaurar/rever arquivos, redirecionar as rotas antigas sem afetar CCInt, conferir títulos, textos, mídias e destinos no tema institucional existente, sem propor alterações de interface. Revalidar editais e links externos no dia da implantação.
 
 ## Fontes adicionais consultadas
 

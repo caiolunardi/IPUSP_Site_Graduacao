@@ -6,9 +6,9 @@
 
 O site institucional explica o curso, seus procedimentos e oportunidades; o Portal GRADIP viabiliza solicitações e acompanhamento quando disponíveis; o Júpiter mantém as operações e os registros acadêmicos de sua competência. A navegação deve permitir que cada público chegue diretamente à tarefa pretendida, sem precisar conhecer a estrutura administrativa do Instituto.
 
-O índice abaixo preserva a navegação vertical por grupos já utilizada pelo template WordPress. Recomenda-se que os grupos funcionem como seções expansíveis, e não como novas páginas apenas para repetir listas. Há uma página inicial de Graduação, permanente, que acolhe os diferentes públicos e oferece atalhos às páginas existentes. O mapa propõe **37 páginas de conteúdo**, incluindo essa entrada, distribuídas em oito grupos. O número pode ser reduzido ou ampliado após a aprovação das divisões, sem perder cobertura.
+O índice abaixo organiza os grupos de assuntos para alimentação da navegação vertical já prevista pelo tema WordPress. Os grupos não são novas páginas apenas para repetir listas. Há uma página inicial de Graduação, permanente, que acolhe os diferentes públicos e oferece atalhos às páginas existentes. O mapa propõe **37 páginas de conteúdo**, incluindo essa entrada, distribuídas em oito grupos. O número pode ser reduzido ou ampliado após a aprovação das divisões, sem perder cobertura.
 
-A mesma navegação vertical deve acompanhar G00 e todas as páginas internas. O [esquema de menu lateral, versão móvel e comportamento](../entrega/MENU_LATERAL.md) detalha como implementar esta árvore no tema institucional, sem criar páginas adicionais.
+O [menu lateral](../entrega/MENU_LATERAL.md) reúne a hierarquia e os destinos para preenchimento da navegação institucional existente. A apresentação e a responsividade seguem o tema definido pela Informática, sem criar páginas adicionais ou propor mudanças de interface.
 
 ## 2. Árvore proposta
 
@@ -191,7 +191,7 @@ Também mapear, no momento da publicação, outras variantes de URL do site atua
 3. Aprovar a separação entre estágios curriculares e não obrigatórios, ingresso regular e estudante especial, bolsas acadêmicas e permanência.
 4. Confirmar se a identificação do currículo e o conteúdo de memória de turmas poderão ser oferecidos publicamente e como; sem listas de dados pessoais neste repositório.
 5. O endereço oficial discente do Portal GRADIP foi confirmado em 24/12/2026; confirmar a transição para produção prevista para o início de 2027, perfis e módulos efetivamente disponíveis. Não anunciar módulos não implantados.
-6. Confirmar a capacidade do template de exibir links principais e grupos expansíveis, mantendo navegação por teclado, indicação de página ativa e leitura responsiva. Proposta compatível com o modelo geral observado, mas não testada na interface.
+6. Conferir os rótulos e destinos ao alimentar o menu existente. A organização visual e a responsividade são as previstas no tema institucional; a entrega não inclui alterações de interface.
 
 7. Validar com a CG o protocolo de divulgação: publicar apenas materiais formalmente públicos e autorizados, com data, número ou título, situação de vigência e responsável pela atualização. Atas, pautas ou decisões individuais só entram quando autorizadas e adequadas à divulgação pública. Não expor dados pessoais de requerimentos, pareceres restritos, minutas ou documentos internos. Comunicados vigentes são exibidos em S07, os anteriores permanecem em arquivo identificado segundo a política de guarda. A TI deve permitir atualização simples pela equipe responsável.
 

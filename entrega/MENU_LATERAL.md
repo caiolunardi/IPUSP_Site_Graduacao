@@ -1,10 +1,10 @@
 # Menu lateral da Graduação
 
-Proposta de navegação para o WordPress do IPUSP. O menu acompanha o visitante tanto na página inicial como nas páginas internas da Graduação. A página inicial continua sendo a entrada orientada às tarefas; o menu lateral permite acessar qualquer assunto diretamente, sem voltar ao início.
+Organização do conteúdo para preenchimento do menu da Graduação no WordPress. A identidade visual, a interface, os componentes de navegação e a adaptação às diferentes telas já estão definidos pelo tema institucional; não estão em revisão nesta proposta.
 
 ## 1. Estrutura e destinos
 
-Abaixo está a hierarquia do menu, com links para os textos em revisão. É a mesma árvore do [mapa de navegação](../planejamento/MAPA_DE_NAVEGACAO.md), não uma segunda estrutura de páginas. Os endereços relativos dos arquivos servem à revisão no GitHub; na implantação, substituir pelos destinos WordPress aprovados.
+O menu utiliza a mesma hierarquia do [mapa de navegação](../planejamento/MAPA_DE_NAVEGACAO.md). Os links abaixo permitem conferir os textos no repositório. Na alimentação do WordPress, usar as URLs definitivas das páginas aprovadas, não os links do GitHub.
 
 - [Início da Graduação](../planejamento/etapa-08/textos/G00_GRADUACAO.md)
 - **Conheça o curso**
@@ -52,76 +52,29 @@ Abaixo está a hierarquia do menu, com links para os textos em revisão. É a me
   - [Perguntas frequentes](../planejamento/etapa-08/textos/S04_PERGUNTAS_FREQUENTES.md)
   - [Editais e avisos](../planejamento/etapa-08/textos/S05_EDITAIS_E_AVISOS.md)
 
-O item “Início da Graduação” leva a G00. Os oito títulos de grupo são controles de expansão, não páginas. Não acrescentar aos grupos cópias dos atalhos operacionais da home: o Portal GRADIP, a grade visual e a contagem de créditos continuam destacados em G00, com os respectivos guias A08, A02 e A07 no menu.
 
-## 2. Disposição no computador
+O item “Início da Graduação” corresponde à página G00. Os oito grupos organizam os assuntos; não são novos textos nem páginas adicionais. A home conserva seus atalhos diretos para os serviços do GRADIP e os demais links de orientação.
 
-```text
-┌────────────────────────────────────────────────────────────────────────────────┐
-│ Cabeçalho e navegação geral do IPUSP                                           │
-├────────────────────────────────────────────────────────────────────────────────┤
-│ Ensino > Graduação > Vida acadêmica > Grade horária                            │
-├───────────────────────────────────────┬────────────────────────────────────────┤
-│ Início da Graduação                   │ Grade horária                          │
-│ ▸ Conheça o curso                     │                                        │
-│ ▸ Como ingressar                      │ Conteúdo de A02, links e               │
-│ ▾ Vida acadêmica                      │ orientações pertinentes.               │
-│   Calendário acadêmico                │                                        │
-│   Grade horária  ← atual              │                                        │
-│   Matrícula e retificação             │                                        │
-│   …                                   │                                        │
-│ ▸ Formação e oportunidades            │                                        │
-│ ▸ Vida universitária e permanência    │                                        │
-│ ▸ Conclusão do curso e egressos       │                                        │
-│ ▸ Comissão de Graduação               │                                        │
-│ ▸ Informações e atendimento           │                                        │
-└───────────────────────────────────────┴────────────────────────────────────────┘
-```
+## 2. Distribuição do conteúdo no tema existente
 
-Esquema ilustrativo, sem dimensões obrigatórias. À esquerda, navegação; à direita, conteúdo principal. Ajustar as larguras à tipografia e aos componentes do tema. O conteúdo não deve perder espaço de leitura para acomodar rótulos longos; o menu pode quebrar linhas. A barra lateral permanece disponível em cada página, mas não precisa ficar presa ao topo durante a rolagem. Se a TI optar por posicionamento fixo ou aderente, deve ser possível alcançar todos os itens, inclusive com zoom e teclado.
-
-Na home, o conteúdo à direita é G00, com os atalhos de serviços e os blocos organizados por necessidade do visitante. Os oito grupos começam recolhidos. Em uma página interna, abrir inicialmente o grupo correspondente à página atual, deixando os demais recolhidos. Exemplo: o aluno que entra por um link direto para Grade horária encontra Vida acadêmica aberto e o item Grade horária destacado.
-
-## 3. Disposição no celular
+A Graduação terá dois pontos de entrada para as páginas de conteúdo: os links da página inicial e o menu lateral já disponibilizado pelo tema. Em ambos, cada item leva à mesma página de destino.
 
 ```text
-┌───────────────────────────┐
-│ Cabeçalho IPUSP           │
-│ Ensino > Graduação > …    │
-│ [ Menu da Graduação  ▾ ]  │
-├───────────────────────────┤
-│ Grade horária             │
-│                           │
-│ Conteúdo da página        │
-│ Links e orientações       │
-└───────────────────────────┘
+Ensino > Graduação
+
+Menu lateral existente            Conteúdo da página
+──────────────────────            ──────────────────────────────
+Início da Graduação               Título
+Conheça o curso                   Texto aprovado
+Como ingressar                    Links e documentos pertinentes
+Vida acadêmica
+Formação e oportunidades
+Vida universitária e permanência
+Conclusão do curso e egressos
+Comissão de Graduação
+Informações e atendimento
 ```
 
-Quando não houver largura para duas colunas, o menu passa para antes do conteúdo, como um botão “Menu da Graduação”. Fechado por padrão; ao abrir, os grupos aparecem em fluxo normal acima do conteúdo, sem cobrir o texto. A seção da página atual já estará expandida. Ao seguir um link, a página de destino inicia com o menu fechado e seu conteúdo disponível. O botão é diferente do menu geral do IPUSP e tem rótulo visível.
+A disposição acima identifica as áreas de conteúdo, sem definir dimensões, estilos ou comportamento dos componentes. No celular, o mesmo conteúdo utiliza a apresentação responsiva já prevista no tema WordPress. Não é necessário criar um novo menu, alterar a interface, escrever código adicional ou estabelecer critérios de homologação do tema para esta entrega.
 
-## 4. Comportamento e acessibilidade
-
-- Manter a mesma ordem, rótulos e destinos de navegação em todas as páginas de Graduação, inclusive G00. Usar um único menu gerenciado no WordPress ou componente compartilhado, sem copiar HTML para os 37 textos.
-- Cada grupo expande ou recolhe seus links ao clicar no título do grupo. Pode-se abrir outro grupo sem perder o contexto do atual. Ao acessar outra página (inclusive via favorito, pesquisa, histórico ou link externo), calcular o grupo e a página ativa pelo destino real.
-- Identificar a página atual com destaque textual/visual e `aria-current="page"`, não apenas por cor. Usar HTML semântico: região `nav` identificada como “Navegação da Graduação”, listas aninhadas, botões com `aria-expanded` e `aria-controls` coerentes e links normais. Não usar papel ARIA de menu de aplicativo.
-- Permitir navegação por Tab/Shift+Tab, ativação de botões por Enter/Espaço e de links por Enter; foco visível, itens ocultos fora da sequência de tabulação. Recolher uma seção sem deixar foco em elemento oculto. Prever um link “Ir para o conteúdo” antes da navegação repetida.
-- O funcionamento não depende de passar o mouse sobre um item. Se o script de expansão falhar, preferir apresentar os links visíveis em vez de tornar todo o menu inacessível.
-- Quando uma página ainda não está autorizada, não exibir seu item nem links para ela na home e nas remissões. Em particular, S07 só entra com comunicado autorizado; O02 aguarda a Área de Estágios. Não publicar grupos vazios. Quando o destino estiver aprovado, reativar os vínculos no mesmo menu.
-- Usar o cabeçalho, a identidade visual, as migalhas de pão (caminho da página) e os componentes já existentes no tema institucional. Este documento define o comportamento da navegação, não uma nova identidade visual.
-
-Referência técnica para a TI: [W3C — navegação com seções expansíveis (ARIA APG)](https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/examples/disclosure-navigation/). Usar como referência de comportamento, não como código homologado para o tema.
-
-## 5. Conferência antes da publicação
-
-| Situação | Resultado esperado |
-| --- | --- |
-| Abrir a home diretamente | O conteúdo e os atalhos de G00 aparecem; todas as seções autorizadas estão disponíveis no menu. |
-| Acessar Grade horária por URL direta | Vida acadêmica abre e Grade horária é o único item marcado como atual. |
-| Passar de Grade horária a Diplomas pelo menu | O destino abre sem voltar à home; Conclusão do curso e egressos fica expandido e Diplomas fica marcado. |
-| Voltar pelo histórico ou recarregar | Destaque e grupo correspondem à página exibida, sem depender de clique anterior. |
-| Navegar em largura de 320 CSS px ou com zoom de 200% | Menu acionável e conteúdo legível; nenhuma sobreposição ou rolagem horizontal imposta pelo menu; todos os itens alcançáveis. |
-| Navegar só por teclado e leitor de tela | Grupo, estado expandido/recolhido, página atual e links são anunciados; o visitante pode pular diretamente ao conteúdo. |
-| Página não aprovada | Sem link quebrado, placeholder ou destino de rascunho no site público. |
-| Conferir links após implantação | Cada página autorizada está representada uma vez, com destino WordPress correto; os três atalhos operacionais do GRADIP continuam na home. |
-
-O menu e os textos são partes da mesma entrega, condicionadas à aprovação institucional e à conferência no ambiente de homologação.
+Preencher somente itens com página aprovada. O conteúdo de Estágios não obrigatórios (O02) aguarda a Área de Estágios; Comunicados e deliberações da CG (S07) deve ser publicado quando houver material autorizado. Até lá, omitir os respectivos vínculos públicos. A árvore de revisão conserva os dois destinos para planejamento.
