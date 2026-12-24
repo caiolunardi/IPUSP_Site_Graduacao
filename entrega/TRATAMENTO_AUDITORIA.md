@@ -48,7 +48,7 @@
 | AUD-30 | Corrigido documentalmente | O05 informa dedicação e público pertinentes à edição 2027/1 (Monitoria/PAP). Valores ficam nos editais; datas em S05. Revalidar ao encerrar edição. |
 | AUD-31 | Pendente | O04 referencia a página AEX; Responsável informou em 24/12/2026 que Janus é usado administrativamente pela CCEx e indicou Júpiter como hipótese para inscrição discente. CCEx confirma o fluxo e canal. Não generalizar orientação enquanto houver divergência. |
 | AUD-32 | Condicionado | O02 separa jornada local e regras gerais e simplifica a redação. Área de Estágios valida contato, documentos, assinaturas, prazos, AAC e versão definitiva. |
-| AUD-33 | Condicionado | S01 recupera bloco e andar das fontes de origem; confirmar endereço/prazos. V03 não lista isenções de 2014 como vigentes. Validar hipóteses e formulário BUSP. |
+| AUD-33 | Condicionado | S01 recupera bloco e andar das fontes de origem; confirmar endereço/prazos. V03 não lista isenções de 2014 como vigentes. Segunda via BUSP pelo formulário GRADIP confirmada pelo responsável em 24/12/2026; validar hipóteses de cobrança e funcionamento do formulário na versão publicada. |
 | AUD-34 | Corrigido | Links com rótulo JúpiterWeb nas páginas afetadas levam ao sistema, não à página-guia A08. |
 | AUD-35 | Corrigido editorialmente | As 37 minutas passam por revisão de linguagem; menos remissões mecânicas, FAQ responde diretamente, datas e regras distinguem fontes. Aceite de estilo por leitura humana, não detector de IA. |
 | AUD-36 | Corrigido | Ficha S03 aponta P02, documentos de etapa reconhecem sete atalhos, mapa e fichas de links regenerados a partir dos textos. |

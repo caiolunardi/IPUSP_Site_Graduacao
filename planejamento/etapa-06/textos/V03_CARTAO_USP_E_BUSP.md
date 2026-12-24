@@ -17,7 +17,7 @@ O BUSP permite o uso gratuito de determinadas linhas circulares que conectam a C
 
 1. Para a primeira via, entre no JúpiterWeb e escolha Cartão USP, depois Solicitação Bilhete USP.
 2. Acompanhe a solicitação e as orientações de retirada.
-3. Para segunda via, acesse o Portal GRADIP pelo link em [Portal GRADIP e sistemas USP](../../etapa-05/textos/A08_PORTAL_GRADIP_E_SISTEMAS_USP.md). A cobrança depende do motivo; cartões defeituosos têm reposição sem custo segundo a Prefeitura do campus.
+3. Para segunda via, acesse o [Portal de Serviços dos Alunos (GRADIP)](https://gradip-plataforma-beta.gradip-usp.workers.dev/) e preencha o formulário de segunda via do BUSP. A cobrança depende do motivo; cartões defeituosos têm reposição sem custo segundo a Prefeitura do campus.
 
 Estudantes visitantes ou em intercâmbio devem consultar a Unidade sobre a solicitação adequada ao vínculo.
 

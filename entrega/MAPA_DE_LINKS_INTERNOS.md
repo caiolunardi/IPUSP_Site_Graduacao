@@ -8,7 +8,7 @@ Ao implantar: preservar a posição e o rótulo dos links já inseridos, privile
 
 | Serviço | Endereço oficial proposto | Páginas onde aparece |
 | --- | --- | --- |
-| Portal de Serviços dos Alunos | [Acessar](https://gradip-plataforma-beta.gradip-usp.workers.dev/) | G00, A04, A05, A06, A08 e D01 |
+| Portal de Serviços dos Alunos | [Acessar](https://gradip-plataforma-beta.gradip-usp.workers.dev/) | G00, A04, A05, A06, A08, D01 e V03 |
 | Grade horária visual | [Acessar](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/grade-aluno) | G00, A02 e A08 |
 | Contagem de créditos | [Acessar](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/contagem-creditos) | G00, A07 e A08 |
 | WhatsApp institucional | [Conversar](https://wa.me/551130914177) | G00 e S01 |
@@ -281,7 +281,6 @@ Os atalhos de grade e contagem nas páginas principais devem ser testados antes 
 | Rótulo no texto | Destino editorial |
 | --- | --- |
 | Serviço de Graduação | [S01 — Serviço de Graduação e documentos](../planejamento/etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) |
-| Portal GRADIP e sistemas USP | [A08 — Portal GRADIP e sistemas USP](../planejamento/etapa-05/textos/A08_PORTAL_GRADIP_E_SISTEMAS_USP.md) |
 | Apoio à permanência e acessibilidade | [V01 — Apoio à permanência e acessibilidade](../planejamento/etapa-06/textos/V01_APOIO_A_PERMANENCIA_E_ACESSIBILIDADE.md) |
 
 ## V04 — [Biblioteca e recursos de estudo](../planejamento/etapa-06/textos/V04_BIBLIOTECA_E_RECURSOS_DE_ESTUDO.md)
