@@ -24,6 +24,6 @@ Se não participou da matrícula interativa, procure o [Serviço de Graduação]
 
 ## Retificação
 
-Na retificação é possível corrigir a matrícula, solicitando inclusão ou retirada de disciplinas no prazo definido pelo IPUSP. Após o processamento, confira a situação no Júpiter.
+Na retificação é possível corrigir a matrícula, solicitando inclusão ou retirada de disciplinas no prazo definido pelo IPUSP. O procedimento é realizado pelo JúpiterWeb, sem formulário separado no GRADIP. Após o processamento, confira a situação da matrícula.
 
 Para desistir de uma disciplina, veja [Exclusão e trancamentos](A04_EXCLUSAO_E_TRANCAMENTOS.md). Para entender o acompanhamento de créditos e os requisitos do currículo, consulte [Créditos e acompanhamento curricular](A07_CREDITOS_E_ACOMPANHAMENTO_CURRICULAR.md).

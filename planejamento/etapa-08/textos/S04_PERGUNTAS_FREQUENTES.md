@@ -12,7 +12,7 @@ A modalidade de estudante especial existe na USP, mas o IPUSP não oferece vagas
 
 ### Como faço minha matrícula ou solicito uma disciplina?
 
-Entre no Júpiter durante a interação de matrícula, escolha as turmas e salve a inscrição. Na fase de requerimentos ou retificação, siga os prazos do semestre. Veja [Matrícula e retificação](../../etapa-05/textos/A03_MATRICULA_E_RETIFICACAO.md). Se você acabou de ingressar, siga o [roteiro para ingressantes](../../etapa-04/textos/I04_PRIMEIROS_PASSOS_DOS_INGRESSANTES.md).
+Entre no Júpiter durante a interação de matrícula, escolha as turmas e salve a inscrição. Na fase de requerimentos ou retificação, utilize o Júpiter e siga os prazos do semestre. Veja [Matrícula e retificação](../../etapa-05/textos/A03_MATRICULA_E_RETIFICACAO.md). Se você acabou de ingressar, siga o [roteiro para ingressantes](../../etapa-04/textos/I04_PRIMEIROS_PASSOS_DOS_INGRESSANTES.md).
 
 ### Como saber em quais disciplinas estou matriculado?
 
