@@ -1,0 +1,32 @@
+# Pendências para validação institucional
+
+**Roteiro de decisões antes de encaminhar conteúdo à informática.** Nenhum dos itens a seguir impede a leitura e revisão da proposta completa. Os bloqueios são específicos à publicação dos textos afetados, não à produção dos demais. As fichas conservam o detalhamento e as fontes, e o [índice de revisão](INDICE_PARA_REVISAO.md) abre cada página.
+
+| Prioridade | Decisão / evidência de fechamento | Área sugerida | Páginas |
+| --- | --- | --- | --- |
+| Alta | Ratificar mapa, títulos, grupos e separação de públicos; escolher uma base de URL que não conflite com a CCInt em /site/graduacao/. Registrar os destinos definitivos e os redirecionamentos. | Serviço de Graduação e TI / CCInt | G00, todas, O06 |
+| Alta | Confirmar PPPs oficiais por currículo 47011/47012/47013, habilitação, transições e os totais divergentes entre PPPs e Júpiter (estágios, créditos-trabalho, AEX, ATPA, PCC). Autorizar links aos PPPs, não às versões de trabalho. | CG, CoC e Serviço de Graduação | C01–C03, A06–A07, O01, D01 |
+| Alta | Definir condições, janela e canal de abertura de Bacharelado/Licenciatura e aprovação de atividades formativas/aproveitamento. Não repetir condições antigas nem presumir equivalência automática de componentes. | CG/CoC, Serviço de Graduação, CCEx | C02–C03, A06, O01, O04 |
+| Alta | Confirmar endereço estável do Portal GRADIP, públicos autorizados e operações realmente implantadas; decidir a transição para o acesso oficial. Até lá, linkar A08 e atendimento, sem anunciar serviço ativo não testado. | Serviço de Graduação e TI | G00, A08, A06, A02–A05, S01, D01, I04 |
+| Alta | Validar rotina por fase de matrícula/requerimento/retificação; exclusão, trancamento (inclusive duração/exceções) e cancelamento/retorno. Fixar orientações e canais únicos. | Serviço de Graduação, CG | A01–A05, A07, I04, S04 |
+| Alta | Conferir calendário 2027 e prazos locais. Obter grade horária ratificada, semestre e versão; manter reserva de salas como serviço distinto da grade. | Serviço de Graduação | A01–A03, G00, S05 |
+| Alta | Validar oferta/condições de estudante especial, eventual ouvinte, portador de diploma e edição dos processos de ingresso e transferência. Atualizar editais, resultados, retificações e fluxo de ingresso; preservar apenas materiais de recepção atualizados. | CG, Serviço de Graduação, FUVEST/PRG | I01–I04, S04–S05 |
+| Alta | **Estágios não obrigatórios:** incorporar a proposta que a Área de Estágios está preparando; revisar recomendação de semestre, jornada combinada, prazos, documentos, forma de assinatura, vigência inicial/prorrogação, cobertura, rescisão e AAC. Validar seis modelos e representante institucional. Não publicar a minuta enquanto houver conflito. | Área de Estágios / CG | O02, O01, A06, S01 |
+| Alta | Confirmar colação por habilitação, conferência de ENADE, documentos, procuração/casos especiais, certificado, formato de registro, acesso do egresso e transição para diploma digital. Para 2ª via usar Res.8766/2025, validar taxa, canal, autenticação e rotina local. | Serviço de Graduação, Assistência Acadêmica, Direção, Secretaria Geral | D01–D03, S01 |
+| Alta | Confirmar horário de atendimento, endereço, contatos, equipe, prazos de documentos e critérios por vínculo (divergência de horário entre prévia e produção). | Serviço de Graduação | S01, A08 |
+| Alta | Validar competências, nomes/composição/mandatos e canal oficial da CG; definir quem publica comunicados e deliberações autorizadas, calendário e política de arquivo. Não publicar dados de processos individuais. | CG, Assistência Acadêmica | S03, S06–S07, S02 |
+| Média | Conferir condições e documentos vigentes de Monitoria IPUSP, PEEG, PAP–Tutoria, PUB, IC, extensão e intercâmbio; no índice só anunciar oferta confirmada, separar inscrições de docentes e estudantes. Confirmar canal AEX diante de divergência Janus/Júpiter. | CG/CCEx/CCInt/Comissão de Pesquisa e Inovação e Pró-Reitorias | O03–O07, S05 |
+| Média | Validar PAPFE 2027, assistência, acessibilidade, passe escolar (transição para Portal de Serviços prevista em 18/01/2027), Cartão/BUSP, Pró-Aluno, Biblioteca e canais de apoio. Não copiar valores, horários ou instruções de edições antigas. | PRIP, CIP, TI, Biblioteca e Prefeitura do Campus | V01–V04 |
+| Média | Selecionar mídias e iniciativas estudantis vigentes, acessíveis e autorizadas; decidir tratamento do acervo histórico de egressos, sem expandir divulgação nominal. | Serviço de Graduação, responsáveis por iniciativas e acervo | C01, V02, D03 |
+| Alta | Verificar todos os destinos externos antes de publicar, principalmente os 5 da FUVEST e 1 do MEC que responderam 503 na checagem direta e o verificador de diploma digital; validar sistemas autenticados com perfis de teste autorizados. | Serviço de Graduação / TI | I01, I02, S02, D02, A08 e serviços |
+| Alta | Revalidar datas e turnos de publicação de S05 no dia da implantação, confirmar manutenção editorial e responsável substituto de cada grupo. Somente consolidar páginas com aceite registrado. | Serviço de Graduação / áreas emissoras / TI | S05, S07 e todas |
+
+## Ordem sugerida da revisão
+
+1. Leitura rápida do índice e da organização geral.
+2. Validação dos procedimentos que o Serviço de Graduação controla.
+3. Encaminhamento dos blocos especializados às áreas competentes.
+4. Correção de textos e fichas conforme as confirmações.
+5. Ratificação dos links, migração e responsáveis na preparação do lote final.
+
+Evitar transformar o ponto de entrega em compromisso de publicação de conteúdo que ainda dependa de decisão.

@@ -8,7 +8,7 @@
 
 | Informação | Fonte | Situação |
 | --- | --- | --- |
-| Transferência interna para 2027 e canal oficial | [FUVEST — processo IPUSP 2027](https://www.fuvest.br/transferencia-interna-ipusp-2027-aberto-o-processo-seletivo-de-transferencia-interna-para-psicologia/); [Edital IP/ATAC 43/2026](https://www.ip.usp.br/site/wp-content/uploads/2026/12/Edital-Transferencia-Interna-IP.pdf), itens 1 a 5 | Edição confirmada pelo edital; referência e código provenientes do PDF oficial, não do cabeçalho divergente do site atual. A página não afirma que inscrições estão abertas quando vier a ser publicada. |
+| Transferência interna para 2027 e canal oficial | [FUVEST — processo IPUSP 2027](https://www.fuvest.br/transferencia-ipusp/); [Edital IP/ATAC 43/2026](https://www.ip.usp.br/site/wp-content/uploads/2026/12/Edital-Transferencia-Interna-IP.pdf), itens 1 a 5 | Edição confirmada pelo edital; referência e código provenientes do PDF oficial, não do cabeçalho divergente do site atual. A página não afirma que inscrições estão abertas quando vier a ser publicada. |
 | Transferência externa, participantes, critérios e etapas | [PRG — Transferência Externa USP](https://prg.usp.br/transferencia-externa-usp/) e [FUVEST](https://www.fuvest.br/transferencia/) | Fonte central; não anunciar vagas IP específicas sem edital. |
 
 ## Links internos

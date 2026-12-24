@@ -1,0 +1,57 @@
+# Guia de implantação em WordPress
+
+**Preparado para a equipe de informática, a ser utilizado somente após o aceite editorial.** A proposta contém 37 textos; nenhum é declarado homologado neste pacote. O site institucional explica, o Portal GRADIP presta serviços quando implantados e o Júpiter mantém registros e operações acadêmicas.
+
+## 1. Preparação
+
+- Usar a versão aprovada do [índice](INDICE_PARA_REVISAO.md), com um arquivo por página. As fichas são documentos de conferência, não conteúdo público.
+- Confirmar a base e os endereços definitivos, incluindo a página inicial G00 e as oito seções expansíveis. Não assumir que `/site/graduacao/` esteja livre: é conteúdo da CCInt. Havendo conflito, selecionar nova rota e manter a mobilidade acessível no seu destino.
+- Criar backup do conteúdo e registrar URLs atuais de produção; usar ambiente de homologação sem indexação pública. Não utilizar dados pessoais reais para testes.
+- O menu Ensino → Graduação deve abrir G00. Preservar a ordem dos oito grupos conforme o mapa, com indicação de página ativa e expansão por teclado. Não criar páginas vazias só para representar os grupos.
+
+## 2. Inserir os textos
+
+| Elemento no Markdown | Elemento WordPress |
+| --- | --- |
+| Título `#` | Título nativo da página (não repetir no corpo). |
+| `##` e `###` | Blocos de título H2/H3 em sequência. |
+| Parágrafo, lista e tabela | Blocos semânticos nativos; evitar HTML/CSS customizado desnecessário. |
+| Link externo | Preservar URL verificada e rótulo descritivo; revalidar antes de publicar. |
+| Rótulo interno identificado | Resolver com o [mapa de vínculos](MAPA_DE_LINKS_INTERNOS.md) e as URLs definitivas, sem apontar a GitHub ou prévia. |
+
+O conteúdo de `paginas/` será consolidado só depois do aceite. Até lá, use o índice para revisão, não para copiar todas as minutas indiscriminadamente.
+
+### G00 — entrada principal
+
+Abertura breve, seguida pelos seis atalhos principais (GRADIP/sistemas, calendário, grade, atendimento, editais, CG). O restante pode ser organizado em blocos por público/tarefa e links simples. Evitar banner dominante, carrossel ou imagem contendo instruções; preservar a leitura inicial e a navegação responsiva. Se o GRADIP tiver URL estável homologada, o atalho operacional pode ligar diretamente ao portal; A08 continua a página-guia.
+
+### Publicações, avisos e CG
+
+- S05: usar entradas datadas por processo/edição, com área responsável, publicação, situação, próximo prazo, retificação e destino original. Arquivar publicações encerradas sem apresentá-las como inscrições abertas.
+- S07: publicar apenas comunicados, deliberações e orientações formalmente autorizados; identificar origem, data, vigência e eventual substituição. Não divulgar requerimentos individuais.
+- S06: composição, atribuições, mandatos e canal institucional conforme validação da CG.
+- Caso o template ofereça posts/categorias, usar registros reutilizáveis por assunto, sem multiplicar PDFs e regras em páginas diferentes. Mudanças da fonte devem ser refletidas no índice correspondente.
+
+### Documentos e arquivos
+
+Inserir somente versões oficialmente aprovadas; preferir link à fonte responsável. Rotular PDF/DOCX com assunto, versão e formato, conferir abertura, leitura acessível e vigência. A área de estágios ainda prepara sua proposta; nenhum modelo preliminar deve ser publicado. Não republicar listas nominais, dados pessoais e documentos internos. 
+
+## 3. Redirecionamentos e preservação
+
+Usar a [matriz das 24 rotas e destinos complementares](../planejamento/MAPA_DE_NAVEGACAO.md#5-migração-e-redirecionamentos-propostos). Confirmar as equivalentes em produção. Links permanentes de páginas fundidas, por exemplo diplomas/segunda via, podem apontar à seção de destino se a estrutura oferecer âncoras estáveis. Preservar páginas de outras áreas, arquivos históricos e a trilha de documentos. Não redirecionar listas de formandos ou resultados indiscriminadamente; decidir curadoria/guarda/acesso primeiro. Não despublicar uma página antiga antes de validar o novo destino e o plano de reversão.
+
+## 4. Aceite de implementação
+
+- [ ] Todas as páginas autorizadas possuem título, caminho definitivo, menu e conteúdo correspondentes ao aceite.
+- [ ] Links internos levam ao conteúdo correto, externos são verificados, documentos abrem e não há destinos provisórios.
+- [ ] Assuntos repetidos remetem ao conteúdo canônico em vez de replicar instruções.
+- [ ] Navegação funciona em desktop e celular; teclas Tab/Enter, foco visível, ordem de leitura e controles expansíveis operáveis por teclado.
+- [ ] Títulos hierárquicos, links descritivos, textos alternativos, contraste e tabelas de leitura adequada; não depender de cor ou imagem para dados essenciais.
+- [ ] Testes de jornada: candidato encontra ingresso; aluno encontra grade, matrícula, solicitação e estágio; concluinte encontra colação e diploma; cidadão encontra CG e atendimento.
+- [ ] Conteúdo e procedimentos locais foram conferidos; S05 e S07 têm responsáveis que podem atualizar avisos e documentos.
+- [ ] Redirecionamentos conferidos e sem ciclos; páginas existentes preservadas onde necessário; plano de reversão disponível.
+- [ ] Somente após aceite institucional e técnico, autorizar publicação. Confirmar navegação e links novamente após implantação.
+
+## 5. Manutenção
+
+Usar as fichas como registro de origem e responsáveis, indicar titular/substituto por página. Revisar antes de cada semestre e quando houver alteração de norma, prazo, horário, serviço ou página de destino. Acompanhar editais ativos durante os períodos de inscrição e resultado; atualizar os antigos para situação encerrada. Alterar cada regra em sua página canônica e manter o índice de referências consistente.

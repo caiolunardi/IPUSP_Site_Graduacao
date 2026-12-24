@@ -1,0 +1,54 @@
+# Ficha editorial — S04 Perguntas frequentes
+
+**Não publicar esta ficha no site.** Texto: [S04_PERGUNTAS_FREQUENTES.md](../textos/S04_PERGUNTAS_FREQUENTES.md).
+
+| Campo | Informação |
+| --- | --- |
+| Destino proposto | `/graduacao/perguntas-frequentes/` (endereço definitivo a confirmar) |
+| Origem | P24 e dúvidas apontadas no inventário |
+| Público | Candidatos, estudantes e egressos |
+| Responsável editorial sugerido | Serviço de Graduação |
+| Situação | Proposta para validação institucional |
+| Conferência | 23/12/2026, horário de São Paulo |
+
+## Fontes e verificação
+
+O [FAQ antigo](https://www.ip.usp.br/site/faq-2/) mistura datas 2020/2021, currículo específico, créditos, matrícula, notas, ouvinte e estudante especial. Todas as categorias inventariadas foram encaminhadas às páginas canônicas, sem recuperar datas ou tramitação antigas. A FAQ acrescenta dúvidas de conclusão, serviços e apoio.
+
+## Links internos a resolver na entrega
+
+| Rótulo no texto | Destino |
+| --- | --- |
+| Formas de ingresso | I01 |
+| Transferência interna e externa | I02 |
+| Estudante especial | I03 |
+| Matrícula e retificação | A03 |
+| Primeiros passos dos ingressantes | I04 |
+| Portal GRADIP e sistemas USP | A08 |
+| Grade horária | A02 |
+| Calendário acadêmico | A01 |
+| Estrutura curricular e disciplinas | C03 |
+| Créditos e acompanhamento curricular | A07 |
+| Exclusão e trancamentos | A04 |
+| Cancelamento, reativação e retorno | A05 |
+| Requerimentos acadêmicos | A06 |
+| Cartão USP e BUSP | V03 |
+| Bolsas de formação | O07 |
+| Estágios curriculares | O01 |
+| Estágios não obrigatórios | O02 |
+| Apoio à permanência e acessibilidade | V01 |
+| Conclusão e colação de grau | D01 |
+| Diplomas | D02 |
+| Serviço de Graduação e documentos | S01 |
+| Editais e avisos | S05 |
+| Comunicados e deliberações da CG | S07 |
+| Serviço de Graduação | S01 |
+| JúpiterWeb | A08 |
+
+## Pendências antes de aprovar
+
+Revisar perguntas com quem atua no atendimento. Confirmar posição atual sobre ouvinte/estudante especial. Manter respostas curtas; atualizar a regra somente na página canônica.
+
+## Inserção e manutenção
+
+Usar título nativo WordPress, subtítulos hierárquicos e links descritivos; designar titular e substituto para manutenção. Não publicar esta ficha.

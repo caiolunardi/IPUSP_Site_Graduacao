@@ -12,7 +12,7 @@ Você também pode consultar o [Calendário Escolar de 2027 no JúpiterWeb](http
 
 Alguns procedimentos da graduação seguem orientações específicas do Instituto de Psicologia, além das datas gerais da Universidade. Consulte os editais e avisos do Serviço de Graduação e da Comissão de Graduação referentes ao procedimento de seu interesse.
 
-Os candidatos a ingresso ou transferência devem observar também as datas do edital do respectivo processo seletivo.
+Os candidatos a ingresso ou transferência devem observar também as datas do edital do respectivo processo seletivo. Consulte Formas de ingresso e Transferência interna e externa.
 
 ## Calendário de 2026
 
