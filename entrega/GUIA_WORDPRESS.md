@@ -25,7 +25,7 @@ O conteúdo de `paginas/` será consolidado só depois do aceite. Até lá, use 
 
 ### G00 — entrada principal
 
-Abertura breve, seguida pelos seis atalhos principais (GRADIP/sistemas, calendário, grade, atendimento, editais, CG). O restante pode ser organizado em blocos por público/tarefa e links simples. Evitar banner dominante, carrossel ou imagem contendo instruções; preservar a leitura inicial e a navegação responsiva. Se o GRADIP tiver URL estável homologada, o atalho operacional pode ligar diretamente ao portal; A08 continua a página-guia.
+Abertura breve, seguida pelos seis atalhos principais (GRADIP/sistemas, calendário, grade, atendimento, editais, CG). O restante pode ser organizado em blocos por público/tarefa e links simples. Evitar banner dominante, carrossel ou imagem contendo instruções; preservar a leitura inicial e a navegação responsiva. O primeiro atalho é o [Portal de Serviços dos Alunos (GRADIP)](https://gradip-plataforma-beta.gradip-usp.workers.dev/), com destino confirmado pelo Serviço de Graduação em 24/12/2026. Preservar esse link HTTPS direto, sem convertê-lo em rota interna do WordPress. A08 continua a página-guia. Reconfirmar disponibilidade em produção antes da publicação institucional.
 
 ### Publicações, avisos e CG
 

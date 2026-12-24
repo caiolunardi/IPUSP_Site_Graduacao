@@ -110,3 +110,11 @@
 | O02 | [Destino](https://www2.camara.leg.br/legin/fed/lei/2008/lei-11788-25-setembro-2008-581200-normaatualizada-pl.html) | 206 | Resposta direta; conferir vigência e finalidade |
 
 Antes da publicação, a informática deve reconferir os destinos externos no ambiente de implantação, com atenção a documentos oficiais, portais autenticados e os seis 503. Não considerar o HTTP 200 equivalente a homologação.
+
+## Complemento em 24/12/2026
+
+| Páginas | URL consultada | HTTP | Observação |
+| --- | --- | --- | --- |
+| G00, A08 | [Portal de Serviços dos Alunos (GRADIP)](https://gradip-plataforma-beta.gradip-usp.workers.dev/) | 200 | Endereço oficial indicado pelo Serviço de Graduação; título GRADIP — Plataforma Beta. Sem login ou teste funcional. |
+
+Total atualizado: 98 destinos HTTPS distintos, 92 respostas 200/206 e seis 503. Reconfirmar implantação em produção prevista para início de 2027 antes da publicação institucional.

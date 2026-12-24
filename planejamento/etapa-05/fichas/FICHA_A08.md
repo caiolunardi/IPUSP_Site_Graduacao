@@ -13,7 +13,9 @@
 
 ## Fontes e verificação
 
-Júpiter público e telas de autenticação acessíveis; PRG primeiro acesso explica Número USP/Senha Única, e-Disciplinas é ambiente virtual institucional. id.usp.br apresenta primeiro acesso/recuperação. Não foi confirmada nesta rodada a URL definitiva e a disponibilidade de módulos públicos GRADIP; a seção não anuncia acesso inexistente.
+Júpiter público e telas de autenticação acessíveis; PRG primeiro acesso explica Número USP/Senha Única, e-Disciplinas é ambiente virtual institucional. id.usp.br apresenta primeiro acesso/recuperação. Na revisão de 24/12/2026, o Serviço de Graduação confirmou o endereço oficial do Portal de Serviços dos Alunos; o novo portal tem entrada em produção prevista para o início de 2027. Acesso HTTP público direto retornou 200 e título GRADIP — Plataforma Beta. Não foi testado acesso autenticado nem confirmada a lista de módulos ativos.
+
+- [Portal de Serviços dos Alunos — GRADIP](https://gradip-plataforma-beta.gradip-usp.workers.dev/)
 
 - [JúpiterWeb](https://uspdigital.usp.br/jupiterweb/)
 - [PRG primeiro acesso](https://prg.usp.br/jupiterweb-primeiro-acesso/)
@@ -32,7 +34,7 @@ Resolver no índice final; não criar hiperlinks fictícios ou publicar conteúd
 
 ## Pendências antes de aprovar
 
-Bloqueia aprovação da seção Portal GRADIP: Serviço/TI devem confirmar endereço estável, público, canais efetivos e lista de serviços: pedido, acompanhamento e autenticação por perfil. Substituir orientação transitória por ação de acesso quando validada. Acesso restrito de servidores não deve ser anunciado como serviço discente.
+Endereço discente confirmado pelo Serviço de Graduação. Antes de publicar a página institucional, Serviço/TI devem confirmar implantação em produção, acesso por perfil, canais efetivos e lista de serviços disponíveis. Não anunciar funcionalidade não homologada. Acesso restrito de servidores não deve ser anunciado como serviço discente.
 
 ## Inserção e manutenção
 
