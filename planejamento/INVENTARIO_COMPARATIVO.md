@@ -37,6 +37,15 @@ As rotas abaixo são caminhos relativos do ambiente de prévia e servem para loc
 | P23 | 2ª via de diploma — `/diploma/` | Conteúdo de expedição de 1ª/2ª via e revalidação igual ao P10. | Fundir e redirecionar ao tópico correspondente de D02. | D02 |
 | P24 | FAQ — `/faq-2/` | Dez questões: matrícula, trancamento total, reativação, calendário 2020/21, currículo 47011, grade, notas 2021 e ouvinte/estudante especial. | Reescrever como índice de perguntas com respostas breves e destinos canônicos; prazos, regras e exceções nas respectivas páginas. | S04 → A01, A02, A03, A04, A05, C03, I03 |
 
+## Complemento da etapa 4 — rotas indexadas do site de produção
+
+Sem alterar o inventário de 24 páginas diretas da prévia, a revisão do primeiro lote identificou duas rotas adicionais. Ambas constarão do mapa de migração, sem criar novas páginas para o mesmo assunto.
+
+| Página atual | Diagnóstico | Destino |
+| --- | --- | --- |
+| [Habilitações](https://www.ip.usp.br/site/habilitacoes-graduacao/) | Página indexada com requisitos e prazos de abertura de habilitação que divergem de outros textos antigos e não identificam a matriz. | C02, C03 e A06, com destino principal C02. Confirmar requisitos e procedimento antes de publicar. |
+| [Transferência interna e externa](https://www.ip.usp.br/site/apoio_aluno_gradip/transferencia-interna-e-externa/) | Variante de endereço contendo avisos de processos anteriores; não manter instruções concorrentes. | I02. Preservar histórico institucional e redirecionar ao destino canônico. |
+
 ## Entradas que não são páginas locais de texto (11/11)
 
 | Entrada atual | Decisão proposta |
