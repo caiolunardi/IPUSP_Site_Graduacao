@@ -38,7 +38,7 @@ Após trancamento total, peça a reativação por e-mail com pelo menos uma sema
 
 ### Como solicito aproveitamento de estudos, abertura de habilitação ou registro de atividades?
 
-Para aproveitamento de estudos, encaminhe o pedido por e-mail ao Serviço de Graduação. Para os demais requerimentos, utilize o Portal GRADIP quando disponível. A avaliação não é automática. Em [Requerimentos acadêmicos](../../etapa-05/textos/A06_REQUERIMENTOS_ACADEMICOS.md) estão as orientações por tipo de pedido.
+Para aproveitamento de estudos, encaminhe o pedido por e-mail ao Serviço de Graduação. Para AAC, cadastre o pedido no Júpiter. Para os demais requerimentos, siga o procedimento indicado para cada tipo de solicitação. A avaliação não é automática. Em [Requerimentos acadêmicos](../../etapa-05/textos/A06_REQUERIMENTOS_ACADEMICOS.md) estão as orientações por tipo de pedido.
 
 ### Onde solicito o Cartão USP ou BUSP?
 

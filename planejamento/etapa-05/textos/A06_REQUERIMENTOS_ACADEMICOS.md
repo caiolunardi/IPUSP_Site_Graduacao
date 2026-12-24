@@ -16,7 +16,7 @@ O Bacharelado e a Licenciatura têm requisitos distintos. De acordo com as orien
 
 Identifique a categoria da atividade de acordo com seu currículo:
 
-- **AAC:** Atividades Acadêmicas Complementares. O reconhecimento depende do currículo; veja as matrizes em [Estrutura curricular e disciplinas](../../etapa-04/textos/C03_ESTRUTURA_CURRICULAR_E_DISCIPLINAS.md).
+- **AAC:** Atividades Acadêmicas Complementares. Se estiverem previstas no seu currículo, cadastre o pedido de reconhecimento pelo [JúpiterWeb](https://uspdigital.usp.br/jupiterweb/). Veja as matrizes em [Estrutura curricular e disciplinas](../../etapa-04/textos/C03_ESTRUTURA_CURRICULAR_E_DISCIPLINAS.md).
 - **AEX:** Atividades Extensionistas Curriculares, realizadas no âmbito da extensão universitária.
 - **ATPA:** Atividades Teórico-Práticas de Aprofundamento, quando previstas no currículo da Licenciatura.
 - **PCC:** Prática como Componente Curricular, quando prevista na matriz aplicável.
@@ -25,4 +25,4 @@ Cada categoria tem critérios próprios de reconhecimento. Confira a exigência 
 
 ## Como encaminhar o pedido
 
-Para os demais pedidos, acesse o [Portal de Serviços dos Alunos](https://gradip-plataforma-beta.gradip-usp.workers.dev/) e escolha o requerimento, se disponível para seu caso. Anexe os documentos solicitados. Guarde o protocolo e acompanhe a decisão. Se o procedimento não estiver disponível ou você tiver dúvida sobre os documentos, fale com o [Serviço de Graduação](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).
+Para as solicitações que não seguem os canais específicos indicados acima, acesse o [Portal de Serviços dos Alunos](https://gradip-plataforma-beta.gradip-usp.workers.dev/) e escolha o requerimento, se disponível para seu caso. Anexe os documentos solicitados. Guarde o protocolo e acompanhe a decisão. Se o procedimento não estiver disponível ou você tiver dúvida sobre os documentos, fale com o [Serviço de Graduação](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).

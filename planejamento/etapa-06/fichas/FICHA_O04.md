@@ -42,4 +42,4 @@ Usar o título como título nativo WordPress, subseções hierárquicas, listas 
 
 ### Condição específica desta revisão
 
-CCEx deve dirimir Janus para consulta e Júpiter para inscrição na AEX. Mantida indicação oficial de atividade sem supor canal universal; não repetir percentual de carga de extensão sem matriz aplicável.
+Em 24/12/2026 o responsável apontou Janus como sistema administrativo da CCEx; acredita que a inscrição discente ocorre pelo Júpiter, mas não confirmou a etapa. Aguardar validação do fluxo pela CCEx; não direcionar estudante de graduação ao Janus nem anunciar menu do Júpiter sem confirmação. Mantida indicação da oferta sem supor canal universal; não repetir percentual de carga de extensão sem matriz aplicável.
