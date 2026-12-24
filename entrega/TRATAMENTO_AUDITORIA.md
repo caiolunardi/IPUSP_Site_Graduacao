@@ -26,7 +26,7 @@
 | AUD-08 | Corrigido | S04 reescrito: perguntas respondidas antes de remeter. Confirmar a orientação local sobre ouvinte (FAQ anterior). |
 | AUD-09 | Corrigido | A05 distingue fim voluntário, causas administrativas e matrícula condicionada à CG. Resumo conferido nos arts. 75, 76 e 80 do Regimento Geral consolidado. |
 | AUD-10 | Condicionado | A04 explicita limite de dois anos mais um justificado, com link da Res. 4811/2000, e canal pretendido. Validar marca definitiva T no histórico, hipóteses e formulários. |
-| AUD-11 | Pendente | A05 orienta reativação antes da primeira interação; não crava prazo de uma semana nem canal antigo sem confirmação. Serviço de Graduação define prazo e canal de produção. |
+| AUD-11 | Corrigido após validação | Em 24/12/2026, o responsável confirmou a reativação após trancamento total por e-mail até uma semana antes da primeira interação do semestre de retorno. A05 e S04 refletem a regra; eventual substituição pelo sistema de chamados depende de implantação. |
 | AUD-12 | Condicionado | A04/A06/D01/V03 nomeiam GRADIP para pedidos previstos, A08 concentra orientação e protocolos anteriores. Validar efetividade de cada formulário, janelas e caminho para pedido sem módulo ativo. |
 | AUD-13 | Condicionado | A03 explica participação obrigatória em uma interação, MA e risco de cursar sem matrícula. Confirmar regra local sobre nota/frequência e retificação. |
 | AUD-14 | Corrigido | A01 traz datas centrais de 2027 a partir do calendário PRG, com as condições de exclusão/requerimento/retificação e estudante especial. Atualizar se houver retificação. |

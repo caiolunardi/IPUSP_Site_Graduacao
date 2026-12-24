@@ -16,7 +16,7 @@ Este registro começa **sem aprovações**. O merge integra a proposta de trabal
 | A02 | [Grade horária](../planejamento/etapa-05/textos/A02_GRADE_HORARIA.md) | A revisar | Serviço de Graduação / CG |  |
 | A03 | [Matrícula e retificação](../planejamento/etapa-05/textos/A03_MATRICULA_E_RETIFICACAO.md) | A revisar | Serviço de Graduação / PRG |  |
 | A04 | [Exclusão e trancamentos](../planejamento/etapa-05/textos/A04_EXCLUSAO_E_TRANCAMENTOS.md) | A revisar | Serviço de Graduação / CG |  |
-| A05 | [Cancelamento, reativação e retorno](../planejamento/etapa-05/textos/A05_CANCELAMENTO_REATIVACAO_E_RETORNO.md) | A revisar | Serviço de Graduação / CG |  |
+| A05 | [Cancelamento, reativação e retorno](../planejamento/etapa-05/textos/A05_CANCELAMENTO_REATIVACAO_E_RETORNO.md) | A revisar (reativação confirmada) | Serviço de Graduação / CG | 24/12/2026: reativação por e-mail até uma semana antes da primeira interação de matrícula; demais procedimentos aguardam validação. |
 | A06 | [Requerimentos acadêmicos](../planejamento/etapa-05/textos/A06_REQUERIMENTOS_ACADEMICOS.md) | A revisar | Serviço de Graduação / CG / CoC-Licenciatura e áreas competentes |  |
 | A07 | [Créditos e acompanhamento curricular](../planejamento/etapa-05/textos/A07_CREDITOS_E_ACOMPANHAMENTO_CURRICULAR.md) | A revisar | Serviço de Graduação / CG |  |
 | A08 | [Portal GRADIP e sistemas USP](../planejamento/etapa-05/textos/A08_PORTAL_GRADIP_E_SISTEMAS_USP.md) | A revisar | Serviço de Graduação / TI |  |
