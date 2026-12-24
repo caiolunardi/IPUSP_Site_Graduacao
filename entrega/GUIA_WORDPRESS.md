@@ -40,6 +40,10 @@ Abertura breve, seguida pelos sete atalhos principais (portal GRADIP, grade visu
 - S06: composição, atribuições, mandatos e canal institucional conforme validação da CG.
 - Caso o template ofereça posts/categorias, usar registros reutilizáveis por assunto, sem multiplicar PDFs e regras em páginas diferentes. Mudanças da fonte devem ser refletidas no índice correspondente.
 
+### Mídias e documentos
+
+Usar o [inventário de mídias e documentos](INVENTARIO_MIDIAS_E_DOCUMENTOS.md): os seis links de vídeos candidatos estão nos textos C01 e V02, e as quatro imagens de entidades são identificadas pelo local de inserção junto ao item correspondente. Incorporar somente material autorizado, atual e acessível, com os componentes que o tema já oferece. Retirar os materiais excluídos; não copiar a reserva editorial sem aprovação. Para os destinos externos, consultar a [conferência de links](CONFERENCIA_LINKS.md) e reconfirmar as exceções antes da publicação.
+
 ### Documentos e arquivos
 
 Inserir somente versões oficialmente aprovadas; preferir link à fonte responsável. Rotular PDF/DOCX com assunto, versão e formato, conferir abertura, leitura acessível e vigência. A área de estágios ainda prepara sua proposta; nenhum modelo preliminar deve ser publicado. Não republicar listas nominais, dados pessoais e documentos internos. Na página de atendimento, identificar a equipe somente por nome e contato institucional, sem fotografias individuais. 

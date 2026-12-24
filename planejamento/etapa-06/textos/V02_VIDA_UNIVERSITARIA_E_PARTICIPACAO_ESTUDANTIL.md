@@ -2,6 +2,8 @@
 
 Há várias formas de participar da comunidade do IPUSP além das aulas: representação estudantil, cultura, esporte, grupos de estudo e iniciativas de extensão.
 
+Assista ao vídeo institucional [A vida estudantil no IPUSP](https://www.youtube.com/watch?v=y9_huaf3McA).
+
 ## Representação e convivência
 
 - [Centro Acadêmico Iara Iavelberg](https://www.ip.usp.br/site/centro-academico-iara-iavelberg/): entidade de representação estudantil.

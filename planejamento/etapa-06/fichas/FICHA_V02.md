@@ -45,3 +45,10 @@ Usar o título como título nativo WordPress, subseções hierárquicas, listas 
 ### Condição específica desta revisão
 
 P21 lista vinte iniciativas; preservar registro de origem e confirmar vigência, contato e autorização das entidades antes de acrescentar links. Não retirar visibilidade sem curadoria.
+
+
+## Curadoria de mídias e links (24/12/2026)
+
+Link institucional A vida estudantil no IPUSP selecionado e inserido. Quatro imagens de entidades já listadas são candidatas condicionais; não acrescentar entidades antigas sem confirmação dos responsáveis.
+
+[Inventário de mídias e documentos](../../../entrega/INVENTARIO_MIDIAS_E_DOCUMENTOS.md) · [Conferência de links](../../../entrega/CONFERENCIA_LINKS.md).

@@ -35,3 +35,10 @@ Aprovar o texto pedagógico. Selecionar junto à equipe os materiais audiovisuai
 ### Condição específica desta revisão
 
 Confirmar com a CG o uso das 70 vagas, jornada de 8h a 18h e prazo máximo de 15 semestres da Formação de Psicólogo, registrados no PPP 47013, item 4.1.1. Selecionar vídeos, informações de infraestrutura e orientação profissional de P01; não foram homologados.
+
+
+## Curadoria de mídias e links (24/12/2026)
+
+Cinco links institucionais selecionados e inseridos no texto. A referência principal é da PRG e as quatro complementares são do canal do IPUSP; metadados oEmbed disponíveis. Confirmar pertinência integral do conteúdo, autorização, legendas e incorporação pelo tema; suprimir se não confirmado.
+
+[Inventário de mídias e documentos](../../../entrega/INVENTARIO_MIDIAS_E_DOCUMENTOS.md) · [Conferência de links](../../../entrega/CONFERENCIA_LINKS.md).

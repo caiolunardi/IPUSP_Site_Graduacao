@@ -101,3 +101,8 @@ A proposta corrigida é documental; não houve acesso ao Júpiter autenticado, t
 - A regra de um único H1 e a hierarquia sem salto de nível passou nas 37 páginas; a varredura dos links relativos Markdown no pacote não encontrou arquivos ausentes.
 - Indicador descritivo de linguagem: ocorrências das formas “consulte/consultar”, “verifique/verificar”, “confira/conferir”, “procure/procurar”, “confirme/confirmar” passaram de 252 para 167 (mesmo critério nas duas versões). O indicador não mede qualidade por si só; alguns encaminhamentos são indispensáveis e os textos explicam mais regras do que antes.
 - Novos destinos normativos e PAPFE conferidos a partir das fontes primárias. Não foi refeita consulta HTTP integral de todos os destinos; a verificação anterior permanece histórica.
+
+
+## Lote complementar: mídias e destinos (24/12/2026)
+
+O [inventário de mídias e documentos](INVENTARIO_MIDIAS_E_DOCUMENTOS.md) registra a seleção inicial de vídeos e imagens, a exclusão de mídia desatualizada e a autorização ainda necessária (AUD-15 e AUD-22). A [conferência atual de links](CONFERENCIA_LINKS.md) registra as respostas diretamente obtidas e a pesquisa das seis exceções, além dos novos links de diplomas (SUSP-02). O verificador MEC ainda não abriu; os serviços autenticados não foram homologados. Não se alteram as decisões acadêmicas nem o estado de aceite institucional dos achados anteriores.
