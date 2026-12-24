@@ -1,12 +1,18 @@
 # Estrutura curricular e disciplinas
 
-Cada estudante deve acompanhar os requisitos do currículo e da habilitação aos quais está vinculado. As matrizes curriculares indicam disciplinas, requisitos, créditos, cargas horárias e componentes necessários à integralização do curso.
+A matriz curricular reúne as disciplinas, os pré-requisitos, os créditos e as demais atividades exigidas em cada habilitação. Para saber quais regras se aplicam a você, consulte o código do currículo no JúpiterWeb.
 
-**Antes de planejar sua matrícula ou conclusão, identifique o código de seu currículo no JúpiterWeb.** Não utilize a matriz de outro currículo como referência para seu percurso.
+Use a matriz em que está matriculado, inclusive se tiver mudado de turma ou passado por uma transição curricular.
 
 ## Consulte sua matriz curricular
 
-O currículo 47013 corresponde aos ingressantes a partir de 2027. Estudantes vinculados aos currículos anteriores devem consultar as respectivas matrizes. Na dúvida sobre o vínculo ou sobre regras de transição, procure o [Serviço de Graduação](../../etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).
+A referência para o ingresso é:
+
+- **47013:** a partir de 2027.
+- **47012:** de 2022 a 2026.
+- **47011:** até 2021.
+
+O código registrado no seu histórico é o que prevalece, pois pode haver adaptação entre currículos. Em caso de dúvida, fale com o [Serviço de Graduação](../../etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).
 
 | Currículo | Formação de Psicólogo | Bacharelado em Psicologia | Licenciatura em Psicologia |
 | --- | --- | --- | --- |
@@ -28,16 +34,17 @@ Além do catálogo de disciplinas, a matriz permite identificar o período ideal
 
 ## Outros componentes da formação
 
-Conforme o currículo e a habilitação, a integralização pode envolver:
+Além das disciplinas, as matrizes podem exigir:
 
-- [Estágios curriculares](../../etapa-06/textos/O01_ESTAGIOS_CURRICULARES.md) supervisionados.
-- Atividades Acadêmicas Complementares (AAC).
-- Atividades Extensionistas Curriculares (AEX).
-- Atividades Teórico-Práticas de Aprofundamento (ATPA).
-- Prática como Componente Curricular (PCC).
+- [Estágios curriculares](../../etapa-06/textos/O01_ESTAGIOS_CURRICULARES.md), com supervisão.
+- Atividades Acadêmicas Complementares (AAC): o currículo 47012 exige 60 horas na Formação de Psicólogo e no Bacharelado; o 47013 não prevê AAC.
+- Atividades Extensionistas Curriculares (AEX): horas de extensão previstas na matriz.
+- Prática como Componente Curricular (PCC), conforme a matriz da Licenciatura.
 
-Esses componentes têm critérios próprios e não são automaticamente intercambiáveis. Consulte as exigências da matriz aplicável e as orientações de [Requerimentos acadêmicos](../../etapa-05/textos/A06_REQUERIMENTOS_ACADEMICOS.md) e Estágios curriculares.
+Para orientações sobre Atividades Teórico-Práticas de Aprofundamento (ATPA) da Licenciatura, fale com a CoC-Licenciatura.
 
-## Acompanhamento da integralização
+Não é possível aproveitar automaticamente uma mesma atividade em duas categorias. O procedimento de registro está em [Requerimentos acadêmicos](../../etapa-05/textos/A06_REQUERIMENTOS_ACADEMICOS.md).
 
-Para planejar disciplinas, verificar créditos e acompanhar seu percurso, consulte [Créditos e acompanhamento curricular](../../etapa-05/textos/A07_CREDITOS_E_ACOMPANHAMENTO_CURRICULAR.md). Para a oferta de disciplinas do semestre, consulte [Grade horária](../../etapa-05/textos/A02_GRADE_HORARIA.md). A conferência dos requisitos para conclusão do curso é realizada pelo Serviço de Graduação.
+## Planeje seu semestre
+
+A [Grade horária](../../etapa-05/textos/A02_GRADE_HORARIA.md) mostra as disciplinas oferecidas. Em [Créditos e acompanhamento curricular](../../etapa-05/textos/A07_CREDITOS_E_ACOMPANHAMENTO_CURRICULAR.md), você encontra orientações para saber o que falta para concluir sua formação. A conferência final cabe ao Serviço de Graduação.

@@ -21,6 +21,10 @@
 | Alta | Verificar todos os destinos externos antes de publicar, principalmente os 5 da FUVEST e 1 do MEC que responderam 503 na checagem direta e o verificador de diploma digital; validar sistemas autenticados com perfis de teste autorizados. | Serviço de Graduação / TI | I01, I02, S02, D02, A08 e serviços |
 | Alta | Revalidar datas e turnos de publicação de S05 no dia da implantação, confirmar manutenção editorial e responsável substituto de cada grupo. Somente consolidar páginas com aceite registrado. | Serviço de Graduação / áreas emissoras / TI | S05, S07 e todas |
 
+## Fechamento após auditoria externa
+
+A decisão do responsável em 24/12/2026 é estrear o novo site junto da produção do novo Portal GRADIP. Não orientar o leitor a utilizar o Apps Script na versão final. Não pressupor transferência automática de protocolos existentes. A matriz [Tratamento da auditoria](TRATAMENTO_AUDITORIA.md) distingue correções textuais, dúvidas normativas, decisões editoriais e bloqueios de publicação. Cada alteração que ampliar uma regra local precisa de aceite do responsável.
+
 ## Ordem sugerida da revisão
 
 1. Leitura rápida do índice e da organização geral.

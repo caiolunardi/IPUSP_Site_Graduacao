@@ -17,15 +17,13 @@ Nova área de publicação solicitada para a CG. Página atual consultada não e
 
 - [Página institucional da CG](https://www.ip.usp.br/site/comissao-de-graduacao/)
 
-## Links internos a resolver na entrega
+## Links internos
 
 | Rótulo no texto | Destino |
 | --- | --- |
 | Editais e avisos | S05 |
 | Normas e documentos de referência | S02 |
 | Serviço de Graduação | S01 |
-
-Resolver no índice final; não criar hiperlinks fictícios ou publicar conteúdo enquanto a informação e os destinos estiverem pendentes. Links a fontes e serviços externos não equivalem a teste autenticado nem a aprovação institucional.
 
 ## Pendências antes de aprovar
 
@@ -34,3 +32,9 @@ CG deve selecionar atos públicos iniciais, responsáveis, vigência e URLs. Na 
 ## Inserção e manutenção
 
 Usar o título como título nativo WordPress, subtítulos hierárquicos, listas e links descritivos. O texto não inclui esta ficha. Manter somente a página canônica do assunto; revisar quando houver mudança na regra, fluxo, oferta ou canal, e antes do semestre pertinente. Designar titular e substituto para manutenção.
+
+**Revisão editorial de 24/12/2026:** as alterações e condições de aceite estão na [matriz de tratamento da auditoria](../../../entrega/TRATAMENTO_AUDITORIA.md). A página continua sendo proposta, sujeita à validação institucional.
+
+### Condição específica desta revisão
+
+Minuta reservada para publicação quando houver o primeiro comunicado público autorizado; se ainda vazia, suprimir seus links/menu da versão de lançamento. S06 permanece disponível.

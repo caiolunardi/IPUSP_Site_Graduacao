@@ -1,12 +1,23 @@
 # Calendário acadêmico
 
-Consulte os períodos letivos e os prazos da graduação da Universidade de São Paulo. O calendário é divulgado pela Pró-Reitoria de Graduação (PRG) e reúne, entre outras informações, as datas de matrícula, recuperação, trancamento de disciplinas e encerramento dos semestres.
+O Calendário Escolar da USP reúne os prazos de matrícula, recuperação, trancamento e as datas de início e término das aulas. A Pró-Reitoria de Graduação (PRG) publica o calendário de cada ano.
 
 ## Calendário de 2027
 
 **[Consultar o Calendário Escolar USP 2027 (PDF)](https://prg.usp.br/wp-content/uploads/Calendario-Escolar-2027.pdf)**
 
 Você também pode consultar o [Calendário Escolar de 2027 no JúpiterWeb](https://uspdigital.usp.br/jupiterweb/jupArquivosPublicos.jsp?anoprg=2027&codmnu=6863&tiparq=9). Verifique a versão oficial antes de realizar qualquer solicitação.
+
+### Principais datas de 2027
+
+| Prazo | 1º semestre | 2º semestre |
+| --- | --- | --- |
+| Última interação de matrícula | 11 a 18 de janeiro | 5 a 12 de julho |
+| Exclusão de disciplinas pelo Júpiter (unidades participantes) | 1 e 2 de fevereiro | 19 e 20 de julho |
+| Inscrição de estudante especial, se houver vagas | 3 e 4 de fevereiro | 14 e 15 de julho |
+| Requerimentos e retificação (a critério da unidade) | 15 a 22 de fevereiro | 26 de julho a 2 de agosto |
+| Início das aulas | 1 de março | 2 de agosto |
+| Data máxima de trancamento parcial | 5 de abril | 13 de setembro |
 
 ## Prazos específicos do IPUSP
 
@@ -25,5 +36,3 @@ Os candidatos a ingresso ou transferência devem observar também as datas do ed
 - [Exclusão e trancamentos](A04_EXCLUSAO_E_TRANCAMENTOS.md)
 - [Editais e avisos](../../etapa-08/textos/S05_EDITAIS_E_AVISOS.md)
 - [Comunicados e deliberações da Comissão de Graduação](S07_COMUNICADOS_E_DELIBERACOES_DA_CG.md)
-
-Caso tenha dúvidas sobre os prazos de um procedimento, procure o Serviço de Graduação.

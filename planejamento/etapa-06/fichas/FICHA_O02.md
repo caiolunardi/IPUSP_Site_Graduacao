@@ -29,15 +29,13 @@ Fonte local aprovada em 2021: orientação após quatro semestres (recomendaçã
 
 A Lei de Estágio foi consultada no Planalto, mas a checagem HTTP direta obteve 503; substituiu-se o link final pela versão atualizada da Câmara dos Deputados (HTTP 200), que contém a alteração da Lei 14.913/2024.
 
-## Links internos a resolver na entrega
+## Links internos
 
 | Rótulo no texto | Destino |
 | --- | --- |
+| Estrutura curricular e disciplinas | C03 |
 | Requerimentos acadêmicos | A06 |
 | Serviço de Graduação | S01 |
-| JúpiterWeb | A08 |
-
-Resolver no índice final; não criar hiperlinks fictícios nem resolver links de páginas de outras áreas por redirecionamento indiscriminado. Links a fontes e sistemas externos não equivalem a teste autenticado ou ratificação do procedimento.
 
 ## Pendências antes de aprovar
 
@@ -46,3 +44,9 @@ Incorporar a proposta em elaboração pela Área de Estágios, reconciliar diver
 ## Inserção e manutenção
 
 Usar o título como título nativo WordPress, subseções hierárquicas, listas e links descritivos. Não inserir esta ficha no site. Ao publicar, confirmar edição e situação de editais e documentos, não copiar prazos e valores em várias páginas e designar titular e substituto da manutenção.
+
+**Revisão editorial de 24/12/2026:** as alterações e condições de aceite estão na [matriz de tratamento da auditoria](../../../entrega/TRATAMENTO_AUDITORIA.md). A página continua sendo proposta, sujeita à validação institucional.
+
+### Condição específica desta revisão
+
+Minuta permanece preliminar; A Área de Estágios está elaborando proposta própria. Não publicar modelos ou prazos locais antes de validação. Submeter telefone, horário, regra de quatro semestres, 44 h totais, 10 dias, vigência, assinaturas, seguro e AAC à área.

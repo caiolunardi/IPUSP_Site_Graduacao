@@ -18,20 +18,19 @@ Calendário PRG 2027 confirmado novamente na fonte oficial; conservar as duas ed
 - [Calendário PRG 2027](https://prg.usp.br/wp-content/uploads/Calendario-Escolar-2027.pdf)
 - [JúpiterWeb](https://uspdigital.usp.br/jupiterweb/)
 
-## Links internos a resolver na entrega
+## Links internos
 
 | Rótulo no texto | Destino |
 | --- | --- |
+| editais e avisos | S05 |
+| Serviço de Graduação | S01 |
+| Formas de ingresso | I01 |
+| Transferência interna e externa | I02 |
 | Matrícula e retificação | A03 |
 | Grade horária | A02 |
 | Exclusão e trancamentos | A04 |
 | Editais e avisos | S05 |
 | Comunicados e deliberações da Comissão de Graduação | S07 |
-| Serviço de Graduação | S01 |
-| Formas de ingresso | I01 |
-| Transferência interna e externa | I02 |
-
-Resolver no índice final; não criar hiperlinks fictícios ou publicar conteúdo enquanto a informação e os destinos estiverem pendentes. Links a fontes e serviços externos não equivalem a teste autenticado nem a aprovação institucional.
 
 ## Pendências antes de aprovar
 
@@ -40,3 +39,9 @@ Confirmar edição na implantação, prazos locais e eventual arquivo histórico
 ## Inserção e manutenção
 
 Usar o título como título nativo WordPress, subtítulos hierárquicos, listas e links descritivos. O texto não inclui esta ficha. Manter somente a página canônica do assunto; revisar quando houver mudança na regra, fluxo, oferta ou canal, e antes do semestre pertinente. Designar titular e substituto para manutenção.
+
+**Revisão editorial de 24/12/2026:** as alterações e condições de aceite estão na [matriz de tratamento da auditoria](../../../entrega/TRATAMENTO_AUDITORIA.md). A página continua sendo proposta, sujeita à validação institucional.
+
+### Condição específica desta revisão
+
+Quadro transcrito em síntese do Calendário Escolar USP 2027 (PDF PRG). Exclusão para unidades participantes; estudante especial depende de vaga; requerimento e retificação a critério da unidade. Atualizar após retificação.

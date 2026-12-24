@@ -26,15 +26,13 @@ PRIP atualizou PAPFE para Res.9100/2026 e edital 07/2026 (2027). Páginas oficia
 - [ECOS](https://prip.usp.br/areas/saude-mental/programa-ecos/)
 - [SUA](https://prip.usp.br/servicos/sistema-usp-de-acolhimento-sua/)
 
-## Links internos a resolver na entrega
+## Links internos
 
 | Rótulo no texto | Destino |
 | --- | --- |
 | Cartão USP e BUSP | V03 |
 | Bolsas de formação | O07 |
 | Serviço de Graduação | S01 |
-
-Resolver no índice final; não criar hiperlinks fictícios nem resolver links de páginas de outras áreas por redirecionamento indiscriminado. Links a fontes e sistemas externos não equivalem a teste autenticado ou ratificação do procedimento.
 
 ## Pendências antes de aprovar
 
@@ -43,3 +41,9 @@ Validar canal e fluxo local de acessibilidade/adaptações, rede de apoio, servi
 ## Inserção e manutenção
 
 Usar o título como título nativo WordPress, subseções hierárquicas, listas e links descritivos. Não inserir esta ficha no site. Ao publicar, confirmar edição e situação de editais e documentos, não copiar prazos e valores em várias páginas e designar titular e substituto da manutenção.
+
+**Revisão editorial de 24/12/2026:** as alterações e condições de aceite estão na [matriz de tratamento da auditoria](../../../entrega/TRATAMENTO_AUDITORIA.md). A página continua sendo proposta, sujeita à validação institucional.
+
+### Condição específica desta revisão
+
+PAPFE 2027 remete ao edital atual PRIP; não generalizar regra de doze créditos-aula. Confirmar prazos, requisitos e exceções antes de publicar.

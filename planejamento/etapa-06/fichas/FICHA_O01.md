@@ -22,18 +22,14 @@ Lei 11.788/2008, arts.1–3,7,9, e Res. USP 5528/2009 consolidada com 8934/2026:
 
 A Lei de Estágio foi consultada no Planalto, mas a checagem HTTP direta obteve 503; substituiu-se o link final pela versão atualizada da Câmara dos Deputados (HTTP 200), que contém a alteração da Lei 14.913/2024.
 
-## Links internos a resolver na entrega
+## Links internos
 
 | Rótulo no texto | Destino |
 | --- | --- |
 | Estrutura curricular e disciplinas | C03 |
-| Grade horária | A02 |
 | Matrícula e retificação | A03 |
 | Estágios não obrigatórios | O02 |
 | Serviço de Graduação | S01 |
-| JúpiterWeb | A08 |
-
-Resolver no índice final; não criar hiperlinks fictícios nem resolver links de páginas de outras áreas por redirecionamento indiscriminado. Links a fontes e sistemas externos não equivalem a teste autenticado ou ratificação do procedimento.
 
 ## Pendências antes de aprovar
 
@@ -42,3 +38,5 @@ Validar procedimentos por habilitação, tipos de estágio e campos de prática,
 ## Inserção e manutenção
 
 Usar o título como título nativo WordPress, subseções hierárquicas, listas e links descritivos. Não inserir esta ficha no site. Ao publicar, confirmar edição e situação de editais e documentos, não copiar prazos e valores em várias páginas e designar titular e substituto da manutenção.
+
+**Revisão editorial de 24/12/2026:** as alterações e condições de aceite estão na [matriz de tratamento da auditoria](../../../entrega/TRATAMENTO_AUDITORIA.md). A página continua sendo proposta, sujeita à validação institucional.

@@ -22,14 +22,13 @@ STI e-Card identifica vínculo na USP, cartão físico continua válido; não ga
 - [Transporte legada IPUSP](https://www.ip.usp.br/site/transporte/)
 - [Cartão USP legada](https://www.ip.usp.br/site/apoio_aluno_gradip/cartao-usp/)
 
-## Links internos a resolver na entrega
+## Links internos
 
 | Rótulo no texto | Destino |
 | --- | --- |
 | Serviço de Graduação | S01 |
+| Portal GRADIP e sistemas USP | A08 |
 | Apoio à permanência e acessibilidade | V01 |
-
-Resolver no índice final; não criar hiperlinks fictícios nem resolver links de páginas de outras áreas por redirecionamento indiscriminado. Links a fontes e sistemas externos não equivalem a teste autenticado ou ratificação do procedimento.
 
 ## Pendências antes de aprovar
 
@@ -38,3 +37,9 @@ Confirmar procedimentos locais de retirada/ativação, 2ª via e nome social, co
 ## Inserção e manutenção
 
 Usar o título como título nativo WordPress, subseções hierárquicas, listas e links descritivos. Não inserir esta ficha no site. Ao publicar, confirmar edição e situação de editais e documentos, não copiar prazos e valores em várias páginas e designar titular e substituto da manutenção.
+
+**Revisão editorial de 24/12/2026:** as alterações e condições de aceite estão na [matriz de tratamento da auditoria](../../../entrega/TRATAMENTO_AUDITORIA.md). A página continua sendo proposta, sujeita à validação institucional.
+
+### Condição específica desta revisão
+
+Cartão USP: hipóteses de isenção antigas (2014) aguardam confirmação; BUSP segunda via deve funcionar pelo GRADIP antes de publicar. Passe escolar: conferir transição anunciada para 2027.

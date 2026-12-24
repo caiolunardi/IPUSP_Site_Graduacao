@@ -21,16 +21,14 @@ Resolução 3761 consolidada, art. 1 §§1–4 e art. 2 §§1–2,5–8; art. 3.
 - [Alteração 3973/1992](https://leginf.usp.br/resolucoes/resolucao-cog-no-3973-de-20-de-novembro-de1992/)
 - [Regimento Geral, arts. 73–76 e 84](https://leginf.usp.br/resolucoes/consolidada-resolucao-no-3745-de-19-de-outubro-de-1990/)
 
-## Links internos a resolver na entrega
+## Links internos
 
 | Rótulo no texto | Destino |
 | --- | --- |
-| Calendário acadêmico | A01 |
 | Cancelamento, reativação e retorno | A05 |
-| Serviço de Graduação | S01 |
+| Calendário acadêmico | A01 |
 | Comissão de Graduação | S06 |
-
-Resolver no índice final; não criar hiperlinks fictícios ou publicar conteúdo enquanto a informação e os destinos estiverem pendentes. Links a fontes e serviços externos não equivalem a teste autenticado nem a aprovação institucional.
+| Serviço de Graduação | S01 |
 
 ## Pendências antes de aprovar
 
@@ -39,3 +37,9 @@ Confirmar adesão IP à exclusão pelo Júpiter, regras de retirada por modalida
 ## Inserção e manutenção
 
 Usar o título como título nativo WordPress, subtítulos hierárquicos, listas e links descritivos. O texto não inclui esta ficha. Manter somente a página canônica do assunto; revisar quando houver mudança na regra, fluxo, oferta ou canal, e antes do semestre pertinente. Designar titular e substituto para manutenção.
+
+**Revisão editorial de 24/12/2026:** as alterações e condições de aceite estão na [matriz de tratamento da auditoria](../../../entrega/TRATAMENTO_AUDITORIA.md). A página continua sendo proposta, sujeita à validação institucional.
+
+### Condição específica desta revisão
+
+Res. 4811/2000 mantém até dois anos sem justificativa e mais um mediante justificativa e decisão da CG. Confirmar lançamento T definitivo e canal por procedimento (exclusão Júpiter quando ofertada; trancamentos no novo portal) em produção.

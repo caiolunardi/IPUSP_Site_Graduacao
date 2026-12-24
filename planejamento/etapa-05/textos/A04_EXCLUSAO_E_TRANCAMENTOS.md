@@ -1,6 +1,6 @@
 # Exclusão e trancamentos
 
-Se você precisa deixar de cursar disciplinas ou interromper temporariamente o curso, identifique qual procedimento corresponde à sua situação. Não deixe simplesmente de frequentar as aulas: faltas podem gerar reprovação.
+Precisa deixar de cursar uma disciplina ou interromper o semestre? Há três procedimentos diferentes. Deixar de frequentar as aulas sem regularizar a matrícula pode resultar em reprovação por faltas.
 
 ## Qual procedimento utilizar?
 
@@ -18,14 +18,14 @@ Solicite até o limite previsto no [Calendário acadêmico](A01_CALENDARIO_ACADE
 
 É possível apresentar o requerimento em qualquer época do ano. Em regra, o estudante deve ter obtido 24 créditos ou mais no currículo; casos excepcionais são avaliados pela [Comissão de Graduação](S06_SOBRE_A_COMISSAO_DE_GRADUACAO.md).
 
-Se o semestre já começou, há uma restrição ligada à reprovação por faltas: o total de créditos das disciplinas já reprovadas por frequência não pode ultrapassar 25% dos créditos da matrícula. A duração do afastamento também está sujeita às normas da USP.
+Se o semestre já começou, há uma restrição ligada à reprovação por faltas: o total de créditos das disciplinas já reprovadas por frequência não pode ultrapassar 25% dos créditos da matrícula. O trancamento total pode durar até dois anos; é possível solicitar mais um ano à CG, com justificativa.
 
 ## Como solicitar
 
-1. Consulte o Calendário acadêmico e os avisos para o procedimento que pretende utilizar.
-2. Procure a orientação do [Serviço de Graduação](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) sobre o canal vigente, os dados necessários e eventuais condições específicas.
-3. Apresente a solicitação e acompanhe a análise. Confirme o registro no Júpiter quando for concluída.
+1. Para exclusão de disciplinas pelo Júpiter, siga o prazo divulgado no [Calendário acadêmico](A01_CALENDARIO_ACADEMICO.md) e as orientações do semestre.
+2. Para trancamento, acesse o [Portal de Serviços dos Alunos](https://gradip-plataforma-beta.gradip-usp.workers.dev/), selecione o pedido correspondente ao seu caso e preencha as informações solicitadas.
+3. Acompanhe a análise e confirme o registro no Júpiter. O protocolo não significa que o pedido já foi deferido.
 
-O protocolo do pedido não significa que o trancamento já foi autorizado. Para retornar após o afastamento, consulte Cancelamento, reativação e retorno.
+Se não encontrar o serviço ou não souber qual procedimento utilizar, fale com o [Serviço de Graduação](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md). Para voltar ao curso após um afastamento, veja [Cancelamento, reativação e retorno](A05_CANCELAMENTO_REATIVACAO_E_RETORNO.md).
 
-[Regulamentação de trancamentos da USP — Resolução CoG 3761/1990, texto consolidado](https://leginf.usp.br/resolucoes/resolucao-cog-no-3761-de-17-de-dezembro-de1990-copy/).
+[Resolução CoG 3761/1990, texto consolidado](https://leginf.usp.br/resolucoes/resolucao-cog-no-3761-de-17-de-dezembro-de1990-copy/) e [alteração da duração do trancamento — Resolução CoG 4811/2000](https://leginf.usp.br/resolucoes/resolucao-cog-no-4811-de-26-de-dezembro-de-2000/).

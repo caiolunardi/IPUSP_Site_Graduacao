@@ -1,69 +1,72 @@
 # Perguntas frequentes
 
-Encontre respostas para dúvidas comuns da graduação. Cada resposta indica onde consultar as orientações completas.
-
 ## Ingresso e matrícula
 
 ### Como ingressar no curso de Psicologia?
 
-Consulte [Formas de ingresso](../../etapa-04/textos/I01_FORMAS_DE_INGRESSO.md) para conhecer os processos seletivos. Para mudar de curso ou instituição, veja [Transferência interna e externa](../../etapa-04/textos/I02_TRANSFERENCIA_INTERNA_E_EXTERNA.md).
+O ingresso regular é pela Formação de Psicólogo, por meio da FUVEST, ENEM-USP ou Provão Paulista. Quem já está na graduação pode concorrer à transferência, se houver vagas. Saiba mais em [Formas de ingresso](../../etapa-04/textos/I01_FORMAS_DE_INGRESSO.md) e [Transferência interna e externa](../../etapa-04/textos/I02_TRANSFERENCIA_INTERNA_E_EXTERNA.md).
 
 ### Posso cursar uma disciplina sem ser estudante regular da USP?
 
-Consulte [Estudante especial](../../etapa-04/textos/I03_ESTUDANTE_ESPECIAL.md) para verificar a modalidade, a existência de vagas e os critérios de seleção. Não confunda participação como ouvinte com matrícula formal. Procure o [Serviço de Graduação](../../etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) para saber se há modalidade aplicável ao seu caso.
+Sim, como estudante especial, quando há vagas e aprovação na seleção. Não é ingresso no curso. O IPUSP não prevê matrícula como aluno ouvinte: a matrícula formal é necessária para registrar notas e frequência. Veja [Estudante especial](../../etapa-04/textos/I03_ESTUDANTE_ESPECIAL.md).
 
 ### Como faço minha matrícula ou solicito uma disciplina?
 
-Consulte [Matrícula e retificação](../../etapa-05/textos/A03_MATRICULA_E_RETIFICACAO.md) para participar das interações, encaminhar requerimentos e conferir o resultado. Se acabou de ingressar, veja [Primeiros passos dos ingressantes](../../etapa-04/textos/I04_PRIMEIROS_PASSOS_DOS_INGRESSANTES.md).
+Entre no Júpiter durante a interação de matrícula, escolha as turmas e salve a inscrição. Na fase de requerimentos ou retificação, siga os prazos do semestre. Veja [Matrícula e retificação](../../etapa-05/textos/A03_MATRICULA_E_RETIFICACAO.md). Se você acabou de ingressar, siga o [roteiro para ingressantes](../../etapa-04/textos/I04_PRIMEIROS_PASSOS_DOS_INGRESSANTES.md).
 
 ### Como saber em quais disciplinas estou matriculado?
 
-Confira sua situação individual no [JúpiterWeb](../../etapa-05/textos/A08_PORTAL_GRADIP_E_SISTEMAS_USP.md). Consulte [Portal GRADIP e sistemas USP](../../etapa-05/textos/A08_PORTAL_GRADIP_E_SISTEMAS_USP.md) para acesso. A [Grade horária](../../etapa-05/textos/A02_GRADE_HORARIA.md) apresenta a oferta coletiva, não a confirmação individual da matrícula.
+No [JúpiterWeb](https://uspdigital.usp.br/jupiterweb/), confira seu histórico ou a matrícula; MA significa matriculado. A grade visual mostra a oferta de turmas, não a sua matrícula individual.
 
 ## Durante o curso
 
 ### Onde vejo as datas e os horários do semestre?
 
-Consulte [Calendário acadêmico](../../etapa-05/textos/A01_CALENDARIO_ACADEMICO.md) e [Grade horária](../../etapa-05/textos/A02_GRADE_HORARIA.md).
+As datas principais estão no [Calendário acadêmico](../../etapa-05/textos/A01_CALENDARIO_ACADEMICO.md). Para os horários das aulas, veja [Grade horária](../../etapa-05/textos/A02_GRADE_HORARIA.md), que reúne o acesso ao GRADIP e ao Júpiter.
 
 ### Como saber quais disciplinas e créditos faltam para me formar?
 
-Consulte [Estrutura curricular e disciplinas](../../etapa-04/textos/C03_ESTRUTURA_CURRICULAR_E_DISCIPLINAS.md) para localizar sua matriz e [Créditos e acompanhamento curricular](../../etapa-05/textos/A07_CREDITOS_E_ACOMPANHAMENTO_CURRICULAR.md) para conferir progresso, notas e frequência.
+Compare seus registros no Júpiter com a [matriz correspondente ao seu vínculo](../../etapa-04/textos/C03_ESTRUTURA_CURRICULAR_E_DISCIPLINAS.md). A página [Créditos e acompanhamento curricular](../../etapa-05/textos/A07_CREDITOS_E_ACOMPANHAMENTO_CURRICULAR.md) explica a ferramenta de contagem e como acompanhar os requisitos.
 
 ### Como tranco uma disciplina ou o curso todo?
 
-Veja [Exclusão e trancamentos](../../etapa-05/textos/A04_EXCLUSAO_E_TRANCAMENTOS.md) para identificar o procedimento, as condições e os prazos.
+O trancamento parcial permite deixar algumas disciplinas mantendo outras na matrícula. O total suspende temporariamente os estudos. Os prazos, requisitos e canal do pedido estão em [Exclusão e trancamentos](../../etapa-05/textos/A04_EXCLUSAO_E_TRANCAMENTOS.md).
 
 ### Como volto ao curso depois de trancar ou cancelar a matrícula?
 
-Consulte [Cancelamento, reativação e retorno](../../etapa-05/textos/A05_CANCELAMENTO_REATIVACAO_E_RETORNO.md). O retorno após trancamento não equivale ao pedido após cancelamento.
+Após trancamento, peça a reativação antes da primeira interação do semestre de retorno. Já o cancelamento encerra o vínculo: o retorno depende das hipóteses previstas no Regimento Geral e da decisão da CG. Veja [Cancelamento, reativação e retorno](../../etapa-05/textos/A05_CANCELAMENTO_REATIVACAO_E_RETORNO.md).
 
 ### Como solicito aproveitamento de estudos, abertura de habilitação ou registro de atividades?
 
-Consulte [Requerimentos acadêmicos](../../etapa-05/textos/A06_REQUERIMENTOS_ACADEMICOS.md).
+Reúna os comprovantes e procure o requerimento correspondente no Portal GRADIP. A avaliação não é automática. Em [Requerimentos acadêmicos](../../etapa-05/textos/A06_REQUERIMENTOS_ACADEMICOS.md) estão as orientações por tipo de pedido.
 
 ### Onde solicito o Cartão USP ou BUSP?
 
-Consulte [Cartão USP e BUSP](../../etapa-06/textos/V03_CARTAO_USP_E_BUSP.md).
+A primeira via do cartão físico e do Bilhete USP pode ser solicitada no Júpiter. O cartão digital está disponível pelo aplicativo e-Card USP. Veja [Cartão USP e BUSP](../../etapa-06/textos/V03_CARTAO_USP_E_BUSP.md) para segunda via, retirada e outras orientações.
 
 ### Como encontro bolsas, estágios ou apoio à permanência?
 
-Veja [Bolsas de formação](../../etapa-06/textos/O07_BOLSAS_DE_FORMACAO.md), [Estágios curriculares](../../etapa-06/textos/O01_ESTAGIOS_CURRICULARES.md), [Estágios não obrigatórios](../../etapa-06/textos/O02_ESTAGIOS_NAO_OBRIGATORIOS.md) e [Apoio à permanência e acessibilidade](../../etapa-06/textos/V01_APOIO_A_PERMANENCIA_E_ACESSIBILIDADE.md), conforme sua necessidade.
+O PUB, a monitoria e a iniciação científica são exemplos de bolsas de formação. Estágios podem ser obrigatórios ou opcionais; os auxílios à permanência têm critérios próprios.
+
+- [Bolsas de formação](../../etapa-06/textos/O07_BOLSAS_DE_FORMACAO.md)
+- [Estágios curriculares](../../etapa-06/textos/O01_ESTAGIOS_CURRICULARES.md)
+- [Estágios não obrigatórios](../../etapa-06/textos/O02_ESTAGIOS_NAO_OBRIGATORIOS.md)
+- [Apoio à permanência e acessibilidade](../../etapa-06/textos/V01_APOIO_A_PERMANENCIA_E_ACESSIBILIDADE.md)
 
 ## Conclusão e documentos
 
 ### Como faço a colação de grau?
 
-Consulte [Conclusão e colação de grau](../../etapa-07/textos/D01_CONCLUSAO_E_COLACAO_DE_GRAU.md) para conferir os requisitos e as orientações sobre o procedimento.
+Conclua os requisitos da habilitação, confira sua regularidade acadêmica e solicite a colação de grau pelo GRADIP. Aguarde a confirmação do Serviço de Graduação. A cerimônia oficial é gratuita. Veja [Conclusão e colação de grau](../../etapa-07/textos/D01_CONCLUSAO_E_COLACAO_DE_GRAU.md).
 
 ### Como consigo meu diploma ou uma segunda via?
 
-Veja [Diplomas](../../etapa-07/textos/D02_DIPLOMAS.md), inclusive para documentos expedidos antes da implantação do diploma digital.
+A primeira via é emitida após a colação, sem novo requerimento. O diploma digital pode ser acessado pelo Alumni USP quando disponibilizado. Para diplomas antigos e segunda via, veja [Diplomas](../../etapa-07/textos/D02_DIPLOMAS.md).
 
 ### Como peço histórico, declaração ou outro documento acadêmico?
 
-Consulte [Serviço de Graduação e documentos](../../etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).
+Verifique primeiro os documentos disponíveis no Júpiter. Se o que você precisa não estiver lá, o [Serviço de Graduação e documentos](../../etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) informa os prazos e o canal de atendimento.
 
-## Atendimento e comunicados
+## Outras dúvidas
 
-Se sua dúvida não estiver aqui, procure o [Serviço de Graduação](../../etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md). Acompanhe [Editais e avisos](S05_EDITAIS_E_AVISOS.md) e [Comunicados e deliberações da CG](../../etapa-05/textos/S07_COMUNICADOS_E_DELIBERACOES_DA_CG.md) para orientações vigentes.
+Fale com o [Serviço de Graduação](../../etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md). Acompanhe também [Editais e avisos](S05_EDITAIS_E_AVISOS.md) e [Comunicados e deliberações da CG](../../etapa-05/textos/S07_COMUNICADOS_E_DELIBERACOES_DA_CG.md).

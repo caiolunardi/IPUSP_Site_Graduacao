@@ -16,10 +16,22 @@
 
 ## Links internos
 
-Serviço de Graduação → S01; Requerimentos acadêmicos → A06; Estágios curriculares → O01; Créditos e acompanhamento curricular → A07; Grade horária → A02. Quadro de links externos: preservar URLs exatas verificadas; não substituir codhab 300 da matriz 47011 por 200.
+| Rótulo no texto | Destino |
+| --- | --- |
+| Serviço de Graduação | S01 |
+| Estágios curriculares | O01 |
+| Requerimentos acadêmicos | A06 |
+| Grade horária | A02 |
+| Créditos e acompanhamento curricular | A07 |
 
 ## Pendências de aprovação
 
 - Confirmar a versão definitiva dos PPPs e disponibilizar URLs oficiais dos documentos autorizados para publicação; não inserir as cópias de trabalho no repositório público.
 - Reconciliar totais de estágio, créditos-trabalho, extensão e requisitos por habilitação que divergem entre versões dos PPPs e Júpiter. Confirmar regras de transição e tratamento de estudantes de matrizes ainda anteriores, quando aplicável. O texto não crava os números em disputa nem declara a matriz individual de um aluno.
 - Validar a tabela como instrumento de navegação. As informações específicas de AAC/AEX/ATPA/PCC devem usar C03 como referência; procedimentos em A06. O conteúdo de cálculo será tratado em A07 sem criar outra tabela curricular independente.
+
+**Revisão editorial de 24/12/2026:** as alterações e condições de aceite estão na [matriz de tratamento da auditoria](../../../entrega/TRATAMENTO_AUDITORIA.md). A página continua sendo proposta, sujeita à validação institucional.
+
+### Condição específica desta revisão
+
+PPP 47013, item 7: extinção de AAC no 47013 e 60 h no 47012, Formação de Psicólogo/Bacharelado. Coortes 2022–2026 inferidas; confirmar com a CG. ATPA/PCC apenas com posição da CoC; não publicar totais em conflito nem PPPs sem autorização.

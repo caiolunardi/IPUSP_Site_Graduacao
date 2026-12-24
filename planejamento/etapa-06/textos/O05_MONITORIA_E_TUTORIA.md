@@ -1,12 +1,12 @@
 # Monitoria e tutoria
 
-A monitoria e a tutoria são oportunidades de aprofundar conhecimentos e contribuir com o aprendizado de outros estudantes, sob supervisão docente. Existem programas diferentes, com editais e condições próprias.
+Na monitoria e na tutoria, estudantes ajudam seus colegas a estudar, com supervisão docente. O Instituto e a Pró-Reitoria de Graduação oferecem programas distintos.
 
 ## Programa de Monitoria do IPUSP
 
 O Programa de Monitoria do Instituto é coordenado pela Comissão de Graduação, com apoio da Assistência Acadêmica e execução administrativa pelo Serviço de Graduação.
 
-Os docentes apresentam projetos ligados às disciplinas. Após a homologação, os estudantes podem se candidatar conforme o edital. A seleção acadêmica e a classificação para bolsas obedecem às regras da edição, que pode prever participação voluntária.
+Os docentes apresentam projetos ligados às disciplinas. Após a homologação, os estudantes se inscrevem nos projetos de seu interesse. A monitoria pode ser remunerada ou voluntária, de acordo com o edital. Na edição de 2027/1, a dedicação é de oito horas por semana.
 
 **[Edital IP/CG/09/2026 — Monitoria IPUSP, 1º semestre de 2027 (PDF)](https://www.ip.usp.br/site/wp-content/uploads/2026/11/Edital-Monitoria-IP-2027-1.pdf)**
 
@@ -20,7 +20,7 @@ Programa da Pró-Reitoria de Graduação (PRG) que oferece atividades supervisio
 
 ## Programa de Apoio Pedagógico (PAP) — Tutoria
 
-O PAP–Tutoria apoia o aprendizado em propostas acadêmicas supervisionadas. Consulte as condições de participação, as disciplinas ou propostas contempladas e os prazos da edição.
+O PAP–Tutoria oferece atividades pedagógicas junto a colegas, planejadas com o docente orientador. O edital de 2027/1 destina-se a estudantes a partir do segundo ano de graduação, com dedicação de dez horas por semana.
 
 [Consultar o PAP–Tutoria na PRG](https://prg.usp.br/programa-de-apoio-pedagogico-pap-tutoria-2/).
 

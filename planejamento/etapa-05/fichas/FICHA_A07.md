@@ -28,7 +28,7 @@ Em 24/12/2026, os endereços específicos foram indicados pelo Serviço de Gradu
 
 A ferramenta permite visualizar o progresso por currículo e habilitação; a contagem não substitui a conferência dos registros pelo Serviço de Graduação.
 
-## Links internos a resolver na entrega
+## Links internos
 
 | Rótulo no texto | Destino |
 | --- | --- |
@@ -37,8 +37,6 @@ A ferramenta permite visualizar o progresso por currículo e habilitação; a co
 | Serviço de Graduação | S01 |
 | Conclusão e colação de grau | D01 |
 
-Resolver no índice final; não criar hiperlinks fictícios ou publicar conteúdo enquanto a informação e os destinos estiverem pendentes. Links a fontes e serviços externos não equivalem a teste autenticado nem a aprovação institucional.
-
 ## Pendências antes de aprovar
 
 Validar ferramenta atual de acompanhamento e equivalência com matrizes, tratamento das atividades e histórico e regras específicas de recuperação; a URL direta foi indicada pelo Serviço de Graduação e consta do texto; confirmar o serviço publicado e a exatidão da contagem antes da implantação. Não repetir totais ou distribuir planilha desatualizada.
@@ -46,3 +44,9 @@ Validar ferramenta atual de acompanhamento e equivalência com matrizes, tratame
 ## Inserção e manutenção
 
 Usar o título como título nativo WordPress, subtítulos hierárquicos, listas e links descritivos. O texto não inclui esta ficha. Manter somente a página canônica do assunto; revisar quando houver mudança na regra, fluxo, oferta ou canal, e antes do semestre pertinente. Designar titular e substituto para manutenção.
+
+**Revisão editorial de 24/12/2026:** as alterações e condições de aceite estão na [matriz de tratamento da auditoria](../../../entrega/TRATAMENTO_AUDITORIA.md). A página continua sendo proposta, sujeita à validação institucional.
+
+### Condição específica desta revisão
+
+API pública /api/catalogo/regras retornou exclusivamente PSI-47012-0-V1, BAC-47012-100-V1, LIC-47012-200-V1. Bloqueio de publicação: homologar os valores 47012 e acrescentar 47011/47013 ou informar explicitamente o alcance limitado; sincronizar G00/A07/A08. Divergências do parecer em PEND-03.

@@ -15,8 +15,23 @@
 
 ## Links internos
 
-Formação e habilitações → C02; Estrutura curricular e disciplinas → C03; Formas de ingresso → I01; Estágios curriculares → O01; Iniciação científica → O03; Extensão universitária → O04; Vida universitária e participação estudantil → V02.
+| Rótulo no texto | Destino |
+| --- | --- |
+| Bacharelado ou pela Licenciatura | C02 |
+| Formação e habilitações | C02 |
+| Estrutura curricular e disciplinas | C03 |
+| Formas de ingresso | I01 |
+| Estágios curriculares | O01 |
+| Iniciação científica | O03 |
+| Extensão universitária | O04 |
+| Vida universitária e participação estudantil | V02 |
 
 ## Pendências de aprovação
 
 Aprovar o texto pedagógico. Selecionar junto à equipe os materiais audiovisuais da apresentação anterior que devem continuar, verificando autoria, atualidade, acessibilidade e destino antes de incorporar. Retirar links de teste; não reproduzir na página a antiga tabela de vagas, créditos por habilitação ou contatos. Validar as condições para divulgar os PPPs oficiais em C03.
+
+**Revisão editorial de 24/12/2026:** as alterações e condições de aceite estão na [matriz de tratamento da auditoria](../../../entrega/TRATAMENTO_AUDITORIA.md). A página continua sendo proposta, sujeita à validação institucional.
+
+### Condição específica desta revisão
+
+Confirmar com a CG o uso das 70 vagas, jornada de 8h a 18h e prazo máximo de 15 semestres da Formação de Psicólogo, registrados no PPP 47013, item 4.1.1. Selecionar vídeos, informações de infraestrutura e orientação profissional de P01; não foram homologados.

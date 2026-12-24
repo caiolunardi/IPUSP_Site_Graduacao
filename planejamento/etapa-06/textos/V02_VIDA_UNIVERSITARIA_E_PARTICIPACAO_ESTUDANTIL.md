@@ -1,6 +1,6 @@
 # Vida universitária e participação estudantil
 
-A experiência universitária inclui convivência, representação, cultura, esporte, extensão e iniciativas organizadas por estudantes. Conheça alguns espaços de participação no Instituto de Psicologia.
+Há várias formas de participar da comunidade do IPUSP além das aulas: representação estudantil, cultura, esporte, grupos de estudo e iniciativas de extensão.
 
 ## Representação e convivência
 
@@ -9,7 +9,7 @@ A experiência universitária inclui convivência, representação, cultura, esp
 - [Bateria Histeria](https://www.ip.usp.br/site/bateria-histeria/): convivência e atividades musicais.
 - [Cursinho da Psico](https://www.ip.usp.br/site/cursinho-da-psico/): iniciativa estudantil de caráter educativo.
 
-Consulte as páginas das iniciativas e seus responsáveis para informações sobre participação, horários e atividades.
+As próprias entidades divulgam suas atividades e formas de participação.
 
 ## Cultura, atividades acadêmicas e esporte
 

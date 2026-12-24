@@ -5,7 +5,7 @@
 | Campo | Informação |
 | --- | --- |
 | Destino proposto | `/graduacao/gestao-do-curso/` (endereço definitivo a confirmar) |
-| Origem | P04, P15, P19, P24 |
+| Origem | P02 (comissões) |
 | Público | Comunidade acadêmica e público |
 | Responsável editorial sugerido | CG / CoC-Licenciatura / Conselho Acadêmico |
 | Situação | Proposta para validação institucional |
@@ -21,14 +21,12 @@ Páginas institucionais CoC e Conselho Acadêmico consultadas; CoC assessora CG 
 - [Comissões — origem](https://www.ip.usp.br/site/comissoes-3/)
 - [Índice oficial MEC](https://portal.mec.gov.br/index.php?Itemid=866&id=12991&option=com_content&view=article)
 
-## Links internos a resolver na entrega
+## Links internos
 
 | Rótulo no texto | Destino |
 | --- | --- |
 | Sobre a Comissão de Graduação | S06 |
 | Serviço de Graduação | S01 |
-
-Resolver no índice final; não criar hiperlinks fictícios ou publicar conteúdo enquanto a informação e os destinos estiverem pendentes. Links a fontes e serviços externos não equivalem a teste autenticado nem a aprovação institucional.
 
 ## Pendências antes de aprovar
 
@@ -37,3 +35,5 @@ Confirmar manutenção, atualização e endereços definitivos das páginas dos 
 ## Inserção e manutenção
 
 Usar o título como título nativo WordPress, subtítulos hierárquicos, listas e links descritivos. O texto não inclui esta ficha. Manter somente a página canônica do assunto; revisar quando houver mudança na regra, fluxo, oferta ou canal, e antes do semestre pertinente. Designar titular e substituto para manutenção.
+
+**Revisão editorial de 24/12/2026:** as alterações e condições de aceite estão na [matriz de tratamento da auditoria](../../../entrega/TRATAMENTO_AUDITORIA.md). A página continua sendo proposta, sujeita à validação institucional.

@@ -1,6 +1,6 @@
 # Cartão USP e BUSP
 
-O Cartão USP identifica o vínculo com a Universidade. O BUSP é um bilhete de transporte para determinadas linhas circulares do campus Capital–Butantã. São documentos diferentes.
+O Cartão USP identifica o estudante perante a Universidade. O Bilhete USP (BUSP) é utilizado nos ônibus circulares do campus Butantã.
 
 ## Cartão USP
 
@@ -9,7 +9,7 @@ O Cartão USP identifica o vínculo com a Universidade. O BUSP é um bilhete de 
 
 [Tutorial de solicitação do Cartão USP — PRG](https://prg.usp.br/alunos-2/jupiter-web-em-videos/como-solicitar-seu-cartao-usp/).
 
-Em caso de perda, dano ou necessidade de alteração dos dados, consulte o [Serviço de Graduação](../../etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) antes de pagar eventual taxa ou solicitar nova via.
+A segunda via pode ter cobrança ou isenção, dependendo do motivo. Em caso de perda, dano ou alteração dos dados, fale com o [Serviço de Graduação](../../etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) antes de pagar a taxa.
 
 ## Bilhete USP (BUSP)
 
@@ -17,7 +17,7 @@ O BUSP permite o uso gratuito de determinadas linhas circulares que conectam a C
 
 1. Para a primeira via, entre no JúpiterWeb e escolha Cartão USP, depois Solicitação Bilhete USP.
 2. Acompanhe a solicitação e as orientações de retirada.
-3. Para segunda via, procure o Serviço de Graduação. A cobrança depende do motivo da substituição; cartões defeituosos têm reposição sem custo segundo a Prefeitura do campus.
+3. Para segunda via, acesse o Portal GRADIP pelo link em [Portal GRADIP e sistemas USP](../../etapa-05/textos/A08_PORTAL_GRADIP_E_SISTEMAS_USP.md). A cobrança depende do motivo; cartões defeituosos têm reposição sem custo segundo a Prefeitura do campus.
 
 Estudantes visitantes ou em intercâmbio devem consultar a Unidade sobre a solicitação adequada ao vínculo.
 

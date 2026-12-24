@@ -22,32 +22,39 @@ Em 24/12/2026, os endereços específicos foram indicados pelo Serviço de Gradu
 - [Grade horária visual](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/grade-aluno)
 - [Contagem de créditos](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/contagem-creditos)
 
-## Links internos a resolver na entrega
+## Links internos
 
 | Rótulo no texto | Destino |
 | --- | --- |
-| Portal GRADIP e sistemas USP | A08 |
 | Calendário acadêmico | A01 |
-| Grade horária | A02 |
 | Serviço de Graduação e documentos | S01 |
 | Editais e avisos | S05 |
 | Comunicados e deliberações da CG | S07 |
+| Grade horária | A02 |
+| Portal GRADIP e sistemas USP | A08 |
 | Apresentação | C01 |
+| habilitações | C02 |
 | Formas de ingresso | I01 |
 | Transferência interna e externa | I02 |
 | Primeiros passos dos ingressantes | I04 |
 | Matrícula e retificação | A03 |
 | Créditos e acompanhamento curricular | A07 |
+| Estrutura curricular e disciplinas | C03 |
 | Requerimentos acadêmicos | A06 |
+| Exclusão e trancamentos | A04 |
+| Cancelamento, reativação e retorno | A05 |
 | Estágios curriculares | O01 |
 | Estágios não obrigatórios | O02 |
 | Bolsas de formação | O07 |
+| Iniciação científica | O03 |
+| Intercâmbio e mobilidade | O06 |
 | Apoio à permanência e acessibilidade | V01 |
 | Vida universitária e participação estudantil | V02 |
 | Conclusão e colação de grau | D01 |
 | Diplomas | D02 |
 | Egressos | D03 |
 | Sobre a Comissão de Graduação | S06 |
+| Gestão do curso e demais colegiados | S03 |
 | Perguntas frequentes | S04 |
 | Normas e documentos de referência | S02 |
 | Serviço de Graduação | S01 |
@@ -59,3 +66,9 @@ Confirmar base de rotas e acesso aos sete atalhos prioritários no template; pre
 ## Inserção e manutenção
 
 Usar título nativo WordPress, subtítulos hierárquicos e links descritivos; designar titular e substituto para manutenção. Não publicar esta ficha.
+
+**Revisão editorial de 24/12/2026:** as alterações e condições de aceite estão na [matriz de tratamento da auditoria](../../../entrega/TRATAMENTO_AUDITORIA.md). A página continua sendo proposta, sujeita à validação institucional.
+
+### Condição específica desta revisão
+
+Sete atalhos iniciais, três URLs diretas GRADIP foram preservadas. Exigir grade oficial e contagem homologada; revisar rótulo 47012 simultaneamente com A07/A08 caso outros currículos sejam implantados. S07 condicionado ao primeiro comunicado.

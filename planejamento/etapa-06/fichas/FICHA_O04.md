@@ -22,15 +22,13 @@ Res. 8711/2024 distingue AEX de AAC; 8899/2025 reforça distinção; PRCEU ofere
 - [Res.8711/2024](https://leginf.usp.br/resolucoes/resolucao-cocex-e-cog-no-8711-de-18-de-outubro-de-2024/)
 - [Res.8899/2025](https://leginf.usp.br/resolucoes/resolucao-cog-cocex-e-copi-no-8899-de-15-de-dezembro-de-2025/)
 
-## Links internos a resolver na entrega
+## Links internos
 
 | Rótulo no texto | Destino |
 | --- | --- |
 | Estrutura curricular e disciplinas | C03 |
 | Requerimentos acadêmicos | A06 |
 | Bolsas de formação | O07 |
-
-Resolver no índice final; não criar hiperlinks fictícios nem resolver links de páginas de outras áreas por redirecionamento indiscriminado. Links a fontes e sistemas externos não equivalem a teste autenticado ou ratificação do procedimento.
 
 ## Pendências antes de aprovar
 
@@ -39,3 +37,9 @@ Confirmar com CCEx o fluxo Júpiter/Apolo, corrigir referência Janus no catálo
 ## Inserção e manutenção
 
 Usar o título como título nativo WordPress, subseções hierárquicas, listas e links descritivos. Não inserir esta ficha no site. Ao publicar, confirmar edição e situação de editais e documentos, não copiar prazos e valores em várias páginas e designar titular e substituto da manutenção.
+
+**Revisão editorial de 24/12/2026:** as alterações e condições de aceite estão na [matriz de tratamento da auditoria](../../../entrega/TRATAMENTO_AUDITORIA.md). A página continua sendo proposta, sujeita à validação institucional.
+
+### Condição específica desta revisão
+
+CCEx deve dirimir Janus para consulta e Júpiter para inscrição na AEX. Mantida indicação oficial de atividade sem supor canal universal; não repetir percentual de carga de extensão sem matriz aplicável.

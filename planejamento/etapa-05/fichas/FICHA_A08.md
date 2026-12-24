@@ -27,17 +27,14 @@ Em 24/12/2026, os endereços específicos foram indicados pelo Serviço de Gradu
 - [Senha Única USP](https://id.usp.br/)
 - [e-Disciplinas](https://edisciplinas.usp.br/)
 
-## Links internos a resolver na entrega
+## Links internos
 
 | Rótulo no texto | Destino |
 | --- | --- |
 | Requerimentos acadêmicos | A06 |
+| Serviço de Graduação | S01 |
 | Grade horária | A02 |
 | Créditos e acompanhamento curricular | A07 |
-| Serviço de Graduação e documentos | S01 |
-| Serviço de Graduação | S01 |
-
-Resolver no índice final; não criar hiperlinks fictícios ou publicar conteúdo enquanto a informação e os destinos estiverem pendentes. Links a fontes e serviços externos não equivalem a teste autenticado nem a aprovação institucional.
 
 ## Pendências antes de aprovar
 
@@ -46,3 +43,9 @@ Endereço discente confirmado pelo Serviço de Graduação. Antes de publicar a 
 ## Inserção e manutenção
 
 Usar o título como título nativo WordPress, subtítulos hierárquicos, listas e links descritivos. O texto não inclui esta ficha. Manter somente a página canônica do assunto; revisar quando houver mudança na regra, fluxo, oferta ou canal, e antes do semestre pertinente. Designar titular e substituto para manutenção.
+
+**Revisão editorial de 24/12/2026:** as alterações e condições de aceite estão na [matriz de tratamento da auditoria](../../../entrega/TRATAMENTO_AUDITORIA.md). A página continua sendo proposta, sujeita à validação institucional.
+
+### Condição específica desta revisão
+
+Caio confirmou que a estreia do novo site deve ocorrer com o novo Portal GRADIP em produção. API /api/catalogo/formularios não apresentava serviços discentes abertos na consulta de 24/12/2026. Validar todos os serviços anunciados, autenticação, submissão/consulta, tratamento de protocolos anteriores e URLs. Não migrar pedidos antigos automaticamente nem descrever Apps Script como canal principal.

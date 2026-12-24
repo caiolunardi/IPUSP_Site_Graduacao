@@ -15,7 +15,7 @@
 
 O [FAQ antigo](https://www.ip.usp.br/site/faq-2/) mistura datas 2020/2021, currículo específico, créditos, matrícula, notas, ouvinte e estudante especial. Todas as categorias inventariadas foram encaminhadas às páginas canônicas, sem recuperar datas ou tramitação antigas. A FAQ acrescenta dúvidas de conclusão, serviços e apoio.
 
-## Links internos a resolver na entrega
+## Links internos
 
 | Rótulo no texto | Destino |
 | --- | --- |
@@ -23,11 +23,10 @@ O [FAQ antigo](https://www.ip.usp.br/site/faq-2/) mistura datas 2020/2021, curr�
 | Transferência interna e externa | I02 |
 | Estudante especial | I03 |
 | Matrícula e retificação | A03 |
-| Primeiros passos dos ingressantes | I04 |
-| Portal GRADIP e sistemas USP | A08 |
-| Grade horária | A02 |
+| roteiro para ingressantes | I04 |
 | Calendário acadêmico | A01 |
-| Estrutura curricular e disciplinas | C03 |
+| Grade horária | A02 |
+| matriz correspondente ao seu vínculo | C03 |
 | Créditos e acompanhamento curricular | A07 |
 | Exclusão e trancamentos | A04 |
 | Cancelamento, reativação e retorno | A05 |
@@ -40,10 +39,9 @@ O [FAQ antigo](https://www.ip.usp.br/site/faq-2/) mistura datas 2020/2021, curr�
 | Conclusão e colação de grau | D01 |
 | Diplomas | D02 |
 | Serviço de Graduação e documentos | S01 |
+| Serviço de Graduação | S01 |
 | Editais e avisos | S05 |
 | Comunicados e deliberações da CG | S07 |
-| Serviço de Graduação | S01 |
-| JúpiterWeb | A08 |
 
 ## Pendências antes de aprovar
 
@@ -52,3 +50,5 @@ Revisar perguntas com quem atua no atendimento. Confirmar posição atual sobre 
 ## Inserção e manutenção
 
 Usar título nativo WordPress, subtítulos hierárquicos e links descritivos; designar titular e substituto para manutenção. Não publicar esta ficha.
+
+**Revisão editorial de 24/12/2026:** as alterações e condições de aceite estão na [matriz de tratamento da auditoria](../../../entrega/TRATAMENTO_AUDITORIA.md). A página continua sendo proposta, sujeita à validação institucional.

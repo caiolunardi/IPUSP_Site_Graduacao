@@ -20,7 +20,7 @@ PRG confirma matrícula interativa, classificação das optativas, gravação e 
 - [Calendário 2027](https://prg.usp.br/wp-content/uploads/Calendario-Escolar-2027.pdf)
 - [Página antiga divergente](https://www.ip.usp.br/site/apoio_aluno_gradip/matricula-e-retificacao/)
 
-## Links internos a resolver na entrega
+## Links internos
 
 | Rótulo no texto | Destino |
 | --- | --- |
@@ -31,8 +31,6 @@ PRG confirma matrícula interativa, classificação das optativas, gravação e 
 | Exclusão e trancamentos | A04 |
 | Créditos e acompanhamento curricular | A07 |
 
-Resolver no índice final; não criar hiperlinks fictícios ou publicar conteúdo enquanto a informação e os destinos estiverem pendentes. Links a fontes e serviços externos não equivalem a teste autenticado nem a aprovação institucional.
-
 ## Pendências antes de aprovar
 
 Validar retificação e requerimento por fase, estudantes IP e de outras unidades, canal, documentos, decisões e comunicação; eliminar instrução presencial conflitante somente após decisão. Revalidar regra de exclusão em A04; não misturar critérios PAPFE com matrícula.
@@ -40,3 +38,9 @@ Validar retificação e requerimento por fase, estudantes IP e de outras unidade
 ## Inserção e manutenção
 
 Usar o título como título nativo WordPress, subtítulos hierárquicos, listas e links descritivos. O texto não inclui esta ficha. Manter somente a página canônica do assunto; revisar quando houver mudança na regra, fluxo, oferta ou canal, e antes do semestre pertinente. Designar titular e substituto para manutenção.
+
+**Revisão editorial de 24/12/2026:** as alterações e condições de aceite estão na [matriz de tratamento da auditoria](../../../entrega/TRATAMENTO_AUDITORIA.md). A página continua sendo proposta, sujeita à validação institucional.
+
+### Condição específica desta revisão
+
+MA e responsabilidade pelo registro aparecem no FAQ de produção; uma interação consta do calendário USP 2027. Confirmar regra local de notas e fluxo IPUSP por fase; não fixar canal de retificação até validação.

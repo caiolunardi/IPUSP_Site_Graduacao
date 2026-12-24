@@ -1,6 +1,6 @@
 # Normas e documentos de referência
 
-Consulte as regras acadêmicas e os documentos institucionais que orientam a graduação em Psicologia. As normas devem ser lidas na redação vigente e considerando a situação do estudante.
+Nesta página estão as principais normas e os documentos de referência da graduação do IPUSP, com links para as fontes oficiais.
 
 ## Normas da USP e do IPUSP
 
@@ -15,6 +15,12 @@ Consulte as regras acadêmicas e os documentos institucionais que orientam a gra
 - [Atividades Acadêmicas Complementares (AAC) — Resolução 8899/2025](https://leginf.usp.br/resolucoes/resolucao-cog-cocex-e-copi-no-8899-de-15-de-dezembro-de-2025/).
 - [Atividades Extensionistas Curriculares (AEX) — Resolução 8711/2024](https://leginf.usp.br/resolucoes/resolucao-cocex-e-cog-no-8711-de-18-de-outubro-de-2024/).
 - [Carga horária e duração dos cursos — Resolução CoG 8855/2025](https://leginf.usp.br/resolucoes/resolucao-cog-no-8855-de-17-de-setembro-de-2025/).
+
+- [Estudante especial — Resolução CoG 3757/1990](https://leginf.usp.br/?resolucao=resolucao-cog-no-3757-de-13-de-dezembro-de1990)
+- [Estágios — Resolução USP 5528/2009, consolidada](https://leginf.usp.br/resolucoes/consolidada-resolucao-no-5528-de-18-de-marco-de-2009/)
+- [Colação de grau — Portaria GR 8737/2025](https://leginf.usp.br/portarias/portaria-gr-no-8737-de-25-de-marco-de-2025/)
+- [Segunda via de diploma — Resolução USP 8766/2025](https://leginf.usp.br/resolucoes/resolucao-no-8766-de-19-de-marco-de-2025-2/)
+- [Duração de trancamento total — Resolução CoG 4811/2000](https://leginf.usp.br/resolucoes/resolucao-cog-no-4811-de-26-de-dezembro-de-2000/)
 
 ## Diretrizes nacionais e documentos do curso
 

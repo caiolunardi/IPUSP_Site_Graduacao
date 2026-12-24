@@ -1,19 +1,19 @@
 # Portal GRADIP e sistemas USP
 
-Encontre o sistema adequado para cada tarefa acadêmica.
+O GRADIP é o portal de serviços do Instituto de Psicologia. O JúpiterWeb é o sistema acadêmico da graduação da USP. Use cada um de acordo com o que precisa fazer.
 
 ## Portal de Serviços dos Alunos (GRADIP)
 
 **[Acessar o Portal de Serviços dos Alunos](https://gradip-plataforma-beta.gradip-usp.workers.dev/)**
 
-Canal oficial de serviços digitais do Serviço de Graduação do IPUSP para estudantes. Acesse o portal para consultar os serviços disponíveis e acompanhar suas solicitações quando o recurso estiver disponível. Para identificar o procedimento desejado, consulte [Requerimentos acadêmicos](A06_REQUERIMENTOS_ACADEMICOS.md). Caso necessite de orientação, procure o [Serviço de Graduação](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md). Os contatos estão em [Serviço de Graduação e documentos](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).
+O Portal de Serviços dos Alunos concentra os pedidos digitais ao Serviço de Graduação. Escolha o requerimento, siga as instruções do formulário e acompanhe o protocolo. Os serviços sujeitos a prazos têm períodos próprios de solicitação. Veja [Requerimentos acadêmicos](A06_REQUERIMENTOS_ACADEMICOS.md) para conhecer os pedidos. Se você já tem um protocolo anterior à implantação do novo portal, fale com o [Serviço de Graduação](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) para saber como acompanhá-lo.
 
 ### Consultas e ferramentas do GRADIP
 
-- [Grade horária visual](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/grade-aluno): consulte a oferta de disciplinas por dia e horário.
-- [Contagem de créditos](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/contagem-creditos): acompanhe visualmente o progresso curricular e planeje sua formação.
+- [Grade horária visual](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/grade-aluno): visualize a oferta publicada por dia e horário; sem grade publicada, consulte as turmas no Júpiter.
+- [Contagem de créditos](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/contagem-creditos): acompanhe o progresso curricular do 47012 nas três habilitações.
 
-Para orientações adicionais, consulte [Grade horária](A02_GRADE_HORARIA.md) e [Créditos e acompanhamento curricular](A07_CREDITOS_E_ACOMPANHAMENTO_CURRICULAR.md).
+Mais informações: [Grade horária](A02_GRADE_HORARIA.md) e [Créditos e acompanhamento curricular](A07_CREDITOS_E_ACOMPANHAMENTO_CURRICULAR.md).
 
 ## JúpiterWeb
 

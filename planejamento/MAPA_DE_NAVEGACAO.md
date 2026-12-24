@@ -169,6 +169,9 @@ As revisões de curso, ingresso e oportunidades identificaram páginas indexadas
 
 | Endereço atual | Destino proposto | Tratamento |
 | --- | --- | --- |
+| [Grade horária histórica (2016/2)](https://www.ip.usp.br/site/grade-horaria/) | A02 | Preservar material datado em acervo se autorizado; redirecionar a entrada atual à grade vigente. |
+| [Estrutura curricular](https://www.ip.usp.br/site/estrutura-curricular/) | C03 | Consolidar matriz; retirar a regra generalizada de 12 créditos para PAPFE, remetendo a V01 e ao edital PRIP. |
+| [Disciplinas e matrícula](https://www.ip.usp.br/site/disciplinas-e-matricula/) | A03 | Consolidar orientação, sem repetir regra de PAPFE. |
 | [Habilitações](https://www.ip.usp.br/site/habilitacoes-graduacao/) | C02 (com remissões a C03 e A06) | Consolidar a página; preservar o endereço como redirecionamento e não perpetuar prazos ou requisitos desatualizados. |
 | [Transferência interna e externa](https://www.ip.usp.br/site/apoio_aluno_gradip/transferencia-interna-e-externa/) | I02 | Consolidar com P20; preservar o acesso aos documentos históricos pertinentes. |
 | [Auxílios e bolsas — página atual](https://www.ip.usp.br/site/apoio_aluno_gradip/auxilios-e-bolsas/) | O07 (links a O03, O05, V01 e S05) | Variante de produção de P05; preservar destino e separar oportunidades formativas de permanência. |

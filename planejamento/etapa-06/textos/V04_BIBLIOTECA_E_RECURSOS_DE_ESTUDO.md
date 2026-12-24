@@ -1,6 +1,6 @@
 # Biblioteca e recursos de estudo
 
-O Instituto de Psicologia oferece espaços de pesquisa, estudo e informática para apoiar a vida acadêmica.
+A Biblioteca Dante Moreira Leite e a Sala Pró-Aluno IP oferecem espaços e recursos para estudo, pesquisa e uso de computadores.
 
 ## Biblioteca Dante Moreira Leite
 
@@ -8,8 +8,6 @@ Localizada no bloco C, a biblioteca oferece acervos especializados, serviços de
 
 - [Horários, localização e contatos da Biblioteca](https://www.ip.usp.br/site/biblioteca/localizacao-contato-e-horario/)
 - [Busca integrada das bibliotecas da USP](https://www.abcd.usp.br/bibliotecas/digitais-sistemicas/portal-busca-integrada/)
-
-Consulte a página da Biblioteca para as regras de acesso, horários especiais e disponibilidade dos serviços.
 
 ## Sala Pró-Aluno IP
 

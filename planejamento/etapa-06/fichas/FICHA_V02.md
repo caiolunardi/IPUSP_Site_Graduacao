@@ -22,7 +22,7 @@ P21 inventário contém páginas institucionais de entidades, coletivos e ligas,
 - [Cursinho](https://www.ip.usp.br/site/cursinho-da-psico/)
 - [CEPEUSP](https://cepe.usp.br/)
 
-## Links internos a resolver na entrega
+## Links internos
 
 | Rótulo no texto | Destino |
 | --- | --- |
@@ -32,8 +32,6 @@ P21 inventário contém páginas institucionais de entidades, coletivos e ligas,
 | Primeiros passos dos ingressantes | I04 |
 | Apoio à permanência e acessibilidade | V01 |
 
-Resolver no índice final; não criar hiperlinks fictícios nem resolver links de páginas de outras áreas por redirecionamento indiscriminado. Links a fontes e sistemas externos não equivalem a teste autenticado ou ratificação do procedimento.
-
 ## Pendências antes de aprovar
 
 Consultar responsáveis antes de publicar lista completa; preservar iniciativas ativas de P21, incluindo ligas, coletivos, recepção, Semana de Psicologia, rede indígena, grupos e ações, sem inventar atividade. Confirmar links e autorização de conteúdo; manter páginas próprias existentes onde aplicável. Não tratar coletivos da pós como entidades exclusivas da graduação. Remover links duplicados e malformados; não copiar perfis pessoais.
@@ -41,3 +39,9 @@ Consultar responsáveis antes de publicar lista completa; preservar iniciativas 
 ## Inserção e manutenção
 
 Usar o título como título nativo WordPress, subseções hierárquicas, listas e links descritivos. Não inserir esta ficha no site. Ao publicar, confirmar edição e situação de editais e documentos, não copiar prazos e valores em várias páginas e designar titular e substituto da manutenção.
+
+**Revisão editorial de 24/12/2026:** as alterações e condições de aceite estão na [matriz de tratamento da auditoria](../../../entrega/TRATAMENTO_AUDITORIA.md). A página continua sendo proposta, sujeita à validação institucional.
+
+### Condição específica desta revisão
+
+P21 lista vinte iniciativas; preservar registro de origem e confirmar vigência, contato e autorização das entidades antes de acrescentar links. Não retirar visibilidade sem curadoria.

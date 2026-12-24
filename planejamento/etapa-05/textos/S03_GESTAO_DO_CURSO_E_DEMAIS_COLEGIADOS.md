@@ -1,6 +1,6 @@
 # Gestão do curso e demais colegiados
 
-Conheça as instâncias responsáveis pelo acompanhamento e pela articulação das atividades acadêmicas no Instituto de Psicologia.
+A organização do ensino de graduação envolve a Comissão de Graduação, os colegiados do Instituto e a Pró-Reitoria de Graduação.
 
 ## Comissão de Graduação (CG)
 
@@ -14,7 +14,7 @@ A CoC-Licenciatura assessora a CG na gestão pedagógica da Licenciatura, acompa
 
 ## Conselho Acadêmico
 
-Instância de articulação de assuntos acadêmicos entre a Direção e as comissões do Instituto, favorecendo a discussão integrada de temas de ensino, pesquisa e outras dimensões da formação.
+O Conselho Acadêmico reúne a Direção e as comissões do Instituto para tratar, em conjunto, de assuntos de ensino, pesquisa e demais atividades acadêmicas.
 
 [Conhecer o Conselho Acadêmico](https://www.ip.usp.br/site/conselho-academico/).
 

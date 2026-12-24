@@ -1,18 +1,18 @@
 # Grade horária
 
-Consulte os horários das disciplinas oferecidas pelo Instituto de Psicologia para planejar seu semestre. A grade horária reúne a oferta coletiva; sua matrícula e seus horários individuais devem ser conferidos no JúpiterWeb.
+A grade horária reúne as disciplinas e turmas oferecidas pelo Instituto em cada semestre. Os horários das suas próprias turmas e a confirmação de matrícula estão no JúpiterWeb.
 
 ## Grade horária visual do GRADIP
 
 **[Acessar a grade horária visual](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/grade-aluno)**
 
-Consulte a oferta organizada por dia e horário para planejar seu semestre. Confira o semestre, a situação da publicação e a data de referência indicados no sistema; uma prévia não equivale à grade final publicada.
+A grade visual organiza as disciplinas com horário fixo por dia e horário. Use a grade publicada para o semestre que pretende cursar. Se não houver oferta publicada, consulte o Júpiter. As turmas de estágio e de atividades práticas com horário variável são consultadas no Júpiter e com seus responsáveis.
 
 ## Consulte as turmas no JúpiterWeb
 
 **[Consultar disciplinas e turmas no JúpiterWeb](https://uspdigital.usp.br/jupiterweb/)**
 
-Na área pública, escolha a busca por turmas e consulte o semestre e a disciplina desejados. Confira os dias, horários, vagas e demais informações da oferta. Algumas atividades práticas podem ter horário variável; nesses casos, siga as orientações dos responsáveis pela disciplina.
+Não é necessário entrar com senha para pesquisar turmas. Na área pública, escolha o semestre e a disciplina; o Júpiter é a referência oficial para horários e vagas. Combine com o docente os horários de atividades práticas variáveis.
 
 ## Salas de aula
 

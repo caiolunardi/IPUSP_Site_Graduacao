@@ -21,7 +21,7 @@ Regimento Geral art.79: dispensa homologada pela CG após manifestação acadêm
 - [Habilitações (fonte legada)](https://www.ip.usp.br/site/habilitacoes-graduacao/)
 - [Manual Licenciatura 2021 (histórico)](https://www.ip.usp.br/site/wp-content/uploads/2021/08/Manual_da_Licenciatura-2021.pdf)
 
-## Links internos a resolver na entrega
+## Links internos
 
 | Rótulo no texto | Destino |
 | --- | --- |
@@ -29,10 +29,7 @@ Regimento Geral art.79: dispensa homologada pela CG após manifestação acadêm
 | Serviço de Graduação e documentos | S01 |
 | Formação e habilitações | C02 |
 | Estrutura curricular e disciplinas | C03 |
-| Portal GRADIP e sistemas USP | A08 |
 | Serviço de Graduação | S01 |
-
-Resolver no índice final; não criar hiperlinks fictícios ou publicar conteúdo enquanto a informação e os destinos estiverem pendentes. Links a fontes e serviços externos não equivalem a teste autenticado nem a aprovação institucional.
 
 ## Pendências antes de aprovar
 
@@ -41,3 +38,9 @@ Validar janela e elegibilidade B/L por currículo, documentos e fluxo de aprovei
 ## Inserção e manutenção
 
 Usar o título como título nativo WordPress, subtítulos hierárquicos, listas e links descritivos. O texto não inclui esta ficha. Manter somente a página canônica do assunto; revisar quando houver mudança na regra, fluxo, oferta ou canal, e antes do semestre pertinente. Designar titular e substituto para manutenção.
+
+**Revisão editorial de 24/12/2026:** as alterações e condições de aceite estão na [matriz de tratamento da auditoria](../../../entrega/TRATAMENTO_AUDITORIA.md). A página continua sendo proposta, sujeita à validação institucional.
+
+### Condição específica desta revisão
+
+Confirmação das janelas de abertura de habilitação por currículo na CG/CoC; o Júpiter indica 7º e 2º semestres, com limite na Licenciatura. Não presumir que o novo portal dispõe de todos os tipos de requerimento; validar catálogos, registro de atividades e canais alternativos.

@@ -1,6 +1,6 @@
 # Formação e habilitações
 
-O curso de Psicologia do IPUSP contempla três habilitações, com objetivos formativos distintos. O ingresso regular ocorre na Formação de Psicólogo. Durante o curso, o estudante pode construir outros percursos de formação, respeitando as condições e os requisitos de cada habilitação.
+O curso tem três habilitações: Formação de Psicólogo, Bacharelado e Licenciatura. O ingresso é sempre pela Formação de Psicólogo. As outras duas habilitações podem ser solicitadas durante o curso.
 
 ## Formação de Psicólogo
 
@@ -18,8 +18,8 @@ O diploma exclusivamente de Bacharel em Psicologia não habilita ao exercício d
 
 A Licenciatura é voltada à formação de professores e à reflexão sobre as relações entre Psicologia e Educação. Seu percurso articula conhecimentos psicológicos, fundamentos da educação, práticas pedagógicas e estágios supervisionados de formação docente.
 
-As possibilidades de atuação no ensino são definidas pela legislação educacional aplicável. A formação pode contribuir também para projetos educativos e sociais.
+A Licenciatura prepara para a atuação docente nos limites previstos pela legislação educacional e para o trabalho em projetos educativos e sociais.
 
-## Como optar por outra habilitação
+## Como abrir outra habilitação
 
-Para conhecer as condições, os períodos e o procedimento de abertura de habilitação, consulte [Requerimentos acadêmicos](../../etapa-05/textos/A06_REQUERIMENTOS_ACADEMICOS.md). Os requisitos de integralização estão em [Estrutura curricular e disciplinas](C03_ESTRUTURA_CURRICULAR_E_DISCIPLINAS.md), de acordo com a matriz e a habilitação em que você está vinculado.
+O pedido de abertura é feito conforme as orientações de [Requerimentos acadêmicos](../../etapa-05/textos/A06_REQUERIMENTOS_ACADEMICOS.md). Para comparar as disciplinas e exigências das três habilitações, veja [Estrutura curricular e disciplinas](C03_ESTRUTURA_CURRICULAR_E_DISCIPLINAS.md).

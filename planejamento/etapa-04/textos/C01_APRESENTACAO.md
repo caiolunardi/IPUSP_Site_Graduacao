@@ -1,12 +1,12 @@
 # Apresentação
 
-O curso de graduação em Psicologia do Instituto de Psicologia da Universidade de São Paulo (IPUSP) oferece uma formação ampla, científica, crítica e comprometida com a ética e as necessidades da sociedade.
+O Instituto de Psicologia da USP oferece o curso presencial de graduação em Psicologia, com 70 vagas anuais e aulas em período integral, pela manhã e à tarde.
 
 A Psicologia estuda os processos psicológicos e as relações entre as pessoas, a cultura e os contextos sociais. No IPUSP, o estudante encontra diferentes perspectivas teóricas e metodológicas e pode construir sua trajetória acadêmica e profissional a partir de uma formação comum e de escolhas curriculares.
 
 ## Como é o curso
 
-O curso é oferecido em período integral, com atividades acadêmicas pela manhã e à tarde e matrícula semestral. A habilitação de ingresso é a Formação de Psicólogo, cuja duração ideal é de dez semestres. O estudante também pode desenvolver percursos de Bacharelado em Psicologia e Licenciatura em Psicologia, conforme os requisitos de cada habilitação.
+Todos ingressam na Formação de Psicólogo, com matrícula semestral e duração ideal de dez semestres e máxima de quinze. As aulas teóricas podem ocorrer entre 8h e 18h. Durante o curso, o estudante também pode optar pelo [Bacharelado ou pela Licenciatura](C02_FORMACAO_E_HABILITACOES.md), observando os requisitos próprios de cada habilitação.
 
 A estrutura curricular articula os fundamentos da Psicologia, conhecimentos de outras áreas, disciplinas optativas e atividades práticas supervisionadas.
 
@@ -19,9 +19,9 @@ A estrutura curricular articula os fundamentos da Psicologia, conhecimentos de o
 
 ## Experiências durante a graduação
 
-O percurso acadêmico permite a participação em atividades de ensino, pesquisa e extensão, experiências de estágio supervisionado e outras oportunidades formativas. As atividades envolvem diferentes áreas de atuação da Psicologia, tanto em espaços universitários quanto em instituições e comunidades.
+Durante a graduação, é possível participar de pesquisas, projetos de extensão e monitorias. Os estágios supervisionados são realizados em diferentes campos de prática, como o Centro Escola do Instituto de Psicologia (CEIP) e instituições externas.
 
-## Conheça os próximos passos
+## Leia mais sobre o curso
 
 - [Formação e habilitações](C02_FORMACAO_E_HABILITACOES.md)
 - [Estrutura curricular e disciplinas](C03_ESTRUTURA_CURRICULAR_E_DISCIPLINAS.md)

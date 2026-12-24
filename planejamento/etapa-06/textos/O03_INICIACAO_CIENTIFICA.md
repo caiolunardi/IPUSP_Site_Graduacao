@@ -1,12 +1,12 @@
 # Iniciação científica
 
-A iniciação científica (IC) permite participar de pesquisas sob orientação de um pesquisador, aprender métodos científicos e desenvolver um projeto de investigação durante a graduação.
+Na iniciação científica (IC), o estudante desenvolve uma pesquisa sob orientação de um pesquisador. A atividade pode ser realizada com ou sem bolsa.
 
 ## Como começar
 
 1. Conheça as áreas de pesquisa, laboratórios e docentes do Instituto.
-2. Procure um possível orientador, converse sobre seu interesse e identifique um projeto compatível com sua formação.
-3. Confirme com o orientador e a Comissão de Pesquisa e Inovação os requisitos, a forma de formalização e os prazos para a modalidade.
+2. Escolha um possível orientador e entre em contato para apresentar seu interesse em pesquisa.
+3. Defina com o orientador o projeto e a modalidade de iniciação; a Comissão de Pesquisa e Inovação orienta sobre a formalização e os prazos.
 4. Desenvolva o plano de pesquisa, acompanhe as atividades previstas e participe das avaliações ou apresentações exigidas pelo programa.
 
 [Conhecer a pesquisa no IPUSP](https://www.ip.usp.br/site/pesquisa-3/).
@@ -21,6 +21,10 @@ A iniciação científica (IC) permite participar de pesquisas sob orientação 
 [Consultar os programas de iniciação científica e tecnológica da USP](https://prpi.usp.br/programas/iniciacao-cientifica-e-tecnologica/).
 
 A participação e o financiamento dependem das condições dos editais e da aprovação pertinente. Para atividades de iniciação e apresentação de resultados, siga as orientações da Comissão de Pesquisa e Inovação.
+
+## Trabalho de pesquisa no currículo
+
+A matriz 47013 da Formação de Psicólogo inclui as disciplinas obrigatórias Trabalho de Pesquisa I e II. Elas fazem parte do curso, enquanto a iniciação científica é uma atividade opcional. Veja a [estrutura curricular](../../etapa-04/textos/C03_ESTRUTURA_CURRICULAR_E_DISCIPLINAS.md).
 
 ## Pré-iniciação científica
 

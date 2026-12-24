@@ -1,6 +1,6 @@
 # Bolsas de formação
 
-A USP oferece oportunidades de desenvolver atividades acadêmicas em projetos de ensino, pesquisa, inovação, cultura, extensão, inclusão e pertencimento. Cada programa tem critérios, modalidades de seleção e obrigações próprias.
+As bolsas de formação apoiam estudantes que participam de projetos de ensino, pesquisa, cultura, extensão e outras atividades acadêmicas da USP.
 
 ## Programa Unificado de Bolsas (PUB)
 
@@ -8,7 +8,7 @@ O PUB apoia a participação de estudantes regularmente matriculados em projetos
 
 **[Consultar o PUB e seus editais na PRIP](https://prip.usp.br/pub/).**
 
-A prioridade socioeconômica e as regras sobre acumulação de bolsas dependem da edição do programa. Não presuma que possuir auxílio de permanência seja requisito universal para concorrer.
+No edital PUB 2026–2027, quem não recebe auxílio de permanência também pode concorrer. Os critérios de prioridade e de acumulação de bolsas estão no edital.
 
 ## Outras oportunidades de formação
 
@@ -18,7 +18,7 @@ A prioridade socioeconômica e as regras sobre acumulação de bolsas dependem d
 - Para apoio a intercâmbios, consulte [Intercâmbio e mobilidade](O06_INTERCAMBIO_E_MOBILIDADE.md).
 - Outros apoios acadêmicos, inclusive para participação em eventos ou programas específicos, dependem de edital vigente.
 
-Acompanhe [Editais e avisos](../../etapa-08/textos/S05_EDITAIS_E_AVISOS.md) e as publicações das Pró-Reitorias. Consulte os requisitos, os documentos, a vigência e as responsabilidades antes de se inscrever.
+Os prazos das seleções divulgadas estão em [Editais e avisos](../../etapa-08/textos/S05_EDITAIS_E_AVISOS.md).
 
 ## Apoio à permanência
 

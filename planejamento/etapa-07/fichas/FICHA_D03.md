@@ -21,15 +21,12 @@ O inventário registrou índice de turmas 1960–2019 em P22 e referência à pr
 - [IPUSP](https://www.ip.usp.br/site/)
 - Inventário comparativo e registro de referências legadas, P22 (sem republicar listas nominais).
 
-## Links internos a resolver na entrega
+## Links internos
 
 | Rótulo no texto | Destino |
 | --- | --- |
 | Diplomas | D02 |
 | Serviço de Graduação e documentos | S01 |
-| Serviço de Graduação | S01 |
-
-Resolver links internos somente no mapa final; o link a uma fonte oficial não constitui teste autenticado ou aprovação de um procedimento.
 
 ## Pendências antes de aprovar
 
@@ -38,3 +35,5 @@ Validar se haverá seção de memória das turmas, o responsável por ela, sua f
 ## Inserção e manutenção
 
 Usar título nativo do WordPress, subtítulos hierárquicos, listas e links descritivos. Não inserir esta ficha na página pública. Designar responsáveis pela revisão de regras, procedimentos, sistemas e mensagens vigentes.
+
+**Revisão editorial de 24/12/2026:** as alterações e condições de aceite estão na [matriz de tratamento da auditoria](../../../entrega/TRATAMENTO_AUDITORIA.md). A página continua sendo proposta, sujeita à validação institucional.
