@@ -4,7 +4,7 @@ Conheça as instâncias responsáveis pelo acompanhamento e pela articulação d
 
 ## Comissão de Graduação (CG)
 
-A CG tem uma área própria neste site. Consulte Sobre a Comissão de Graduação para conhecer suas atribuições e composição.
+A CG tem uma área própria neste site. Consulte [Sobre a Comissão de Graduação](S06_SOBRE_A_COMISSAO_DE_GRADUACAO.md) para conhecer suas atribuições e composição.
 
 ## Comissão de Coordenação do Curso de Licenciatura em Psicologia (CoC-Licenciatura)
 
@@ -22,4 +22,4 @@ Instância de articulação de assuntos acadêmicos entre a Direção e as comis
 
 [Acessar a Pró-Reitoria de Graduação da USP](https://prg.usp.br/) para informações e orientações gerais sobre a graduação na Universidade.
 
-Para dúvidas ou pedidos relativos à sua situação acadêmica, procure o Serviço de Graduação.
+Para dúvidas ou pedidos relativos à sua situação acadêmica, procure o [Serviço de Graduação](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).

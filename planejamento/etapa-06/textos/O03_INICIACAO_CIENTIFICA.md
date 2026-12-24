@@ -16,7 +16,7 @@ A iniciação científica (IC) permite participar de pesquisas sob orientação 
 - **PIBIC:** Programa Institucional de Bolsas de Iniciação Científica.
 - **PIBITI:** Programa Institucional de Bolsas de Iniciação em Desenvolvimento Tecnológico e Inovação.
 - **IC sem bolsa:** converse com o orientador e a Comissão de Pesquisa e Inovação sobre a possibilidade de formalizar a atividade sem financiamento.
-- Para projetos financiados por outras modalidades, consulte Bolsas de formação.
+- Para projetos financiados por outras modalidades, consulte [Bolsas de formação](O07_BOLSAS_DE_FORMACAO.md).
 
 [Consultar os programas de iniciação científica e tecnológica da USP](https://prpi.usp.br/programas/iniciacao-cientifica-e-tecnologica/).
 

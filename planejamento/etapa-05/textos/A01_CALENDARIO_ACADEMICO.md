@@ -10,9 +10,9 @@ Você também pode consultar o [Calendário Escolar de 2027 no JúpiterWeb](http
 
 ## Prazos específicos do IPUSP
 
-Alguns procedimentos da graduação seguem orientações específicas do Instituto de Psicologia, além das datas gerais da Universidade. Consulte os editais e avisos do Serviço de Graduação e da Comissão de Graduação referentes ao procedimento de seu interesse.
+Alguns procedimentos da graduação seguem orientações específicas do Instituto de Psicologia, além das datas gerais da Universidade. Consulte os [editais e avisos](../../etapa-08/textos/S05_EDITAIS_E_AVISOS.md) do [Serviço de Graduação](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) e da Comissão de Graduação referentes ao procedimento de seu interesse.
 
-Os candidatos a ingresso ou transferência devem observar também as datas do edital do respectivo processo seletivo. Consulte Formas de ingresso e Transferência interna e externa.
+Os candidatos a ingresso ou transferência devem observar também as datas do edital do respectivo processo seletivo. Consulte [Formas de ingresso](../../etapa-04/textos/I01_FORMAS_DE_INGRESSO.md) e [Transferência interna e externa](../../etapa-04/textos/I02_TRANSFERENCIA_INTERNA_E_EXTERNA.md).
 
 ## Calendário de 2026
 
@@ -20,10 +20,10 @@ Os candidatos a ingresso ou transferência devem observar também as datas do ed
 
 ## Consulte também
 
-- Matrícula e retificação
-- Grade horária
-- Exclusão e trancamentos
-- Editais e avisos
-- Comunicados e deliberações da Comissão de Graduação
+- [Matrícula e retificação](A03_MATRICULA_E_RETIFICACAO.md)
+- [Grade horária](A02_GRADE_HORARIA.md)
+- [Exclusão e trancamentos](A04_EXCLUSAO_E_TRANCAMENTOS.md)
+- [Editais e avisos](../../etapa-08/textos/S05_EDITAIS_E_AVISOS.md)
+- [Comunicados e deliberações da Comissão de Graduação](S07_COMUNICADOS_E_DELIBERACOES_DA_CG.md)
 
 Caso tenha dúvidas sobre os prazos de um procedimento, procure o Serviço de Graduação.

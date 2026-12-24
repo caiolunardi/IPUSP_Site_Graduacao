@@ -15,8 +15,8 @@ A Comissão é constituída por representantes docentes dos quatro departamentos
 
 ## Comunicados e orientações
 
-Consulte Comunicados e deliberações da CG para acessar as publicações de interesse da comunidade acadêmica. Para questões relativas a um pedido individual, utilize o atendimento do Serviço de Graduação.
+Consulte [Comunicados e deliberações da CG](S07_COMUNICADOS_E_DELIBERACOES_DA_CG.md) para acessar as publicações de interesse da comunidade acadêmica. Para questões relativas a um pedido individual, utilize o atendimento do [Serviço de Graduação](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).
 
 ## Referências institucionais
 
-As competências e a composição da CG são disciplinadas pelas normas da USP e do Instituto. Consulte Normas e documentos de referência.
+As competências e a composição da CG são disciplinadas pelas normas da USP e do Instituto. Consulte [Normas e documentos de referência](S02_NORMAS_E_DOCUMENTOS_DE_REFERENCIA.md).

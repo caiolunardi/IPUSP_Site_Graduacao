@@ -4,7 +4,7 @@ Encontre o sistema adequado para cada tarefa acadêmica.
 
 ## Portal GRADIP
 
-Para utilizar o Portal GRADIP, confirme os serviços disponíveis e o canal de acesso com o Serviço de Graduação. Os contatos e o atendimento estão em Serviço de Graduação e documentos. Para identificar o tipo de solicitação, consulte Requerimentos acadêmicos.
+Para utilizar o Portal GRADIP, confirme os serviços disponíveis e o canal de acesso com o [Serviço de Graduação](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md). Os contatos e o atendimento estão em [Serviço de Graduação e documentos](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md). Para identificar o tipo de solicitação, consulte [Requerimentos acadêmicos](A06_REQUERIMENTOS_ACADEMICOS.md).
 
 ## JúpiterWeb
 

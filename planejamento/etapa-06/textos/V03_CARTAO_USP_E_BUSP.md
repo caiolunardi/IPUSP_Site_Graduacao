@@ -9,7 +9,7 @@ O Cartão USP identifica o vínculo com a Universidade. O BUSP é um bilhete de 
 
 [Tutorial de solicitação do Cartão USP — PRG](https://prg.usp.br/alunos-2/jupiter-web-em-videos/como-solicitar-seu-cartao-usp/).
 
-Em caso de perda, dano ou necessidade de alteração dos dados, consulte o Serviço de Graduação antes de pagar eventual taxa ou solicitar nova via.
+Em caso de perda, dano ou necessidade de alteração dos dados, consulte o [Serviço de Graduação](../../etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) antes de pagar eventual taxa ou solicitar nova via.
 
 ## Bilhete USP (BUSP)
 
@@ -27,4 +27,4 @@ Estudantes visitantes ou em intercâmbio devem consultar a Unidade sobre a solic
 
 O Bilhete Único estudantil e o Cartão TOP com benefício escolar não são o BUSP. Consulte as orientações atuais da [PRIP — Transporte](https://prip.usp.br/servicos/transporte/) para saber como encaminhar a solicitação e concluir o procedimento com a operadora de transporte.
 
-Para informações sobre alimentação e outros apoios, consulte Apoio à permanência e acessibilidade.
+Para informações sobre alimentação e outros apoios, consulte [Apoio à permanência e acessibilidade](V01_APOIO_A_PERMANENCIA_E_ACESSIBILIDADE.md).

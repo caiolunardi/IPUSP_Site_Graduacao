@@ -19,7 +19,7 @@ Consulte as regras acadêmicas e os documentos institucionais que orientam a gra
 ## Diretrizes nacionais e documentos do curso
 
 - [Diretrizes Curriculares Nacionais de Psicologia — Resolução CNE/CES 1/2023 (PDF)](https://portal.mec.gov.br/docman/outubro-2023-pdf/252621-rces001-23/file)
-- Projetos pedagógicos e matrizes: consulte Estrutura curricular e disciplinas.
-- Atos locais de caráter público: consulte Comunicados e deliberações da CG.
+- Projetos pedagógicos e matrizes: consulte [Estrutura curricular e disciplinas](../../etapa-04/textos/C03_ESTRUTURA_CURRICULAR_E_DISCIPLINAS.md).
+- Atos locais de caráter público: consulte [Comunicados e deliberações da CG](S07_COMUNICADOS_E_DELIBERACOES_DA_CG.md).
 
-Para orientações de atendimento e aplicação ao seu caso, procure o Serviço de Graduação.
+Para orientações de atendimento e aplicação ao seu caso, procure o [Serviço de Graduação](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).

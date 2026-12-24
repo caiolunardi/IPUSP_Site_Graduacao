@@ -40,3 +40,7 @@ A presente auditoria cobre os textos e fichas de C01–C03, I01–I04, A01–A08
 ## Encaminhamento
 
 Entregar primeiro ao Serviço de Graduação para revisão. Somente após registrar o aceite, consolidar os textos aprovados, resolver rotas e links WordPress e encaminhar o lote correspondente à equipe de informática. A implantação deve seguir a [lista de aceitação técnica](../../entrega/GUIA_WORDPRESS.md).
+
+## Complemento de revisão — 24/12/2026
+
+A pedido do responsável pela revisão, as remissões foram transformadas em links Markdown relativos nos próprios 37 textos. Foram inseridos **201 links internos**, cobrindo os 194 pares rótulo/destino das fichas (há repetições úteis em listas, FAQ e linhas de editais). Todos resolvem para arquivos de texto do corpus, sem autorreferência. Retirando apenas os novos marcadores de link, o texto anteriormente integrado é recuperado integralmente; nenhum link externo, regra, prazo ou conteúdo foi modificado. Esta melhoria permite navegar na proposta pelo GitHub; a implantação continua dependente de aprovação e substituição dos caminhos por URLs WordPress definitivas.

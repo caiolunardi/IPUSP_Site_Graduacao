@@ -33,4 +33,4 @@ Procure o escritório de relações internacionais ou setor de mobilidade de sua
 
 ## Atendimento
 
-[Comissão de Cooperação Internacional do IPUSP](https://www.ip.usp.br/site/ccint/). Para assuntos de matrícula e aproveitamento após mobilidade, consulte Requerimentos acadêmicos e o Serviço de Graduação.
+[Comissão de Cooperação Internacional do IPUSP](https://www.ip.usp.br/site/ccint/). Para assuntos de matrícula e aproveitamento após mobilidade, consulte [Requerimentos acadêmicos](../../etapa-05/textos/A06_REQUERIMENTOS_ACADEMICOS.md) e o [Serviço de Graduação](../../etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).

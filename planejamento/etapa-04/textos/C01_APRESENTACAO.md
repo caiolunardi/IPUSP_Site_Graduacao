@@ -23,10 +23,10 @@ O percurso acadêmico permite a participação em atividades de ensino, pesquisa
 
 ## Conheça os próximos passos
 
-- Formação e habilitações
-- Estrutura curricular e disciplinas
-- Formas de ingresso
-- Estágios curriculares
-- Iniciação científica
-- Extensão universitária
-- Vida universitária e participação estudantil
+- [Formação e habilitações](C02_FORMACAO_E_HABILITACOES.md)
+- [Estrutura curricular e disciplinas](C03_ESTRUTURA_CURRICULAR_E_DISCIPLINAS.md)
+- [Formas de ingresso](I01_FORMAS_DE_INGRESSO.md)
+- [Estágios curriculares](../../etapa-06/textos/O01_ESTAGIOS_CURRICULARES.md)
+- [Iniciação científica](../../etapa-06/textos/O03_INICIACAO_CIENTIFICA.md)
+- [Extensão universitária](../../etapa-06/textos/O04_EXTENSAO_UNIVERSITARIA.md)
+- [Vida universitária e participação estudantil](../../etapa-06/textos/V02_VIDA_UNIVERSITARIA_E_PARTICIPACAO_ESTUDANTIL.md)

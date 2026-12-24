@@ -16,8 +16,8 @@ A localização da atividade pode mudar. Verifique a informação atualizada ant
 
 ## Antes de fazer sua matrícula
 
-- Confira o currículo e a habilitação aos quais você está vinculado em Estrutura curricular e disciplinas.
-- Consulte o Calendário acadêmico e as instruções de Matrícula e retificação.
+- Confira o currículo e a habilitação aos quais você está vinculado em [Estrutura curricular e disciplinas](../../etapa-04/textos/C03_ESTRUTURA_CURRICULAR_E_DISCIPLINAS.md).
+- Consulte o [Calendário acadêmico](A01_CALENDARIO_ACADEMICO.md) e as instruções de [Matrícula e retificação](A03_MATRICULA_E_RETIFICACAO.md).
 - Após a consolidação, confira se está efetivamente matriculado nas turmas escolhidas.
 
-Em caso de dúvida sobre a oferta, procure o Serviço de Graduação.
+Em caso de dúvida sobre a oferta, procure o [Serviço de Graduação](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).

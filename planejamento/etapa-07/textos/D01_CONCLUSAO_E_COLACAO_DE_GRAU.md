@@ -4,9 +4,9 @@ Está terminando o curso? Antes de receber seu diploma, é necessário conferir 
 
 ## Antes de concluir
 
-- Consulte Créditos e acompanhamento curricular para conferir o cumprimento das exigências da sua matriz.
-- Verifique se notas, estágios e demais atividades obrigatórias já estão registrados no JúpiterWeb.
-- Confira seus dados cadastrais e comunique ao Serviço de Graduação eventuais divergências.
+- Consulte [Créditos e acompanhamento curricular](../../etapa-05/textos/A07_CREDITOS_E_ACOMPANHAMENTO_CURRICULAR.md) para conferir o cumprimento das exigências da sua matriz.
+- Verifique se notas, estágios e demais atividades obrigatórias já estão registrados no [JúpiterWeb](../../etapa-05/textos/A08_PORTAL_GRADIP_E_SISTEMAS_USP.md).
+- Confira seus dados cadastrais e comunique ao [Serviço de Graduação](../../etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) eventuais divergências.
 - Verifique a regularidade perante o Enade, conforme a edição e a modalidade de avaliação aplicáveis à sua formação.
 
 A previsão de integralização ou o término das aulas não substitui a conferência dos registros acadêmicos pelo Serviço de Graduação.
@@ -24,7 +24,7 @@ A situação regular perante o Exame Nacional de Desempenho dos Estudantes (Enad
 3. Aguarde a conferência acadêmica e a confirmação de que está apto a colar grau.
 4. Compareça na data e no local confirmados pela unidade, seguindo as orientações recebidas.
 
-Para confirmar como encaminhar sua solicitação ou acompanhar o processo, consulte Portal GRADIP e sistemas USP e, se necessário, procure o Serviço de Graduação.
+Para confirmar como encaminhar sua solicitação ou acompanhar o processo, consulte [Portal GRADIP e sistemas USP](../../etapa-05/textos/A08_PORTAL_GRADIP_E_SISTEMAS_USP.md) e, se necessário, procure o Serviço de Graduação.
 
 ## Cerimônia oficial e situações especiais
 
@@ -34,6 +34,6 @@ A cerimônia institucional não se confunde com festas particulares de formatura
 
 ## Depois da colação
 
-O registro da colação permite a emissão dos documentos de conclusão. O certificado de conclusão e o diploma são documentos distintos. Para obter o certificado ou esclarecer uma pendência, consulte Serviço de Graduação e documentos.
+O registro da colação permite a emissão dos documentos de conclusão. O certificado de conclusão e o diploma são documentos distintos. Para obter o certificado ou esclarecer uma pendência, consulte [Serviço de Graduação e documentos](../../etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).
 
-Para acompanhar a emissão, acessar ou verificar seu diploma, consulte Diplomas.
+Para acompanhar a emissão, acessar ou verificar seu diploma, consulte [Diplomas](D02_DIPLOMAS.md).

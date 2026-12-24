@@ -16,7 +16,7 @@ O estágio não obrigatório é uma experiência opcional que complementa a form
 
 ### 1. Estudante: organizar as informações
 
-Informe à instituição concedente seus dados acadêmicos, a disponibilidade de horários e as atividades combinadas. Confira sua matrícula no JúpiterWeb, inclusive o atestado que contém as disciplinas. Combine a orientação com um docente do IPUSP.
+Informe à instituição concedente seus dados acadêmicos, a disponibilidade de horários e as atividades combinadas. Confira sua matrícula no [JúpiterWeb](../../etapa-05/textos/A08_PORTAL_GRADIP_E_SISTEMAS_USP.md), inclusive o atestado que contém as disciplinas. Combine a orientação com um docente do IPUSP.
 
 ### 2. Instituição concedente: preparar o plano e o termo
 
@@ -48,7 +48,7 @@ Ao término, providencie o relatório final e o termo de realização do estági
 
 ## Aproveitamento acadêmico
 
-Se seu currículo permitir, solicite o reconhecimento da atividade como Atividade Acadêmica Complementar (AAC). O reconhecimento depende das regras da matriz e da avaliação competente. Consulte Requerimentos acadêmicos.
+Se seu currículo permitir, solicite o reconhecimento da atividade como Atividade Acadêmica Complementar (AAC). O reconhecimento depende das regras da matriz e da avaliação competente. Consulte [Requerimentos acadêmicos](../../etapa-05/textos/A06_REQUERIMENTOS_ACADEMICOS.md).
 
 ## Modelos de documentos e atendimento
 
@@ -61,6 +61,6 @@ Solicite à Área de Estágios as versões autorizadas de:
 - Termo Aditivo;
 - Termo de Rescisão.
 
-Se houver descumprimento do plano ou do termo, procure orientação e, quando necessário, mediação da Comissão de Graduação pelo Serviço de Graduação.
+Se houver descumprimento do plano ou do termo, procure orientação e, quando necessário, mediação da Comissão de Graduação pelo [Serviço de Graduação](../../etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).
 
 [Lei 11.788/2008 (Lei de Estágio)](https://www2.camara.leg.br/legin/fed/lei/2008/lei-11788-25-setembro-2008-581200-normaatualizada-pl.html) e [Resolução USP 5528/2009, versão consolidada](https://leginf.usp.br/resolucoes/consolidada-resolucao-no-5528-de-18-de-marco-de-2009/).

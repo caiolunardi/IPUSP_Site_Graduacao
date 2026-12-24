@@ -4,7 +4,7 @@ Na extensão, estudantes, docentes e comunidade colaboram em atividades que apro
 
 ## Atividades Extensionistas Curriculares (AEX)
 
-As AEX integram a formação curricular conforme o projeto pedagógico aplicável. Consulte Estrutura curricular e disciplinas para identificar as exigências do seu currículo. AEX e Atividades Acadêmicas Complementares (AAC) são modalidades distintas.
+As AEX integram a formação curricular conforme o projeto pedagógico aplicável. Consulte [Estrutura curricular e disciplinas](../../etapa-04/textos/C03_ESTRUTURA_CURRICULAR_E_DISCIPLINAS.md) para identificar as exigências do seu currículo. AEX e Atividades Acadêmicas Complementares (AAC) são modalidades distintas.
 
 ## Como participar
 
@@ -13,7 +13,7 @@ As AEX integram a formação curricular conforme o projeto pedagógico aplicáve
 3. Realize a inscrição no canal indicado para a atividade e acompanhe a seleção e a confirmação de interesse, quando exigida.
 4. Desenvolva as atividades previstas e confira a validação das horas no registro acadêmico.
 
-Para orientações sobre reconhecimento, consulte Requerimentos acadêmicos.
+Para orientações sobre reconhecimento, consulte [Requerimentos acadêmicos](../../etapa-05/textos/A06_REQUERIMENTOS_ACADEMICOS.md).
 
 ## Outras atividades de cultura e extensão
 
@@ -23,4 +23,4 @@ A Universidade também oferece cursos, projetos, eventos e iniciativas culturais
 - [Curricularização da extensão — PRCEU](https://prceu.usp.br/curricularizacao)
 - [Programação e serviços de cultura e extensão da USP](https://prceu.usp.br/)
 
-Para oportunidades com financiamento, consulte Bolsas de formação.
+Para oportunidades com financiamento, consulte [Bolsas de formação](O07_BOLSAS_DE_FORMACAO.md).

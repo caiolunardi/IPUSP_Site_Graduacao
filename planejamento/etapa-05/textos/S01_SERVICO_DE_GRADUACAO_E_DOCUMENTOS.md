@@ -24,8 +24,8 @@ Os prazos abaixo são contados em dias úteis a partir do primeiro dia útil pos
 | Conteúdo programático de disciplina avulsa | 5 dias | 5 dias |
 | Conteúdo programático completo | 20 dias | 20 dias |
 
-Para diplomas, consulte Diplomas. Para procedimentos que envolvam a formação ou a matrícula, consulte Requerimentos acadêmicos e Matrícula e retificação.
+Para [diplomas](../../etapa-07/textos/D02_DIPLOMAS.md), consulte Diplomas. Para procedimentos que envolvam a formação ou a matrícula, consulte [Requerimentos acadêmicos](A06_REQUERIMENTOS_ACADEMICOS.md) e [Matrícula e retificação](A03_MATRICULA_E_RETIFICACAO.md).
 
 ## Estágios não obrigatórios
 
-O atendimento específico relacionado a estágios não obrigatórios está organizado em página própria: Estágios não obrigatórios.
+O atendimento específico relacionado a [estágios não obrigatórios](../../etapa-06/textos/O02_ESTAGIOS_NAO_OBRIGATORIOS.md) está organizado em página própria: Estágios não obrigatórios.

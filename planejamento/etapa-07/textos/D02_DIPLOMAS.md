@@ -4,7 +4,7 @@ Encontre aqui as orientações para obter e conferir seu diploma de graduação 
 
 ## Primeira via
 
-A emissão do diploma ocorre após a colação de grau, sem necessidade de um novo pedido de primeira via pelo estudante. Se ainda não colou grau, consulte Conclusão e colação de grau.
+A emissão do diploma ocorre após a colação de grau, sem necessidade de um novo pedido de primeira via pelo estudante. Se ainda não colou grau, consulte [Conclusão e colação de grau](D01_CONCLUSAO_E_COLACAO_DE_GRAU.md).
 
 A USP passou a emitir os diplomas de graduação exclusivamente em formato digital. Conforme a [comunicação institucional da USP sobre a mudança](https://jornal.usp.br/institucional/diplomas-de-graduacao-da-usp-passam-a-ser-emitidos-apenas-em-formato-digital/), o documento nato-digital é adotado para os formados a partir de 1º de abril de 2026. Os diplomas em papel anteriormente expedidos continuam válidos.
 
@@ -19,7 +19,7 @@ O diploma digital é disponibilizado em dois formatos:
 - **XML:** documento original eletrônico, com assinatura digital e validade jurídica.
 - **Representação Visual Digital (RVD):** versão para visualização e impressão, que não substitui o XML assinado.
 
-O prazo informado pela USP para disponibilização é de até 120 dias após a colação. Se o documento não estiver disponível após esse período, houver divergência de dados ou você precisar de orientação, procure o Serviço de Graduação.
+O prazo informado pela USP para disponibilização é de até 120 dias após a colação. Se o documento não estiver disponível após esse período, houver divergência de dados ou você precisar de orientação, procure o [Serviço de Graduação](../../etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).
 
 ## Diplomas anteriores à implantação do formato digital
 

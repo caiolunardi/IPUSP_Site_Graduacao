@@ -12,14 +12,14 @@ A prioridade socioeconômica e as regras sobre acumulação de bolsas dependem d
 
 ## Outras oportunidades de formação
 
-- Para bolsas de pesquisa, consulte Iniciação científica.
-- Para bolsas em atividades de ensino, consulte Monitoria e tutoria.
-- Para projetos de extensão, consulte Extensão universitária.
-- Para apoio a intercâmbios, consulte Intercâmbio e mobilidade.
+- Para bolsas de pesquisa, consulte [Iniciação científica](O03_INICIACAO_CIENTIFICA.md).
+- Para bolsas em atividades de ensino, consulte [Monitoria e tutoria](O05_MONITORIA_E_TUTORIA.md).
+- Para projetos de extensão, consulte [Extensão universitária](O04_EXTENSAO_UNIVERSITARIA.md).
+- Para apoio a intercâmbios, consulte [Intercâmbio e mobilidade](O06_INTERCAMBIO_E_MOBILIDADE.md).
 - Outros apoios acadêmicos, inclusive para participação em eventos ou programas específicos, dependem de edital vigente.
 
-Acompanhe Editais e avisos e as publicações das Pró-Reitorias. Consulte os requisitos, os documentos, a vigência e as responsabilidades antes de se inscrever.
+Acompanhe [Editais e avisos](../../etapa-08/textos/S05_EDITAIS_E_AVISOS.md) e as publicações das Pró-Reitorias. Consulte os requisitos, os documentos, a vigência e as responsabilidades antes de se inscrever.
 
 ## Apoio à permanência
 
-Auxílios destinados a condições socioeconômicas de permanência estudantil não se confundem com a participação em projetos acadêmicos. Consulte Apoio à permanência e acessibilidade.
+Auxílios destinados a condições socioeconômicas de permanência estudantil não se confundem com a participação em projetos acadêmicos. Consulte [Apoio à permanência e acessibilidade](V01_APOIO_A_PERMANENCIA_E_ACESSIBILIDADE.md).
