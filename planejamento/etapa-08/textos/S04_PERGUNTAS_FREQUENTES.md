@@ -65,7 +65,7 @@ A primeira via é emitida após a colação, sem novo requerimento. O diploma di
 
 ### Como peço histórico, declaração ou outro documento acadêmico?
 
-Verifique primeiro os documentos disponíveis no Júpiter. Se o que você precisa não estiver lá, o [Serviço de Graduação e documentos](../../etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) informa os prazos e o canal de atendimento.
+Verifique primeiro os documentos disponíveis no Júpiter. Se o documento não estiver lá, solicite por e-mail ao Serviço de Graduação. Veja o endereço e os prazos em [Serviço de Graduação e documentos](../../etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).
 
 ## Outras dúvidas
 
