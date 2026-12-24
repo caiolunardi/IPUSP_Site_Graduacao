@@ -165,12 +165,18 @@ A página atualmente acessível em `https://www.ip.usp.br/site/comissao-de-gradu
 
 ### Rotas complementares localizadas no site atual de produção
 
-A revisão de curso e ingresso identificou páginas indexadas que não faziam parte das 24 rotas diretas da prévia. Elas precisam ser tratadas no plano de migração para que não continuem oferecendo instruções conflitantes ao público.
+As revisões de curso, ingresso e oportunidades identificaram páginas indexadas que não faziam parte das 24 rotas diretas da prévia. Elas precisam ser tratadas no plano de migração para que não continuem oferecendo instruções conflitantes ao público.
 
 | Endereço atual | Destino proposto | Tratamento |
 | --- | --- | --- |
 | [Habilitações](https://www.ip.usp.br/site/habilitacoes-graduacao/) | C02 (com remissões a C03 e A06) | Consolidar a página; preservar o endereço como redirecionamento e não perpetuar prazos ou requisitos desatualizados. |
 | [Transferência interna e externa](https://www.ip.usp.br/site/apoio_aluno_gradip/transferencia-interna-e-externa/) | I02 | Consolidar com P20; preservar o acesso aos documentos históricos pertinentes. |
+
+| [Auxílios e bolsas — página atual](https://www.ip.usp.br/site/apoio_aluno_gradip/auxilios-e-bolsas/) | O07 (links a O03, O05, V01 e S05) | Variante de produção de P05; preservar destino e separar oportunidades formativas de permanência. |
+| [Transporte IPUSP](https://www.ip.usp.br/site/transporte/) | V03 | Consolidar passe escolar, BUSP e cartão evitando repetir a orientação desatualizada do processo anterior. Confirmar migração anunciada pela PRIP. |
+| [Sala de informática Pró-Aluno](https://www.ip.usp.br/site/sala-de-informatica-pro-aluno/) | V04 | Consolidar com P17 e preservar a referência ao serviço atual. |
+| [AEX IPUSP](https://www.ip.usp.br/site/aex/) | Página própria da CCEx, referenciada por O04 | Preservar catálogo de oferta e esclarecer divergência Janus/Júpiter; não criar cópia ou redirecionamento para texto genérico. |
+| [Graduação da CCInt](https://www.ip.usp.br/site/graduacao/) | Página de mobilidade da CCInt, referenciada por O06 | A URL atual não é G00. Preservar o conteúdo de mobilidade e mapear eventual mudança de rota com a TI/CCInt antes de publicar a nova seção. |
 
 Também mapear, no momento da publicação, outras variantes de URL do site atual de produção que forem encontradas nas referências legadas. Links de arquivos e de páginas históricas não devem receber redirecionamento genérico para uma página incompatível.
 
