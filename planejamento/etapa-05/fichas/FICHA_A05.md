@@ -1,0 +1,38 @@
+# Ficha editorial — A05 Cancelamento, reativação e retorno
+
+**Não publicar esta ficha no site.** Texto: [A05_CANCELAMENTO_REATIVACAO_E_RETORNO.md](../textos/A05_CANCELAMENTO_REATIVACAO_E_RETORNO.md).
+
+| Campo | Informação |
+| --- | --- |
+| Destino proposto | `/graduacao/vida-academica/cancelamento-e-retorno/` (endereço definitivo a confirmar) |
+| Origem | P07, P24 |
+| Público | Estudantes com vínculo ativo, trancado, condicionado ou cancelado |
+| Responsável editorial sugerido | Serviço de Graduação / CG |
+| Situação | Proposta para validação institucional |
+| Conferência | 23/12/2026, horário de São Paulo |
+
+## Fontes e verificação
+
+Regimento Geral consolidado arts.74–76 e 80: cancelamento voluntário/administrativo; art.76 matrícula condicionada distinta de cancelamento; art.80 hipóteses II a V, uma solicitação até cinco anos, justificativa, vaga e exceção de vaga própria no inciso V, adaptações. Retorno durante afastamento não confundir com art.80. Não transcrever lista exaustiva de cancelamentos nem prometer deferimento. Art.2 §4 da 3761 tem problema de apresentação no consolidado, vide A04. Art.76: insuficiência de aprovação ou extrapolação de prazo de integralização requer decisão sobre matrícula, não é automaticamente cancelamento.
+
+- [Regimento Geral consolidado](https://leginf.usp.br/resolucoes/consolidada-resolucao-no-3745-de-19-de-outubro-de-1990/)
+- [Resolução 5434/2008 (alteração)](https://leginf.usp.br/?resolucao=resolucao-no-5434-de-05-de-marco-de-2008)
+- [Resolução 3973/1992](https://leginf.usp.br/resolucoes/resolucao-cog-no-3973-de-20-de-novembro-de1992/)
+
+## Links internos a resolver na entrega
+
+| Rótulo no texto | Destino |
+| --- | --- |
+| Exclusão e trancamentos | A04 |
+| Serviço de Graduação | S01 |
+| Comissão de Graduação (CG) | S06 |
+
+Resolver no índice final; não criar hiperlinks fictícios ou publicar conteúdo enquanto a informação e os destinos estiverem pendentes. Links a fontes e serviços externos não equivalem a teste autenticado nem a aprovação institucional.
+
+## Pendências antes de aprovar
+
+Confirmar processo local de cancelamento voluntário, reativação após trancamento, retorno art.80 e regularização art.76, prazo e formulário por tipo. Separar explicitamente pedidos, documentos e tramitação em futuras orientações operacionais; não deduzir regra de ingresso ou novo retorno.
+
+## Inserção e manutenção
+
+Usar o título como título nativo WordPress, subtítulos hierárquicos, listas e links descritivos. O texto não inclui esta ficha. Manter somente a página canônica do assunto; revisar quando houver mudança na regra, fluxo, oferta ou canal, e antes do semestre pertinente. Designar titular e substituto para manutenção.

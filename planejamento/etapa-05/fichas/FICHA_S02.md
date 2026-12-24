@@ -1,0 +1,40 @@
+# Ficha editorial — S02 Normas e documentos de referência
+
+**Não publicar esta ficha no site.** Texto: [S02_NORMAS_E_DOCUMENTOS_DE_REFERENCIA.md](../textos/S02_NORMAS_E_DOCUMENTOS_DE_REFERENCIA.md).
+
+| Campo | Informação |
+| --- | --- |
+| Destino proposto | `/graduacao/normas-e-documentos/` (endereço definitivo a confirmar) |
+| Origem | P03/P04 (legislação), P15, P19, P24 |
+| Público | Comunidade acadêmica e público |
+| Responsável editorial sugerido | Serviço de Graduação / CG e responsáveis pelos atos |
+| Situação | Proposta para validação institucional |
+| Conferência | 23/12/2026, horário de São Paulo |
+
+## Fontes e verificação
+
+Índice de normas primárias em vez de PDF solto/links de 2011. Regimento USP e IPUSP consolidados consultados. DCN 1/2023 art.31 revoga 5/2011 (vigência 1/11/2023); não inferir automaticamente alteração individual de matriz. Res.8899/2025 revoga 7788/2019; Res.8855/2025 revoga 3903/1991 e 6565/2013. AEX Res.8711/2024. O índice é seletivo, não lista exaustiva.
+
+- [Estatuto consolidado](https://leginf.usp.br/resolucoes/consolidada-resolucao-no-3461-de-7-de-outubro-de-1988/)
+- [Regimento Geral](https://leginf.usp.br/resolucoes/consolidada-resolucao-no-3745-de-19-de-outubro-de-1990/)
+- [Regimento IP](https://leginf.usp.br/resolucoes/resolucao-no-4089-de-21-de-junho-de-1994-2-2/)
+- [DCN 2023 (PDF)](https://portal.mec.gov.br/docman/outubro-2023-pdf/252621-rces001-23/file)
+- [Normas Graduação](https://leginf.usp.br/category/normas-das-pro-reitorias/graduacao/)
+
+## Links internos a resolver na entrega
+
+| Rótulo no texto | Destino |
+| --- | --- |
+| Estrutura curricular e disciplinas | C03 |
+| Comunicados e deliberações da CG | S07 |
+| Serviço de Graduação | S01 |
+
+Resolver no índice final; não criar hiperlinks fictícios ou publicar conteúdo enquanto a informação e os destinos estiverem pendentes. Links a fontes e serviços externos não equivalem a teste autenticado nem a aprovação institucional.
+
+## Pendências antes de aprovar
+
+Confirmar seleção de atos locais e normas por assunto, legislação específica de Licenciatura e transições, referências de estágios (O01/O02), diplomas (D02). Remeter a normas atualizadas sem republicar textos; revisar atos revogados.
+
+## Inserção e manutenção
+
+Usar o título como título nativo WordPress, subtítulos hierárquicos, listas e links descritivos. O texto não inclui esta ficha. Manter somente a página canônica do assunto; revisar quando houver mudança na regra, fluxo, oferta ou canal, e antes do semestre pertinente. Designar titular e substituto para manutenção.
