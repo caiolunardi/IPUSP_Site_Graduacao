@@ -30,7 +30,7 @@ Regimento Geral consolidado arts.74–76 e 80: cancelamento voluntário/administ
 
 ## Pendências antes de aprovar
 
-Confirmar processo local de cancelamento voluntário, retorno art.80 e regularização art.76, prazo e formulário por tipo. Reativação após trancamento total: prazo e canal confirmados pelo responsável em 24/12/2026. Separar explicitamente pedidos, documentos e tramitação em futuras orientações operacionais; não deduzir regra de ingresso ou novo retorno.
+Contato inicial para cancelamento voluntário por e-mail confirmado em 24/12/2026; confirmar formalização, retorno art.80 e regularização art.76, prazo e documentos por tipo. Reativação após trancamento total: prazo e canal confirmados pelo responsável em 24/12/2026. Separar explicitamente pedidos, documentos e tramitação em futuras orientações operacionais; não deduzir regra de ingresso ou novo retorno.
 
 ## Inserção e manutenção
 
@@ -40,6 +40,8 @@ Usar o título como título nativo WordPress, subtítulos hierárquicos, listas 
 
 ### Condição específica desta revisão
 
-Regimento Geral arts. 75, 76 e 80 (consolidado) verificados. Reativação após trancamento total: solicitar por e-mail gradip@usp.br até uma semana antes da primeira interação de matrícula do semestre de retorno (confirmação do responsável em 24/12/2026). Não há formulário de reativação atual; eventual sistema de chamados só substituirá o e-mail quando implantado. Confirmar canais de retorno e cancelamento e exceção de vaga. Não anunciar formulário específico sem homologação.
+Regimento Geral arts. 75, 76 e 80 (consolidado) verificados. Reativação após trancamento total: solicitar por e-mail gradip@usp.br até uma semana antes da primeira interação de matrícula do semestre de retorno (confirmação do responsável em 24/12/2026). Não há formulário de reativação atual; eventual sistema de chamados só substituirá o e-mail quando implantado. Confirmar procedimentos de retorno, formalização de cancelamento e exceção de vaga. Não anunciar formulário específico sem homologação.
 
 **Revisão editorial AUD-02 (24/12/2026):** Regra de uma semana mantida com datas das interações em A01. Para 2027/1 orientar contato sem prometer tolerância; retirar aviso temporal quando perder utilidade. Cancelamento e retorno: orientação de atendimento até definição do canal formal; inclui exceções do art. 75 §3 e art. 80. A página permanece em revisão; nenhuma liberação de produção ocorreu.
+
+**Complemento de 24/12/2026:** o responsável autorizou indicar o e-mail gradip@usp.br como contato inicial para cancelamento voluntário, com nome e número USP. A formalização é orientada pela equipe; não há cancelamento automático.

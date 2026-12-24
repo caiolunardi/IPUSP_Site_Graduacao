@@ -6,6 +6,7 @@ Cada pedido tem um canal. Encontre o seu na tabela e veja abaixo o que preparar.
 | --- | --- |
 | Aproveitar disciplinas já cursadas | E-mail [gradip@usp.br](mailto:gradip@usp.br) |
 | Abrir Bacharelado ou Licenciatura | [Portal GRADIP](https://gradip-plataforma-beta.gradip-usp.workers.dev/) |
+| Encerrar uma habilitação | E-mail [gradip@usp.br](mailto:gradip@usp.br) |
 | Registrar atividades complementares (AAC) | [JúpiterWeb](https://uspdigital.usp.br/jupiterweb/) |
 | Participar de extensão (AEX) | JúpiterWeb; [veja o roteiro de inscrição](../../etapa-06/textos/O04_EXTENSAO_UNIVERSITARIA.md) |
 | Incluir disciplinas ou retificar matrícula | [Matrícula e retificação](A03_MATRICULA_E_RETIFICACAO.md) |

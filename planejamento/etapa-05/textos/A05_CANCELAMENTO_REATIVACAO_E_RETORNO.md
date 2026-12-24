@@ -14,7 +14,7 @@ Para o primeiro semestre de 2027, esse prazo já passou. Se você precisa voltar
 
 O cancelamento encerra seu vínculo com a USP e não dá direito automático de voltar. Se a ideia é parar por um tempo, veja antes o trancamento total em [Exclusão e trancamentos](A04_EXCLUSAO_E_TRANCAMENTOS.md).
 
-Se decidiu cancelar, fale com o [Serviço de Graduação](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) para receber instruções sobre a formalização do pedido. Uma consulta ou mensagem não cancela a matrícula automaticamente.
+Se decidiu cancelar, escreva para [gradip@usp.br](mailto:gradip@usp.br) com seu nome completo e número USP. O Serviço de Graduação orientará a formalização do pedido. O envio do e-mail não cancela a matrícula automaticamente.
 
 ## Quando a USP cancela a matrícula
 

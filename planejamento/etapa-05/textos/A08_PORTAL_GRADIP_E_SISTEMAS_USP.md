@@ -11,6 +11,7 @@ Para fazer um pedido, entre com o seu **e-mail USP**, pelo botão do Google. Se 
 | Pedido | Orientações |
 | --- | --- |
 | Exclusão de disciplinas, no período complementar | [Exclusão e trancamentos](A04_EXCLUSAO_E_TRANCAMENTOS.md) |
+| Inclusão e exclusão de disciplinas para intercambistas | [Intercâmbio e mobilidade](../../etapa-06/textos/O06_INTERCAMBIO_E_MOBILIDADE.md) |
 | Trancamento parcial ou total | [Exclusão e trancamentos](A04_EXCLUSAO_E_TRANCAMENTOS.md) |
 | Abertura de Bacharelado ou Licenciatura | [Requerimentos acadêmicos](A06_REQUERIMENTOS_ACADEMICOS.md) |
 | Colação de grau | [Conclusão e colação de grau](../../etapa-07/textos/D01_CONCLUSAO_E_COLACAO_DE_GRAU.md) |

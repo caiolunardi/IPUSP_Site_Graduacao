@@ -45,3 +45,5 @@ Cartão USP: hipóteses de isenção antigas (2014) aguardam confirmação; BUSP
 **Revisão editorial AUD-02 (24/12/2026):** BUSP: formulário para perda/roubo/furto; defeito encaminhado à Unidade conforme código do portal e página oficial da Prefeitura (sem custo). Não fixar isenção de BO sem ratificação da regra local. Confirmar rótulo e serviço em produção. A página permanece em revisão; nenhuma liberação de produção ocorreu.
 
 **Conferência complementar de 24/12/2026:** Procedimento de cartão com defeito confirmado pelo responsável nesta rodada: balcão, avaliação, recolhimento e solicitação pela equipe no Júpiter; não há formulário; sem custo se constatado defeito. Mantidos canais de perda, roubo ou furto e pendência de homologação GRADIP.
+
+**Complemento de 24/12/2026:** horário presencial confirmado das 14h às 18h; o WhatsApp funciona em horário comercial, distinto do balcão.

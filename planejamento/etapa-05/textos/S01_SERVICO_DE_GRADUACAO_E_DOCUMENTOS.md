@@ -9,7 +9,7 @@ Para esclarecer dúvidas e receber orientações, dê preferência ao WhatsApp d
 **[Conversar com o Serviço de Graduação pelo WhatsApp](https://wa.me/551130914177)**
 
 - WhatsApp: (11) 3091-4177.
-- Horário de atendimento: de segunda a sexta-feira, das 14h às 18h, observados feriados e eventuais alterações divulgadas pelo Instituto.
+- Horário de atendimento pelo WhatsApp: de segunda a sexta-feira, em horário comercial, exceto feriados e recessos da USP.
 
 Ao enviar a primeira mensagem, informe seu nome completo, número USP (se tiver) e o assunto. As mensagens são atendidas por ordem de chegada. Se escrever fora do horário de atendimento, aguarde o retorno a partir do próximo dia útil. Não é necessário repetir a mensagem.
 
@@ -19,7 +19,7 @@ O atendimento pelo WhatsApp é feito por mensagens, não por chamadas. Não envi
 
 - E-mail: [gradip@usp.br](mailto:gradip@usp.br)
 - Telefone: (11) 3091-4177.
-- Atendimento presencial: Av. Prof. Mello Moraes, 1721, Bloco G, 1º andar, sala 14, Cidade Universitária, São Paulo – SP, CEP 05508-030, no horário de atendimento indicado acima.
+- Atendimento presencial: Av. Prof. Mello Moraes, 1721, Bloco G, 1º andar, sala 14, Cidade Universitária, São Paulo – SP, CEP 05508-030. De segunda a sexta-feira, das 14h às 18h, exceto feriados e recessos da USP.
 
 ## Documentos acadêmicos
 

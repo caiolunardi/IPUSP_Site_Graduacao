@@ -18,7 +18,7 @@ A segunda via pode ser cobrada ou não, conforme o motivo. Antes de pagar, fale 
 
 | Situação | O que fazer | Custo |
 | --- | --- | --- |
-| Parou de funcionar | Leve o cartão ao [Serviço de Graduação](../../etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md), no horário de atendimento. Não é preciso preencher formulário. A equipe avalia o cartão, recolhe o cartão com defeito e solicita outro pelo Júpiter. | Sem custo, se for defeito |
+| Parou de funcionar | Leve o cartão ao [Serviço de Graduação](../../etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md), no horário de atendimento presencial, das 14h às 18h. Não é preciso preencher formulário. A equipe avalia o cartão, recolhe o cartão com defeito e solicita outro pelo Júpiter. | Sem custo, se for defeito |
 | Roubo ou furto | Peça no [GRADIP](https://gradip-plataforma-beta.gradip-usp.workers.dev/) e anexe o boletim de ocorrência. | A equipe orienta sobre eventual isenção |
 | Perda | Peça no [GRADIP](https://gradip-plataforma-beta.gradip-usp.workers.dev/) e aguarde as instruções de pagamento. | Taxa informada no portal |
 

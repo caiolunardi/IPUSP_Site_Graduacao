@@ -6,7 +6,7 @@ Mapa da versão editorial candidata após AUD-02. Os textos permanecem arquivos 
 
 | Serviço | Endereço | Páginas do lote ativo |
 | --- | --- | --- |
-| Portal GRADIP | [Acessar](https://gradip-plataforma-beta.gradip-usp.workers.dev/) | A04, A06, A08, V03, D01, G00 |
+| Portal GRADIP | [Acessar](https://gradip-plataforma-beta.gradip-usp.workers.dev/) | A04, A06, A08, O06, V03, D01, G00 |
 | Grade horária visual | [Acessar](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/grade-aluno) | A02, A08, G00 |
 | Contagem de créditos | [Acessar](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/contagem-creditos) | A07, A08, G00 |
 | WhatsApp | [Acessar](https://wa.me/551130914177) | S01, G00 |
@@ -130,6 +130,7 @@ Os três primeiros dependem da homologação funcional. A URL WordPress definiti
 | --- | --- |
 | Serviço de Graduação | [S01 — Serviço de Graduação e documentos](../planejamento/etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) |
 | Exclusão e trancamentos | [A04 — Exclusão e trancamentos](../planejamento/etapa-05/textos/A04_EXCLUSAO_E_TRANCAMENTOS.md) |
+| Intercâmbio e mobilidade | [O06 — Intercâmbio e mobilidade](../planejamento/etapa-06/textos/O06_INTERCAMBIO_E_MOBILIDADE.md) |
 | Requerimentos acadêmicos | [A06 — Requerimentos acadêmicos](../planejamento/etapa-05/textos/A06_REQUERIMENTOS_ACADEMICOS.md) |
 | Conclusão e colação de grau | [D01 — Conclusão e colação de grau](../planejamento/etapa-07/textos/D01_CONCLUSAO_E_COLACAO_DE_GRAU.md) |
 | Cartão USP e BUSP | [V03 — Cartão USP e BUSP](../planejamento/etapa-06/textos/V03_CARTAO_USP_E_BUSP.md) |
@@ -317,6 +318,7 @@ Os três primeiros dependem da homologação funcional. A URL WordPress definiti
 | Estudante especial | [I03 — Estudante especial](../planejamento/etapa-04/textos/I03_ESTUDANTE_ESPECIAL.md) |
 | Matrícula e retificação | [A03 — Matrícula e retificação](../planejamento/etapa-05/textos/A03_MATRICULA_E_RETIFICACAO.md) |
 | roteiro para ingressantes | [I04 — Primeiros passos dos ingressantes](../planejamento/etapa-04/textos/I04_PRIMEIROS_PASSOS_DOS_INGRESSANTES.md) |
+| Intercâmbio e mobilidade | [O06 — Intercâmbio e mobilidade](../planejamento/etapa-06/textos/O06_INTERCAMBIO_E_MOBILIDADE.md) |
 | Calendário acadêmico | [A01 — Calendário acadêmico](../planejamento/etapa-05/textos/A01_CALENDARIO_ACADEMICO.md) |
 | Grade horária | [A02 — Grade horária](../planejamento/etapa-05/textos/A02_GRADE_HORARIA.md) |
 | matriz correspondente ao seu vínculo | [C03 — Estrutura curricular e disciplinas](../planejamento/etapa-04/textos/C03_ESTRUTURA_CURRICULAR_E_DISCIPLINAS.md) |
