@@ -163,7 +163,16 @@ A [matriz da etapa 1](INVENTARIO_COMPARATIVO.md) informa todos os destinos de ca
 
 A página atualmente acessível em `https://www.ip.usp.br/site/comissao-de-graduacao/` deve conservar o endereço ou receber redirecionamento específico para S06. Esse é um destino indireto de P02, além das 24 rotas diretas do menu.
 
-Também mapear, no momento da publicação, as variantes de URL do site atual de produção que forem encontradas nas referências legadas. Links de arquivos e de páginas históricas não devem receber redirecionamento genérico para uma página incompatível.
+### Rotas complementares localizadas no site atual de produção
+
+A revisão de curso e ingresso identificou páginas indexadas que não faziam parte das 24 rotas diretas da prévia. Elas precisam ser tratadas no plano de migração para que não continuem oferecendo instruções conflitantes ao público.
+
+| Endereço atual | Destino proposto | Tratamento |
+| --- | --- | --- |
+| [Habilitações](https://www.ip.usp.br/site/habilitacoes-graduacao/) | C02 (com remissões a C03 e A06) | Consolidar a página; preservar o endereço como redirecionamento e não perpetuar prazos ou requisitos desatualizados. |
+| [Transferência interna e externa](https://www.ip.usp.br/site/apoio_aluno_gradip/transferencia-interna-e-externa/) | I02 | Consolidar com P20; preservar o acesso aos documentos históricos pertinentes. |
+
+Também mapear, no momento da publicação, outras variantes de URL do site atual de produção que forem encontradas nas referências legadas. Links de arquivos e de páginas históricas não devem receber redirecionamento genérico para uma página incompatível.
 
 ## 6. Decisões para validar antes da etapa 3
 

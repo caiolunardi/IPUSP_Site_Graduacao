@@ -1,0 +1,25 @@
+# Ficha editorial — C03 Estrutura curricular e disciplinas
+
+**Não publicar esta ficha.** Texto: [C03_ESTRUTURA_CURRICULAR_E_DISCIPLINAS.md](../textos/C03_ESTRUTURA_CURRICULAR_E_DISCIPLINAS.md).
+
+- Destino: `/graduacao/curso/estrutura-curricular/` · origens P01, P16 e P24.
+- Público: estudantes, ingressantes, candidatos. Responsável proposto: Serviço de Graduação, CG e CoC.
+- Revisão de fontes: 23/12/2026. Proposta; não homologada.
+
+| Informação | Fonte e verificação | Situação |
+| --- | --- | --- |
+| Ingressantes 2027, currículo 47013; coexistência de matrizes | PPP 47013 atualizado em 30/09/2026 para 2027/1; Júpiter, [47013-0](https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=47&codcur=47013&codhab=0&tipo=V) explicitamente indica ingressantes a partir de 2027 | Confirmado. Não inferir que a data de início de uma versão no Júpiter corresponde à coorte de ingresso de todos os estudantes. |
+| Nove matrizes e códigos de habilitação | Todos os nove links da tabela do texto (47011-0/100/300; 47012-0/100/200; 47013-0/100/200) foram acessados diretamente, com conteúdo de matriz e informações básicas identificados. | Confirmado o acesso. Os cabeçalhos e textos descritivos devem ser reavaliados antes da entrega. A página 47013-100 contém descrição que menciona 47012-100 apesar da rota e matriz 47013. |
+| Natureza das disciplinas e componentes | PPPs 47012/47013, seção 4.1.3, e legendas das matrizes Júpiter | Descrições em nível geral. Não implica que todos os componentes tenham exigência em todos os currículos. |
+| PPPs, cargas e integralização quantitativa | PPPs fornecidos para consulta (47012, atualização 22/09/2026; 47013, atualização 30/09/2026) e matrizes públicas | Há pontos de reconciliação da versão aprovada com as matrizes do Júpiter. Não publicar totais em paralelo enquanto houver divergências; a página orienta diretamente à matriz vinculada. |
+| Catálogo de disciplinas | [Júpiter — disciplinas do IPUSP](https://uspdigital.usp.br/jupiterweb/jupColegiadoMenu.jsp?codcg=47&tipo=D&nomclg=Instituto+de+Psicologia) | HTTP 200; consulta pública. |
+
+## Links internos
+
+Serviço de Graduação → S01; Requerimentos acadêmicos → A06; Estágios curriculares → O01; Créditos e acompanhamento curricular → A07; Grade horária → A02. Quadro de links externos: preservar URLs exatas verificadas; não substituir codhab 300 da matriz 47011 por 200.
+
+## Pendências de aprovação
+
+- Confirmar a versão definitiva dos PPPs e disponibilizar URLs oficiais dos documentos autorizados para publicação; não inserir as cópias de trabalho no repositório público.
+- Reconciliar totais de estágio, créditos-trabalho, extensão e requisitos por habilitação que divergem entre versões dos PPPs e Júpiter. Confirmar regras de transição e tratamento de estudantes de matrizes ainda anteriores, quando aplicável. O texto não crava os números em disputa nem declara a matriz individual de um aluno.
+- Validar a tabela como instrumento de navegação. As informações específicas de AAC/AEX/ATPA/PCC devem usar C03 como referência; procedimentos em A06. O conteúdo de cálculo será tratado em A07 sem criar outra tabela curricular independente.

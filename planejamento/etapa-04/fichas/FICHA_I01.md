@@ -1,0 +1,22 @@
+# Ficha editorial — I01 Formas de ingresso
+
+**Não publicar esta ficha.** Texto: [I01_FORMAS_DE_INGRESSO.md](../textos/I01_FORMAS_DE_INGRESSO.md).
+
+- Destino: `/graduacao/ingresso/formas-de-ingresso/` · origens P01/P03.
+- Público: candidatos. Responsável proposto: Serviço de Graduação, com fontes FUVEST e PRG.
+- Revisão em 23/12/2026. Proposta, não homologada.
+
+| Informação | Fonte | Situação |
+| --- | --- | --- |
+| Ingresso na habilitação principal e gratuidade do curso | PPPs seção 4.1; apresentação/ingresso institucional; [Guia FUVEST 2027](https://fuvest.br/arquivos/vestibular/fuvest2027-guia-carreiras.pdf) | Confirmada descrição geral; gratuidade do curso não implica ausência de taxas de inscrição em processos seletivos. |
+| Vestibular, ENEM-USP e Provão Paulista | [Vestibular 2027](https://www.fuvest.br/vestibular-da-usp/), [ENEM-USP](https://www.fuvest.br/enem-usp/), [Acervo Provão Paulista](https://www.fuvest.br/acervo-provao-paulista/); [Júpiter 47012-0](https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=47&codcur=47012&codhab=0&tipo=V) | Modalidades confirmadas; vagas e cronogramas por edição, sem transcrever a distribuição antiga SiSU. |
+| Ações afirmativas, modalidades adicionais e matrícula | [PRG — instruções para matrícula 2027](https://prg.usp.br/instrucoes-para-matricula-2027/) | Disponível; oferta de uma modalidade na USP não equivale a oferta específica no IPUSP. |
+| PEC-G | [PRG — PEC-G](https://prg.usp.br/programa-de-estudantes-convenio-de-graduacao-pec-g/) | Página oficial vigente localizada. A elegibilidade e oferta são condicionadas ao processo. |
+
+## Links internos
+
+Transferência interna e externa → I02; Estudante especial → I03 (rótulo da modalidade e remissão); Primeiros passos dos ingressantes → I04; Editais e avisos → S05; Intercâmbio e mobilidade → O06.
+
+## Pendências
+
+Revisar os editais vigentes na data da implantação. Confirmar se haverá edital de portadores de diploma e eventual oferta de Competições do Conhecimento para o IPUSP antes de anunciar disponibilidade. Não transportar a distribuição de vagas e cotas do site anterior, manual de 2019 ou dados de SiSU. A página usa os processos oficiais como referência única.

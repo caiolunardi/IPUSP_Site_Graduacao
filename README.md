@@ -19,12 +19,12 @@ Proposta de reorganização e atualização do conteúdo da seção de Graduaç�
 | --- | --- | --- |
 | 1 | [Inventário comparativo](planejamento/INVENTARIO_COMPARATIVO.md) e [registro de referências](planejamento/REFERENCIAS_LEGADAS.md) | Integrada ao planejamento |
 | 2 | [Mapa de navegação e destinos de migração](planejamento/MAPA_DE_NAVEGACAO.md) | Integrada ao planejamento |
-| 3 | [Padrão editorial](planejamento/PADRAO_EDITORIAL.md) e [página-modelo](planejamento/modelo/A01_CALENDARIO_ACADEMICO.md) | Proposta concluída; em revisão |
-| 4 | Textos sobre o curso e ingresso | A iniciar |
-| 5 | Textos sobre vida acadêmica, serviços e área institucional da Comissão de Graduação | A iniciar |
-| 6 | Textos sobre formação e oportunidades | A iniciar |
-| 7 | Textos sobre conclusão de curso e egressos | A iniciar |
-| 8 | Revisão das fontes, coerência, links e perguntas frequentes | A iniciar |
+| 3 | [Padrão editorial](planejamento/PADRAO_EDITORIAL.md) e [página-modelo](planejamento/modelo/A01_CALENDARIO_ACADEMICO.md) | Integrada ao planejamento |
+| 4 | [Textos e fichas sobre o curso e ingresso (C01–C03, I01–I04)](planejamento/etapa-04/README.md) | Proposta concluída; em revisão |
+| 5 | Vida acadêmica, atendimento, normas, gestão e área da CG (A01–A08, S01–S03, S06–S07) | A iniciar |
+| 6 | Formação e oportunidades, vida universitária e permanência (O01–O07, V01–V04) | A iniciar |
+| 7 | Conclusão de curso e egressos (D01–D03) | A iniciar |
+| 8 | Página inicial, perguntas frequentes, editais e avisos (G00, S04, S05) e auditoria editorial das 37 páginas | A iniciar |
 | 9 | Entrega organizada para a equipe de informática | A iniciar |
 
 As etapas 1 e 2 precedem a redação definitiva. A produção seguirá por lotes, com revisão antes de consolidar a versão final.
@@ -48,4 +48,4 @@ As referências de trabalho e as observações que não constituem conteúdo par
 
 ## Próximo passo
 
-Validar o padrão editorial e a página-modelo (etapa 3), antes de iniciar o lote de curso e ingresso (etapa 4). O mapa de navegação já inclui a área própria da CG. Nenhum texto foi aprovado para publicação ainda.
+Validar o primeiro lote de Curso e Ingresso e as pendências específicas registradas nas fichas da etapa 4. O próximo lote é a etapa 5. Nenhum texto foi homologado para publicação ainda.
