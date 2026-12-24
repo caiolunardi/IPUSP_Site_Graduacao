@@ -2,12 +2,24 @@
 
 O Serviço de Graduação do Instituto de Psicologia atende estudantes, egressos e candidatos em assuntos relacionados ao ingresso, à matrícula, à formação e à documentação acadêmica.
 
-## Atendimento
+## Atendimento online pelo WhatsApp
+
+Para esclarecer dúvidas e receber orientações, dê preferência ao WhatsApp do Serviço de Graduação. Muitas questões podem ser resolvidas sem necessidade de deslocamento.
+
+**[Conversar com o Serviço de Graduação pelo WhatsApp](https://wa.me/551130914177)**
+
+- WhatsApp: (11) 3091-4177.
+- Horário de atendimento: de segunda a sexta-feira, das 14h às 18h, observados feriados e eventuais alterações divulgadas pelo Instituto.
+
+Ao enviar a primeira mensagem, informe seu nome completo, número USP (se tiver) e o assunto. As mensagens são atendidas por ordem de chegada. Se escrever fora do horário de atendimento, aguarde o retorno a partir do próximo dia útil. Não é necessário repetir a mensagem.
+
+O atendimento pelo WhatsApp é feito por mensagens, não por chamadas. Não envie senhas e encaminhe documentos somente quando solicitados pela equipe. Os pedidos formais devem seguir o procedimento indicado em [Requerimentos acadêmicos](A06_REQUERIMENTOS_ACADEMICOS.md).
+
+## Outros canais de atendimento
 
 - E-mail: [gradip@usp.br](mailto:gradip@usp.br)
-- Telefone: (11) 3091-4177
-- Endereço: Av. Prof. Mello Moraes, 1721, Bloco G, 1º andar, sala 14, Cidade Universitária, São Paulo – SP, CEP 05508-030.
-- Horário: segunda a sexta-feira, das 14h às 18h, observados feriados e eventuais alterações divulgadas pelo Instituto.
+- Telefone: (11) 3091-4177.
+- Atendimento presencial: Av. Prof. Mello Moraes, 1721, Bloco G, 1º andar, sala 14, Cidade Universitária, São Paulo – SP, CEP 05508-030, no horário de atendimento indicado acima.
 
 ## Documentos acadêmicos
 
@@ -24,7 +36,7 @@ Os prazos abaixo são contados em dias úteis a partir do primeiro dia útil pos
 | Conteúdo programático de disciplina avulsa | 5 dias | 5 dias |
 | Conteúdo programático completo | 20 dias | 20 dias |
 
-Outros serviços: [Diplomas](../../etapa-07/textos/D02_DIPLOMAS.md), [Requerimentos acadêmicos](A06_REQUERIMENTOS_ACADEMICOS.md) e [Matrícula e retificação](A03_MATRICULA_E_RETIFICACAO.md).
+Outros serviços: [Diplomas](../../etapa-07/textos/D02_DIPLOMAS.md) e [Matrícula e retificação](A03_MATRICULA_E_RETIFICACAO.md).
 
 ## Estágios não obrigatórios
 

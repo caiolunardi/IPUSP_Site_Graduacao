@@ -8,6 +8,7 @@ Graduação em Psicologia do Instituto de Psicologia da Universidade de São Pau
 - **[Grade horária visual](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/grade-aluno)** — horários publicados no GRADIP; as [turmas oficiais](https://uspdigital.usp.br/jupiterweb/) estão no Júpiter.
 - **[Contagem de créditos](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/contagem-creditos)** — currículo 47012.
 - [Calendário acadêmico](../../etapa-05/textos/A01_CALENDARIO_ACADEMICO.md)
+- **[Atendimento pelo WhatsApp](https://wa.me/551130914177)**
 - [Serviço de Graduação e documentos](../../etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md)
 - [Editais e avisos](S05_EDITAIS_E_AVISOS.md)
 - [Comunicados e deliberações da CG](../../etapa-05/textos/S07_COMUNICADOS_E_DELIBERACOES_DA_CG.md)

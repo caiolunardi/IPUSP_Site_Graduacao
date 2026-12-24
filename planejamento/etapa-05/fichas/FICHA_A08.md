@@ -33,6 +33,7 @@ Em 24/12/2026, os endereços específicos foram indicados pelo Serviço de Gradu
 | --- | --- |
 | Requerimentos acadêmicos | A06 |
 | Serviço de Graduação | S01 |
+| Serviço de Graduação e documentos | S01 |
 | Grade horária | A02 |
 | Créditos e acompanhamento curricular | A07 |
 

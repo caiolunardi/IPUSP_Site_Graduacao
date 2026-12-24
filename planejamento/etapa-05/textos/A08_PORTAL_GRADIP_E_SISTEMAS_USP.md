@@ -34,4 +34,4 @@ Use sua conta institucional para os serviços que exigem identificação. Não c
 
 ## Precisa de ajuda?
 
-Para dúvidas sobre o procedimento acadêmico ou o acesso aos serviços do IPUSP, procure o Serviço de Graduação.
+Para dúvidas sobre o procedimento acadêmico ou o acesso aos serviços do IPUSP, dê preferência ao WhatsApp. Veja os canais e horários em [Serviço de Graduação e documentos](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).
