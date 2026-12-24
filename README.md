@@ -17,9 +17,9 @@ Proposta de reorganização e atualização do conteúdo da seção de Graduaç�
 
 | Etapa | Entrega | Situação |
 | --- | --- | --- |
-| 1 | [Inventário comparativo](planejamento/INVENTARIO_COMPARATIVO.md) e [registro de referências](planejamento/REFERENCIAS_LEGADAS.md) | Proposta concluída; em revisão |
-| 2 | [Mapa de navegação e destinos de migração](planejamento/MAPA_DE_NAVEGACAO.md) | Proposta concluída; em revisão |
-| 3 | Padrão editorial e página-modelo | A iniciar |
+| 1 | [Inventário comparativo](planejamento/INVENTARIO_COMPARATIVO.md) e [registro de referências](planejamento/REFERENCIAS_LEGADAS.md) | Integrada ao planejamento |
+| 2 | [Mapa de navegação e destinos de migração](planejamento/MAPA_DE_NAVEGACAO.md) | Integrada ao planejamento |
+| 3 | [Padrão editorial](planejamento/PADRAO_EDITORIAL.md) e [página-modelo](planejamento/modelo/A01_CALENDARIO_ACADEMICO.md) | Proposta concluída; em revisão |
 | 4 | Textos sobre o curso e ingresso | A iniciar |
 | 5 | Textos sobre vida acadêmica, serviços e área institucional da Comissão de Graduação | A iniciar |
 | 6 | Textos sobre formação e oportunidades | A iniciar |
@@ -48,4 +48,4 @@ As referências de trabalho e as observações que não constituem conteúdo par
 
 ## Próximo passo
 
-Validar o complemento do mapa de navegação relativo à Comissão de Graduação (incluindo os critérios de divulgação de comunicados), antes de iniciar a etapa 3. Nenhum texto foi aprovado para publicação ainda.
+Validar o padrão editorial e a página-modelo (etapa 3), antes de iniciar o lote de curso e ingresso (etapa 4). O mapa de navegação já inclui a área própria da CG. Nenhum texto foi aprovado para publicação ainda.
