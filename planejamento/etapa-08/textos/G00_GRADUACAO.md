@@ -4,12 +4,12 @@ Conheça a graduação em Psicologia do Instituto de Psicologia da Universidade 
 
 ## Acesse os serviços mais utilizados
 
-- Portal GRADIP e sistemas USP
-- Calendário acadêmico
-- Grade horária
-- Serviço de Graduação e documentos
-- Editais e avisos
-- Comunicados e deliberações da CG
+- [Portal GRADIP e sistemas USP](../../etapa-05/textos/A08_PORTAL_GRADIP_E_SISTEMAS_USP.md)
+- [Calendário acadêmico](../../etapa-05/textos/A01_CALENDARIO_ACADEMICO.md)
+- [Grade horária](../../etapa-05/textos/A02_GRADE_HORARIA.md)
+- [Serviço de Graduação e documentos](../../etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md)
+- [Editais e avisos](S05_EDITAIS_E_AVISOS.md)
+- [Comunicados e deliberações da CG](../../etapa-05/textos/S07_COMUNICADOS_E_DELIBERACOES_DA_CG.md)
 
 ## Encontre o que você precisa
 
@@ -17,37 +17,37 @@ Use os atalhos abaixo para começar. Todas as páginas da graduação também es
 
 ### Quero estudar Psicologia na USP
 
-- Apresentação
-- Formas de ingresso
-- Transferência interna e externa
+- [Apresentação](../../etapa-04/textos/C01_APRESENTACAO.md)
+- [Formas de ingresso](../../etapa-04/textos/I01_FORMAS_DE_INGRESSO.md)
+- [Transferência interna e externa](../../etapa-04/textos/I02_TRANSFERENCIA_INTERNA_E_EXTERNA.md)
 
 ### Estou iniciando ou cursando a graduação
 
-- Primeiros passos dos ingressantes
-- Matrícula e retificação
-- Créditos e acompanhamento curricular
-- Requerimentos acadêmicos
+- [Primeiros passos dos ingressantes](../../etapa-04/textos/I04_PRIMEIROS_PASSOS_DOS_INGRESSANTES.md)
+- [Matrícula e retificação](../../etapa-05/textos/A03_MATRICULA_E_RETIFICACAO.md)
+- [Créditos e acompanhamento curricular](../../etapa-05/textos/A07_CREDITOS_E_ACOMPANHAMENTO_CURRICULAR.md)
+- [Requerimentos acadêmicos](../../etapa-05/textos/A06_REQUERIMENTOS_ACADEMICOS.md)
 
 ### Quero ampliar minha formação
 
-- Estágios curriculares
-- Estágios não obrigatórios
-- Bolsas de formação
-- Apoio à permanência e acessibilidade
-- Vida universitária e participação estudantil
+- [Estágios curriculares](../../etapa-06/textos/O01_ESTAGIOS_CURRICULARES.md)
+- [Estágios não obrigatórios](../../etapa-06/textos/O02_ESTAGIOS_NAO_OBRIGATORIOS.md)
+- [Bolsas de formação](../../etapa-06/textos/O07_BOLSAS_DE_FORMACAO.md)
+- [Apoio à permanência e acessibilidade](../../etapa-06/textos/V01_APOIO_A_PERMANENCIA_E_ACESSIBILIDADE.md)
+- [Vida universitária e participação estudantil](../../etapa-06/textos/V02_VIDA_UNIVERSITARIA_E_PARTICIPACAO_ESTUDANTIL.md)
 
 ### Estou concluindo o curso ou já me formei
 
-- Conclusão e colação de grau
-- Diplomas
-- Egressos
+- [Conclusão e colação de grau](../../etapa-07/textos/D01_CONCLUSAO_E_COLACAO_DE_GRAU.md)
+- [Diplomas](../../etapa-07/textos/D02_DIPLOMAS.md)
+- [Egressos](../../etapa-07/textos/D03_EGRESSOS.md)
 
 ## Comissão de Graduação
 
 Conheça a Comissão de Graduação (CG), suas atribuições e suas publicações de interesse da comunidade acadêmica.
 
-- Sobre a Comissão de Graduação
+- [Sobre a Comissão de Graduação](../../etapa-05/textos/S06_SOBRE_A_COMISSAO_DE_GRADUACAO.md)
 
 ## Precisa de orientação?
 
-Consulte Perguntas frequentes e Normas e documentos de referência. O Serviço de Graduação pode orientar sobre sua situação acadêmica.
+Consulte [Perguntas frequentes](S04_PERGUNTAS_FREQUENTES.md) e [Normas e documentos de referência](../../etapa-05/textos/S02_NORMAS_E_DOCUMENTOS_DE_REFERENCIA.md). O [Serviço de Graduação](../../etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) pode orientar sobre sua situação acadêmica.

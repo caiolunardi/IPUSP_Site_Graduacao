@@ -30,4 +30,4 @@ A seleção segue as normas divulgadas pela Universidade e o edital da unidade q
 
 ## Atenção aos editais
 
-Consulte Editais e avisos e os canais oficiais de cada edição. Não utilize formulários ou instruções de processos anteriores para uma nova inscrição. Em caso de dúvida sobre as condições acadêmicas do IPUSP, procure o Serviço de Graduação.
+Consulte [Editais e avisos](../../etapa-08/textos/S05_EDITAIS_E_AVISOS.md) e os canais oficiais de cada edição. Não utilize formulários ou instruções de processos anteriores para uma nova inscrição. Em caso de dúvida sobre as condições acadêmicas do IPUSP, procure o [Serviço de Graduação](../../etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).

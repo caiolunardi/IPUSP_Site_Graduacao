@@ -1,12 +1,12 @@
 # Cancelamento, reativação e retorno
 
-Antes de solicitar o desligamento ou voltar ao curso, confira sua situação acadêmica. O procedimento é diferente conforme a matrícula esteja trancada, cancelada ou condicionada a uma decisão da Comissão de Graduação (CG).
+Antes de solicitar o desligamento ou voltar ao curso, confira sua situação acadêmica. O procedimento é diferente conforme a matrícula esteja trancada, cancelada ou condicionada a uma decisão da [Comissão de Graduação (CG)](S06_SOBRE_A_COMISSAO_DE_GRADUACAO.md).
 
 ## Quero cancelar meu vínculo
 
-O cancelamento de matrícula encerra o vínculo com a Universidade. É diferente do trancamento total, que possibilita um afastamento temporário. Se deseja interromper os estudos sem necessariamente abandonar o curso, consulte Exclusão e trancamentos antes de decidir.
+O cancelamento de matrícula encerra o vínculo com a Universidade. É diferente do trancamento total, que possibilita um afastamento temporário. Se deseja interromper os estudos sem necessariamente abandonar o curso, consulte [Exclusão e trancamentos](A04_EXCLUSAO_E_TRANCAMENTOS.md) antes de decidir.
 
-O cancelamento também pode ocorrer por aplicação das normas acadêmicas ou outras situações previstas no Regimento Geral da USP. Procure o Serviço de Graduação para conhecer o motivo registrado e as consequências aplicáveis ao seu caso.
+O cancelamento também pode ocorrer por aplicação das normas acadêmicas ou outras situações previstas no Regimento Geral da USP. Procure o [Serviço de Graduação](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) para conhecer o motivo registrado e as consequências aplicáveis ao seu caso.
 
 ## Quero voltar depois de um trancamento
 

@@ -17,7 +17,9 @@
 | `##` e `###` | Blocos de título H2/H3 em sequência. |
 | Parágrafo, lista e tabela | Blocos semânticos nativos; evitar HTML/CSS customizado desnecessário. |
 | Link externo | Preservar URL verificada e rótulo descritivo; revalidar antes de publicar. |
-| Rótulo interno identificado | Resolver com o [mapa de vínculos](MAPA_DE_LINKS_INTERNOS.md) e as URLs definitivas, sem apontar a GitHub ou prévia. |
+| Link interno relativo no Markdown | Manter o rótulo clicável; identificar a página pelo ID do arquivo, resolver com o [mapa de vínculos](MAPA_DE_LINKS_INTERNOS.md) e substituir o caminho relativo pela URL definitiva do WordPress. Não apontar ao GitHub ou à prévia. |
+
+Os textos já são navegáveis no repositório. Por exemplo, um link para `../../etapa-05/textos/A03_MATRICULA_E_RETIFICACAO.md` tem destino A03; após confirmar a URL de A03, trocar apenas o endereço, mantendo o rótulo de matrícula e retificação. Os links HTTPS oficiais são distintos e não precisam de conversão de caminho. Antes de publicar, confirmar que nenhum destino relativo `.md`, GitHub ou prévia ficou no WordPress.
 
 O conteúdo de `paginas/` será consolidado só depois do aceite. Até lá, use o índice para revisão, não para copiar todas as minutas indiscriminadamente.
 

@@ -2,7 +2,7 @@
 
 **Versão de trabalho completa (23/12/2026). Não homologada para publicação.**
 
-Este é o ponto de entrada para revisar o novo conteúdo. Leia os links de texto na ordem do menu; as fichas contêm os fundamentos, fontes, vínculos e dúvidas que não devem aparecer no WordPress. O título de cada linha corresponde ao texto pretendido para o visitante. A coluna Caminho apresenta um identificador relativo à futura base de Graduação, **não uma URL ativa**.
+Este é o ponto de entrada para revisar o novo conteúdo. Leia os links de texto na ordem do menu ou [navegue pela página inicial da proposta](../planejamento/etapa-08/textos/G00_GRADUACAO.md). Os textos já têm links internos clicáveis entre si. As fichas contêm os fundamentos, fontes, vínculos e dúvidas que não devem aparecer no WordPress. Na implantação, a TI substitui os caminhos relativos pelas URLs definitivas. O título de cada linha corresponde ao texto pretendido para o visitante. A coluna Caminho apresenta um identificador relativo à futura base de Graduação, **não uma URL ativa**.
 
 - [Mapa da navegação, hierarquia e migração](../planejamento/MAPA_DE_NAVEGACAO.md)
 - [Pendências consolidadas para decisão](PENDENCIAS_DE_VALIDACAO.md)

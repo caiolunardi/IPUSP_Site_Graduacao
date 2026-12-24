@@ -16,7 +16,7 @@ A Comissão de Graduação define os critérios de admissão e seleção da unid
 
 [Consultar o catálogo de disciplinas do JúpiterWeb](https://uspdigital.usp.br/jupiterweb/jupDisciplinaBusca?tipo=D)
 
-A existência de uma disciplina no catálogo não garante que ela tenha vagas para estudante especial. Consulte Editais e avisos e o Serviço de Graduação antes de encaminhar documentação.
+A existência de uma disciplina no catálogo não garante que ela tenha vagas para estudante especial. Consulte [Editais e avisos](../../etapa-08/textos/S05_EDITAIS_E_AVISOS.md) e o [Serviço de Graduação](../../etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) antes de encaminhar documentação.
 
 ## Depois da aprovação
 

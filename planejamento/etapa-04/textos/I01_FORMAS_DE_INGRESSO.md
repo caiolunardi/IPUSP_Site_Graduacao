@@ -30,11 +30,11 @@ As modalidades de vagas e os requisitos de comprovação variam entre os process
 
 ## Outras possibilidades
 
-- **Transferência:** para estudantes de graduação que pretendem mudar de curso ou instituição, quando houver processo e vagas. Consulte Transferência interna e externa.
-- **Portadores de diploma de graduação:** eventual oferta depende de edital específico. Consulte Editais e avisos.
-- **Candidatos estrangeiros:** podem consultar os requisitos dos processos seletivos regulares e verificar as condições do [Programa de Estudantes-Convênio de Graduação (PEC-G)](https://prg.usp.br/programa-de-estudantes-convenio-de-graduacao-pec-g/). Para mobilidade temporária, consulte Intercâmbio e mobilidade.
-- **Estudante especial:** modalidade para disciplinas isoladas, distinta do ingresso regular. Consulte Estudante especial.
+- **Transferência:** para estudantes de graduação que pretendem mudar de curso ou instituição, quando houver processo e vagas. Consulte [Transferência interna e externa](I02_TRANSFERENCIA_INTERNA_E_EXTERNA.md).
+- **Portadores de diploma de graduação:** eventual oferta depende de edital específico. Consulte [Editais e avisos](../../etapa-08/textos/S05_EDITAIS_E_AVISOS.md).
+- **Candidatos estrangeiros:** podem consultar os requisitos dos processos seletivos regulares e verificar as condições do [Programa de Estudantes-Convênio de Graduação (PEC-G)](https://prg.usp.br/programa-de-estudantes-convenio-de-graduacao-pec-g/). Para mobilidade temporária, consulte [Intercâmbio e mobilidade](../../etapa-06/textos/O06_INTERCAMBIO_E_MOBILIDADE.md).
+- **[Estudante especial](I03_ESTUDANTE_ESPECIAL.md):** modalidade para disciplinas isoladas, distinta do ingresso regular. Consulte Estudante especial.
 
 ## Foi convocado para ingressar?
 
-Consulte Primeiros passos dos ingressantes para organizar a documentação, acompanhar a matrícula e começar sua vida acadêmica no IPUSP.
+Consulte [Primeiros passos dos ingressantes](I04_PRIMEIROS_PASSOS_DOS_INGRESSANTES.md) para organizar a documentação, acompanhar a matrícula e começar sua vida acadêmica no IPUSP.

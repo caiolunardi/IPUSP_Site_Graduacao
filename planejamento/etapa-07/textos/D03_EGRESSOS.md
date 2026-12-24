@@ -15,9 +15,9 @@ Acesse o portal e siga as instruções de cadastro ou ativação do seu vínculo
 
 ## Documentos acadêmicos
 
-Precisa recuperar seu diploma? Consulte Diplomas.
+Precisa recuperar seu diploma? Consulte [Diplomas](D02_DIPLOMAS.md).
 
-Para solicitar histórico escolar, conteúdo programático ou outros documentos da graduação, consulte Serviço de Graduação e documentos. Se seus dados acadêmicos estiverem incorretos, procure o Serviço de Graduação.
+Para solicitar histórico escolar, conteúdo programático ou outros documentos da graduação, consulte [Serviço de Graduação e documentos](../../etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md). Se seus dados acadêmicos estiverem incorretos, procure o [Serviço de Graduação](../../etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).
 
 ## Continue em contato com o Instituto
 

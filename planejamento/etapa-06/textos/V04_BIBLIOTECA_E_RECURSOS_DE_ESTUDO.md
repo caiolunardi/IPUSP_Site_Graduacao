@@ -27,4 +27,4 @@ Se tiver dúvidas, procure a monitoria da sala ou entre em contato pelo e-mail [
 
 ## Recursos digitais
 
-Para acesso ao JúpiterWeb, e-Disciplinas e orientações sobre a conta USP, consulte Portal GRADIP e sistemas USP.
+Para acesso ao JúpiterWeb, e-Disciplinas e orientações sobre a conta USP, consulte [Portal GRADIP e sistemas USP](../../etapa-05/textos/A08_PORTAL_GRADIP_E_SISTEMAS_USP.md).

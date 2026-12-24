@@ -22,4 +22,4 @@ As possibilidades de atuação no ensino são definidas pela legislação educac
 
 ## Como optar por outra habilitação
 
-Para conhecer as condições, os períodos e o procedimento de abertura de habilitação, consulte Requerimentos acadêmicos. Os requisitos de integralização estão em Estrutura curricular e disciplinas, de acordo com a matriz e a habilitação em que você está vinculado.
+Para conhecer as condições, os períodos e o procedimento de abertura de habilitação, consulte [Requerimentos acadêmicos](../../etapa-05/textos/A06_REQUERIMENTOS_ACADEMICOS.md). Os requisitos de integralização estão em [Estrutura curricular e disciplinas](C03_ESTRUTURA_CURRICULAR_E_DISCIPLINAS.md), de acordo com a matriz e a habilitação em que você está vinculado.

@@ -6,7 +6,7 @@ Cada estudante deve acompanhar os requisitos do currículo e da habilitação ao
 
 ## Consulte sua matriz curricular
 
-O currículo 47013 corresponde aos ingressantes a partir de 2027. Estudantes vinculados aos currículos anteriores devem consultar as respectivas matrizes. Na dúvida sobre o vínculo ou sobre regras de transição, procure o Serviço de Graduação.
+O currículo 47013 corresponde aos ingressantes a partir de 2027. Estudantes vinculados aos currículos anteriores devem consultar as respectivas matrizes. Na dúvida sobre o vínculo ou sobre regras de transição, procure o [Serviço de Graduação](../../etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).
 
 | Currículo | Formação de Psicólogo | Bacharelado em Psicologia | Licenciatura em Psicologia |
 | --- | --- | --- | --- |
@@ -30,14 +30,14 @@ Além do catálogo de disciplinas, a matriz permite identificar o período ideal
 
 Conforme o currículo e a habilitação, a integralização pode envolver:
 
-- Estágios curriculares supervisionados.
+- [Estágios curriculares](../../etapa-06/textos/O01_ESTAGIOS_CURRICULARES.md) supervisionados.
 - Atividades Acadêmicas Complementares (AAC).
 - Atividades Extensionistas Curriculares (AEX).
 - Atividades Teórico-Práticas de Aprofundamento (ATPA).
 - Prática como Componente Curricular (PCC).
 
-Esses componentes têm critérios próprios e não são automaticamente intercambiáveis. Consulte as exigências da matriz aplicável e as orientações de Requerimentos acadêmicos e Estágios curriculares.
+Esses componentes têm critérios próprios e não são automaticamente intercambiáveis. Consulte as exigências da matriz aplicável e as orientações de [Requerimentos acadêmicos](../../etapa-05/textos/A06_REQUERIMENTOS_ACADEMICOS.md) e Estágios curriculares.
 
 ## Acompanhamento da integralização
 
-Para planejar disciplinas, verificar créditos e acompanhar seu percurso, consulte Créditos e acompanhamento curricular. Para a oferta de disciplinas do semestre, consulte Grade horária. A conferência dos requisitos para conclusão do curso é realizada pelo Serviço de Graduação.
+Para planejar disciplinas, verificar créditos e acompanhar seu percurso, consulte [Créditos e acompanhamento curricular](../../etapa-05/textos/A07_CREDITOS_E_ACOMPANHAMENTO_CURRICULAR.md). Para a oferta de disciplinas do semestre, consulte [Grade horária](../../etapa-05/textos/A02_GRADE_HORARIA.md). A conferência dos requisitos para conclusão do curso é realizada pelo Serviço de Graduação.

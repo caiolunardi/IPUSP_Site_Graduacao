@@ -1,8 +1,8 @@
 # Mapa de links internos para implantação
 
-**Destinos provisórios por ID, não URLs ativas.** A TI deve resolver os endereços conforme o [índice](INDICE_PARA_REVISAO.md). A conexão está especificada pelo rótulo presente no texto. Os links nesta tabela permitem navegar entre propostas no GitHub para conferência; não devem ser copiados como destino do site oficial.
+**Destinos provisórios por ID, não URLs ativas.** A TI deve resolver os endereços conforme o [índice](INDICE_PARA_REVISAO.md). Os textos já usam links relativos para os arquivos correspondentes, e os rótulos e IDs são mantidos nesta tabela como conferência. Na transposição ao WordPress, substituir cada caminho relativo de arquivo pelo endereço definitivo de seu destino; os links nesta tabela e nos textos não devem ser copiados como URL do site oficial.
 
-Ao implantar: inserir link na primeira ocorrência contextual indicada, privilegiar rótulo mais longo quando houver sobreposição (por exemplo, "Serviço de Graduação e documentos"), evitar repetir link a cada menção, não transformar palavras soltas ou títulos próprios em links indevidos. Para JúpiterWeb, usar o link direto oficial quando já existente ou a orientação de acesso A08 conforme o contexto avaliado. Não criar links para páginas que não tenham sido homologadas e publicadas.
+Ao implantar: preservar a posição e o rótulo dos links já inseridos, privilegiando as referências mais descritivas; atualizar somente os destinos. FAQ, atalhos e linhas distintas de editais podem repetir um destino quando isso facilita tarefas independentes. Para JúpiterWeb, usar o link direto oficial quando já existente ou a orientação de acesso A08 conforme o contexto avaliado. Não criar links para páginas que não tenham sido homologadas e publicadas.
 
 ## G00 — [Graduação](../planejamento/etapa-08/textos/G00_GRADUACAO.md)
 
@@ -383,4 +383,4 @@ Ao implantar: inserir link na primeira ocorrência contextual indicada, privileg
 | Calendário acadêmico | [A01 — Calendário acadêmico](../planejamento/etapa-05/textos/A01_CALENDARIO_ACADEMICO.md) |
 | Comunicados e deliberações da CG | [S07 — Comunicados e deliberações da CG](../planejamento/etapa-05/textos/S07_COMUNICADOS_E_DELIBERACOES_DA_CG.md) |
 
-Os vínculos acima correspondem às fichas editoriais. A inserção final depende das rotas aprovadas e de uma leitura de contexto na interface.
+Os vínculos acima correspondem às fichas editoriais. A substituição final dos destinos depende das rotas aprovadas e de uma leitura de contexto na interface.
