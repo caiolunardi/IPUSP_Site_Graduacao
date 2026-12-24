@@ -6,6 +6,8 @@ Proposta de reorganização e atualização do conteúdo da seção de Graduaç�
 
 **Comece aqui:** [Navegar pela página inicial proposta](planejamento/etapa-08/textos/G00_GRADUACAO.md) ou [Índice das 37 páginas para revisão](entrega/INDICE_PARA_REVISAO.md). Os links internos são clicáveis no repositório; a TI substituirá os caminhos relativos dos arquivos pelas URLs finais no WordPress. Consulte também a [revisão pós-auditoria](entrega/TRATAMENTO_AUDITORIA.md), [decisões pendentes](entrega/PENDENCIAS_DE_VALIDACAO.md) e [instruções de implantação](entrega/GUIA_WORDPRESS.md) e [proposta de menu lateral](entrega/MENU_LATERAL.md).
 
+**Limite da proposta:** preparar e organizar conteúdo para o tema WordPress institucional já definido, sem alterar sua interface, identidade visual, componentes ou responsividade.
+
 ## Objetivos
 
 - Organizar a navegação a partir das necessidades de candidatos, estudantes e egressos.
