@@ -142,3 +142,7 @@ O endereço [verificador do diploma digital — referência do Inep](https://ver
 ## Acréscimo após validação do atendimento (24/12/2026)
 
 A página S01 e a página inicial G00 passam a oferecer o [WhatsApp institucional](https://wa.me/551130914177), número internacional conferido com a configuração do atendimento online do sistema legado e confirmado pelo responsável. A versão anterior tinha 112 destinos HTTPS distintos; este lote acrescenta um (113 no total) e mantém os demais. Conferir abertura da conversa no dispositivo antes da entrega; não houve envio de mensagem. A08 acrescenta um link interno para S01; o destino A06 em S01 foi deslocado para as orientações de atendimento.
+
+## Acréscimo normativo após conferência de 24/12/2026
+
+A07 e S02 incluem os links oficiais das Resoluções CoG 3583/1989 (recuperação) e 4076/1994 (alteração sobre requisitos). As duas fontes foram abertas na pesquisa de normas primárias e conferidas quanto a título e dispositivo; acrescentam dois destinos HTTPS distintos à versão com o WhatsApp (115 no total). Revalidar antes da publicação.

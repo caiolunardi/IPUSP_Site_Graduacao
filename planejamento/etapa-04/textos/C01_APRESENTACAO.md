@@ -6,7 +6,7 @@ A Psicologia estuda os processos psicológicos e as relações entre as pessoas,
 
 ## Como é o curso
 
-Todos ingressam na Formação de Psicólogo, com matrícula semestral e duração ideal de dez semestres e máxima de quinze. As aulas teóricas podem ocorrer entre 8h e 18h. Durante o curso, o estudante também pode optar pelo [Bacharelado ou pela Licenciatura](C02_FORMACAO_E_HABILITACOES.md), observando os requisitos próprios de cada habilitação.
+Todos ingressam na Formação de Psicólogo, com matrícula semestral. Nessa habilitação, a duração ideal é de dez semestres e o prazo máximo é de quinze. As aulas teóricas podem ocorrer entre 8h e 18h. Durante o curso, o estudante também pode optar pelo [Bacharelado ou pela Licenciatura](C02_FORMACAO_E_HABILITACOES.md), observando os requisitos próprios de cada habilitação.
 
 A estrutura curricular articula os fundamentos da Psicologia, conhecimentos de outras áreas, disciplinas optativas e atividades práticas supervisionadas.
 

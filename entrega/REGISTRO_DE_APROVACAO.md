@@ -5,17 +5,17 @@ Este registro começa **sem aprovações**. O merge integra a proposta de trabal
 | ID | Página | Situação | Área/Responsável pela validação | Data / versão / observação |
 | --- | --- | --- | --- | --- |
 | G00 | [Graduação](../planejamento/etapa-08/textos/G00_GRADUACAO.md) | A revisar | Serviço de Graduação / equipe de informática |  |
-| C01 | [Apresentação](../planejamento/etapa-04/textos/C01_APRESENTACAO.md) | A revisar | Serviço de Graduação |  |
+| C01 | [Apresentação](../planejamento/etapa-04/textos/C01_APRESENTACAO.md) | A revisar (duração do Psicólogo confirmada) | Serviço de Graduação | 24/12/2026: 10 semestres ideais e máximo de 15; compatibilização formal do RIP pendente na CG. |
 | C02 | [Formação e habilitações](../planejamento/etapa-04/textos/C02_FORMACAO_E_HABILITACOES.md) | A revisar | Serviço de Graduação |  |
 | C03 | [Estrutura curricular e disciplinas](../planejamento/etapa-04/textos/C03_ESTRUTURA_CURRICULAR_E_DISCIPLINAS.md) | A revisar | Serviço de Graduação |  |
 | I01 | [Formas de ingresso](../planejamento/etapa-04/textos/I01_FORMAS_DE_INGRESSO.md) | A revisar | Serviço de Graduação |  |
 | I02 | [Transferência interna e externa](../planejamento/etapa-04/textos/I02_TRANSFERENCIA_INTERNA_E_EXTERNA.md) | A revisar | Serviço de Graduação |  |
-| I03 | [Estudante especial](../planejamento/etapa-04/textos/I03_ESTUDANTE_ESPECIAL.md) | A revisar (oferta atual confirmada) | Serviço de Graduação / CG | 24/12/2026: sem oferta atual, conforme confirmação do responsável; localizar registro da CG, sem presumir extinção definitiva. |
+| I03 | [Estudante especial](../planejamento/etapa-04/textos/I03_ESTUDANTE_ESPECIAL.md) | A revisar (oferta atual confirmada) | Serviço de Graduação / CG | 24/12/2026: sem oferta atual e sem matrícula como ouvinte, conforme confirmação do responsável; localizar registro da CG, sem presumir extinção definitiva. |
 | I04 | [Primeiros passos dos ingressantes](../planejamento/etapa-04/textos/I04_PRIMEIROS_PASSOS_DOS_INGRESSANTES.md) | A revisar | Serviço de Graduação |  |
 | A01 | [Calendário acadêmico](../planejamento/etapa-05/textos/A01_CALENDARIO_ACADEMICO.md) | A revisar | Serviço de Graduação / PRG |  |
 | A02 | [Grade horária](../planejamento/etapa-05/textos/A02_GRADE_HORARIA.md) | A revisar | Serviço de Graduação / CG |  |
 | A03 | [Matrícula e retificação](../planejamento/etapa-05/textos/A03_MATRICULA_E_RETIFICACAO.md) | A revisar | Serviço de Graduação / PRG |  |
-| A04 | [Exclusão e trancamentos](../planejamento/etapa-05/textos/A04_EXCLUSAO_E_TRANCAMENTOS.md) | A revisar | Serviço de Graduação / CG |  |
+| A04 | [Exclusão e trancamentos](../planejamento/etapa-05/textos/A04_EXCLUSAO_E_TRANCAMENTOS.md) | A revisar (janela total confirmada) | Serviço de Graduação / CG | 24/12/2026: formulário de trancamento total aberto o ano inteiro; exclusão oficial Júpiter e complementar GRADIP confirmadas; datas locais a definir. |
 | A05 | [Cancelamento, reativação e retorno](../planejamento/etapa-05/textos/A05_CANCELAMENTO_REATIVACAO_E_RETORNO.md) | A revisar (reativação confirmada) | Serviço de Graduação / CG | 24/12/2026: reativação por e-mail até uma semana antes da primeira interação de matrícula; demais procedimentos aguardam validação. |
 | A06 | [Requerimentos acadêmicos](../planejamento/etapa-05/textos/A06_REQUERIMENTOS_ACADEMICOS.md) | A revisar | Serviço de Graduação / CG / CoC-Licenciatura e áreas competentes |  |
 | A07 | [Créditos e acompanhamento curricular](../planejamento/etapa-05/textos/A07_CREDITOS_E_ACOMPANHAMENTO_CURRICULAR.md) | A revisar | Serviço de Graduação / CG |  |

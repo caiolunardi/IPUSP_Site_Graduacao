@@ -42,3 +42,5 @@ Confirmar com a CG o uso das 70 vagas, jornada de 8h a 18h e prazo máximo de 15
 Cinco links institucionais selecionados e inseridos no texto. A referência principal é da PRG e as quatro complementares são do canal do IPUSP; metadados oEmbed disponíveis. Confirmar pertinência integral do conteúdo, autorização, legendas e incorporação pelo tema; suprimir se não confirmado.
 
 [Inventário de mídias e documentos](../../../entrega/INVENTARIO_MIDIAS_E_DOCUMENTOS.md) · [Conferência de links](../../../entrega/CONFERENCIA_LINKS.md).
+
+**Validação do Serviço de Graduação em 24/12/2026:** para a Formação de Psicólogo, duração ideal de dez semestres e máxima de quinze, conforme a matriz Júpiter. Não estender esse limite a outras habilitações automaticamente. A compatibilização formal do art. 32 do Regimento do IPUSP com a Res. 8855/2025 e as matrizes oficiais permanece na pauta N01 da CG.

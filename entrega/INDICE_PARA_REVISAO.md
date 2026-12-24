@@ -7,6 +7,7 @@ Este é o ponto de entrada para revisar o novo conteúdo. Leia os links de texto
 - [Mapa da navegação, hierarquia e migração](../planejamento/MAPA_DE_NAVEGACAO.md)
 - [Menu lateral: hierarquia e destinos para preenchimento no tema existente](MENU_LATERAL.md)
 - [Pendências consolidadas para decisão](PENDENCIAS_DE_VALIDACAO.md)
+- [Pauta normativa para a CG e conferência do Regimento Geral](PAUTA_VALIDACAO_CG_E_REGIMENTO.md)
 - [Mapa dos links internos por página](MAPA_DE_LINKS_INTERNOS.md)
 - [Auditoria editorial da proposta](../planejamento/etapa-08/AUDITORIA_EDITORIAL.md)
 - [Guia de implantação em WordPress](GUIA_WORDPRESS.md)

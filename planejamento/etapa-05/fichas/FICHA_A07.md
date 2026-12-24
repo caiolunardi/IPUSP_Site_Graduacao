@@ -39,7 +39,7 @@ A ferramenta permite visualizar o progresso por currículo e habilitação; a co
 
 ## Pendências antes de aprovar
 
-Validar ferramenta atual de acompanhamento e equivalência com matrizes, tratamento das atividades e histórico e regras específicas de recuperação; a URL direta foi indicada pelo Serviço de Graduação e consta do texto; confirmar o serviço publicado e a exatidão da contagem antes da implantação. Não repetir totais ou distribuir planilha desatualizada.
+Validar ferramenta atual de acompanhamento e equivalência com matrizes, tratamento das atividades e histórico e procedimento, datas e critérios específicos de recuperação por disciplina (nota mínima 3,0 e frequência regimental confirmadas em 24/12/2026, Res. 3583/1989 arts. 2–3); a URL direta foi indicada pelo Serviço de Graduação e consta do texto; confirmar o serviço publicado e a exatidão da contagem antes da implantação. Não repetir totais ou distribuir planilha desatualizada.
 
 ## Inserção e manutenção
 
@@ -50,3 +50,5 @@ Usar o título como título nativo WordPress, subtítulos hierárquicos, listas 
 ### Condição específica desta revisão
 
 API pública /api/catalogo/regras retornou exclusivamente PSI-47012-0-V1, BAC-47012-100-V1, LIC-47012-200-V1. Bloqueio de publicação: homologar os valores 47012 e acrescentar 47011/47013 ou informar explicitamente o alcance limitado; sincronizar G00/A07/A08. Divergências do parecer em PEND-03.
+
+- Fonte adicional: [Resolução CoG nº 3583/1989, recuperação](https://leginf.usp.br/resolucoes/resolucao-cog-no-3583-de-29-de-setembro-de1989/).
