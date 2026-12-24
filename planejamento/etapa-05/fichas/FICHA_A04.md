@@ -1,0 +1,41 @@
+# Ficha editorial — A04 Exclusão e trancamentos
+
+**Não publicar esta ficha no site.** Texto: [A04_EXCLUSAO_E_TRANCAMENTOS.md](../textos/A04_EXCLUSAO_E_TRANCAMENTOS.md).
+
+| Campo | Informação |
+| --- | --- |
+| Destino proposto | `/graduacao/vida-academica/exclusao-e-trancamentos/` (endereço definitivo a confirmar) |
+| Origem | P15, P19, P24 |
+| Público | Estudantes matriculados |
+| Responsável editorial sugerido | Serviço de Graduação / CG |
+| Situação | Proposta para validação institucional |
+| Conferência | 23/12/2026, horário de São Paulo |
+
+## Fontes e verificação
+
+Resolução 3761 consolidada, art. 1 §§1–4 e art. 2 §§1–2,5–8; art. 3. Alteração 8752/2025 substitui a referência à metade do período pelo prazo do calendário e retira do §1 do total a exigência genérica de indicar/comprovar o impedimento. Regimento art.73 prevê exceções à carga mínima. O consolidado exibe §§3–4 do art.2 riscados, sem substituição claramente visível; 4811/2000 e 3973/1992 contêm redações modificadoras; art.75 §2 II do Regimento continua mencionando 3 anos. Não fixar instrução de duração/prorrogação ou exigir comprovante genérico sem validar a interpretação e o fluxo vigente.
+
+- [Resolução 3761 consolidada](https://leginf.usp.br/resolucoes/resolucao-cog-no-3761-de-17-de-dezembro-de1990-copy/)
+- [Alteração 8752/2025](https://leginf.usp.br/resolucoes/resolucao-cog-no-8752-de-26-de-fevereiro-de-2025/)
+- [Alteração 4811/2000](https://leginf.usp.br/?resolucao=resolucao-cog-no-4811-de-26-de-dezembro-de-2000)
+- [Alteração 3973/1992](https://leginf.usp.br/resolucoes/resolucao-cog-no-3973-de-20-de-novembro-de1992/)
+- [Regimento Geral, arts. 73–76 e 84](https://leginf.usp.br/resolucoes/consolidada-resolucao-no-3745-de-19-de-outubro-de-1990/)
+
+## Links internos a resolver na entrega
+
+| Rótulo no texto | Destino |
+| --- | --- |
+| Calendário acadêmico | A01 |
+| Cancelamento, reativação e retorno | A05 |
+| Serviço de Graduação | S01 |
+| Comissão de Graduação | S06 |
+
+Resolver no índice final; não criar hiperlinks fictícios ou publicar conteúdo enquanto a informação e os destinos estiverem pendentes. Links a fontes e serviços externos não equivalem a teste autenticado nem a aprovação institucional.
+
+## Pendências antes de aprovar
+
+Confirmar adesão IP à exclusão pelo Júpiter, regras de retirada por modalidade, efeitos no histórico e prazo de cada ato; procedimento de parcial e total no canal efetivamente implantado, comprovação de frequência quando pertinente, duração/prorrogação, documentos, aprovação e registro. Não reutilizar formulário de 2023 ou a referência errada 3671/90.
+
+## Inserção e manutenção
+
+Usar o título como título nativo WordPress, subtítulos hierárquicos, listas e links descritivos. O texto não inclui esta ficha. Manter somente a página canônica do assunto; revisar quando houver mudança na regra, fluxo, oferta ou canal, e antes do semestre pertinente. Designar titular e substituto para manutenção.
