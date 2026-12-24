@@ -13,7 +13,7 @@ As rotas abaixo são caminhos relativos do ambiente de prévia e servem para loc
 | ID | Página atual / caminho | Conteúdo encontrado e diagnóstico | Tratamento proposto | Destino |
 | --- | --- | --- | --- | --- |
 | P01 | Apresentação — `/o-curso-2/` | Apresentação, perfil, objetivos, habilitações, créditos, carga horária, ingresso/vagas, infraestrutura, contatos, vídeos. Blocos de formação e ingresso repetidos na própria página; duração aparece em formatos distintos; números curriculares sem identificação de matriz; referência a SiSU e tabela antiga de vagas; link de teste. | Dividir pedagogia, habilitações, requisitos e ingresso; preservar vídeos pertinentes após verificação; contatos e infraestrutura passam a referências. | C01, C02, C03, I01, V02, S01 |
-| P02 | Comissões — `/comissoes-3/` | Links à CG, CoC Licenciatura e Conselho Acadêmico. | Mover para gestão do curso; preservar páginas institucionais responsáveis e conferir o órgão pertinente. | S03 |
+| P02 | Comissões — `/comissoes-3/` | Links à CG, CoC Licenciatura e Conselho Acadêmico. A página institucional da CG já apresenta competências e composição, sem índice próprio de comunicados observado. | Preservar o índice de gestão; integrar uma área específica da CG na navegação da Graduação, aproveitando a página institucional já existente e acrescentando comunicados e deliberações públicas. Conferir composição, mandatos e normas vigentes. | S03, S06, S07 |
 | P03 | Ingresso — `/ingresso-2/` | FUVEST, ENEM-USP, cotas, transferência externa, aluno especial, estrangeiros/PEC-G, portadores de diploma, orientação profissional. Manual 2019 e editais 2023/24; referência a SiSU; aviso de portadores de diploma sem vigência; mistura ingresso regular e matrícula avulsa. | Página de formas de ingresso, transferência e estudante especial distintas; encaminhar candidatos internacionais e ingressantes; conferir modalidades e vagas por edital. | I01, I02, I03, I04, O06 |
 | P04 | Legislação e normas — `/legislacao-e-normas-da-graduacao/` | Regimentos, Estatuto, normas nacionais de 2004 e 2011. | Índice atualizado de normas e documentos oficiais; distinguir vigentes e históricos, sem duplicar textos normativos. | S02 |
 | P05 | Bolsas e programas — `/apoio_aluno_gradip/bolsas-e-programas/` | Apoio a participação em eventos (2023), PUB, Santander, PEEG, PIBIC, PIBITI, pré-IC, Pró-Aluno (2024/25). Editais 2014/15 e referência à antiga SAS; condição de PAPFE e data fixa de junho sem edição. | Separar oportunidades formativas, monitoria, IC, permanência e arquivo de editais; indicar programa responsável e seus editais vigentes. Pré-IC para Ensino Médio não é benefício de graduação. | O03, O05, O07, V01, V04, S05 |
@@ -71,6 +71,10 @@ As evidências a seguir identificam problemas de atualidade. Não são ainda a v
 | Média | O link de teste da apresentação, URL malformada de liga, atalhos repetidos e referência de prévia no índice de egressos não devem seguir para navegação final. | Inspeção dos conteúdos atuais |
 | Média | Contatos, horários, equipe, tarifa no Cartão USP e links de setores são informação operacional, não presumidamente atual. | Serviço responsável por cada informação |
 
+## Complemento do levantamento: Comissão de Graduação
+
+A [página institucional atual da Comissão de Graduação](https://www.ip.usp.br/site/comissao-de-graduacao/) foi consultada em 23/12/2026 como destino indireto do item Comissões (P02). Ela apresenta atribuições e membros; não foi observado nela um índice dedicado a comunicados e deliberações. A proposta passa a prever uma área própria e explícita da CG, com página institucional e página de publicações públicas. O conteúdo institucional existente deve ser aproveitado e atualizado com os responsáveis, sem duplicação entre as páginas. Não se presume que todas as deliberações ou atas sejam públicas. Este complemento não altera a contagem original das 24 páginas diretas do menu.
+
 ## Lacunas em relação à proposta de reorganização
 
 - Criar uma entrada inicial orientada a tarefas, com acesso destacado ao portal e aos serviços, evitando que a apresentação do curso seja obrigatória para quem precisa resolver uma pendência.
@@ -79,6 +83,7 @@ As evidências a seguir identificam problemas de atualidade. Não são ainda a v
 - Dar visibilidade própria à iniciação científica, extensão, monitoria, tutoria, estágios curriculares, bolsas acadêmicas e permanência; distinguir atividades formativas de assistência.
 - Orientar conclusão do curso como percurso, não só cerimônia/diploma; regularidade de ENADE quando pertinente.
 - Integrar o Portal GRADIP à navegação do estudante, mantendo Júpiter como sistema oficial para operações de sua competência. Não anunciar módulos futuros como disponíveis.
+- Criar área própria da CG, com competências, composição, funcionamento e comunicados/decisões públicas oficialmente autorizadas; publicar em um único destino e apontar a ele nas demais páginas.
 - Criar índice canônico de normas/edital, atendimento e FAQ. Publicar datas, versão e situação de editais; garantir responsável por manutenção, atualização e revisão semestral.
 - Preservar histórico de editais, grades e outros documentos conforme regras de guarda; o arquivo histórico não deve ser confundido com procedimento vigente.
 
