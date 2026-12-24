@@ -6,7 +6,7 @@ Para se formar, não basta somar créditos. É preciso cumprir as disciplinas, o
 
 **[Abrir a contagem de créditos](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/contagem-creditos)**
 
-A ferramenta atende ao **currículo 47012**, nas três habilitações. Escolha a habilitação e digite os créditos e as horas que aparecem no seu histórico. O gráfico mostra o que falta.
+A ferramenta atende ao **currículo 47012**, nas três habilitações. Escolha a habilitação e informe os créditos-aula das disciplinas e as horas de estágio, AAC e AEX, conforme o seu histórico e os campos disponíveis para a habilitação. O gráfico mostra o que falta.
 
 Se o seu currículo não estiver contemplado na ferramenta, use a sua matriz em [Estrutura curricular e disciplinas](../../etapa-04/textos/C03_ESTRUTURA_CURRICULAR_E_DISCIPLINAS.md).
 
@@ -16,7 +16,7 @@ O resultado ajuda a planejar. Quem confirma a conclusão do curso é o [Serviço
 
 1. No [JúpiterWeb](https://uspdigital.usp.br/jupiterweb/), veja o código do seu currículo e baixe o histórico escolar.
 2. Abra a sua matriz em [Estrutura curricular e disciplinas](../../etapa-04/textos/C03_ESTRUTURA_CURRICULAR_E_DISCIPLINAS.md).
-3. Marque as obrigatórias já cumpridas e some separadamente as optativas eletivas, as livres, os estágios e as atividades.
+3. Marque as obrigatórias já cumpridas. Some os créditos-aula das optativas eletivas e livres separadamente. Estágios, AAC e AEX são contados em horas, quando exigidos pelo currículo.
 4. Se algo que você fez não aparece no histórico, veja como registrar em [Requerimentos acadêmicos](A06_REQUERIMENTOS_ACADEMICOS.md).
 
 Um crédito-aula corresponde a 15 horas. Um crédito-trabalho, a 30 horas.

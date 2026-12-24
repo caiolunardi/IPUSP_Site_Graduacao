@@ -2,6 +2,14 @@
 
 O curso tem três habilitações: Formação de Psicólogo, Bacharelado e Licenciatura. O ingresso é sempre pela Formação de Psicólogo. As outras duas habilitações podem ser solicitadas durante o curso.
 
+## Duração do curso
+
+| Habilitação | Duração ideal | Prazo máximo |
+| --- | --- | --- |
+| Formação de Psicólogo | 10 semestres | 15 semestres |
+| Bacharelado | 8 semestres | 12 semestres |
+| Licenciatura | 10 semestres | 15 semestres |
+
 ## Formação de Psicólogo
 
 A habilitação principal oferece formação científica e profissional generalista, articulando os conhecimentos da Psicologia à atuação supervisionada em diferentes contextos, como saúde, educação, organizações, políticas públicas e comunidades.

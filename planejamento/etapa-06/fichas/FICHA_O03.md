@@ -42,3 +42,5 @@ Usar o título como título nativo WordPress, subseções hierárquicas, listas 
 Matriz 47013-0 inclui Trabalho de Pesquisa I e II; confirmar a posição no currículo e separar de IC opcional.
 
 **Revisão editorial AUD-02 (24/12/2026):** Removida frase redundante sobre participação e financiamento. A página permanece em revisão; nenhuma liberação de produção ocorreu.
+
+**Conferência complementar de 24/12/2026:** Classificação de Trabalho de Pesquisa I e II nas matrizes [47011-0](https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=47&codcur=47011&codhab=0&tipo=V), [47011-100](https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=47&codcur=47011&codhab=100&tipo=V), [47012-0](https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=47&codcur=47012&codhab=0&tipo=V) e [47012-100](https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=47&codcur=47012&codhab=100&tipo=V), diretamente conferidas (optativas eletivas no Psicólogo e obrigatórias no Bacharelado). Mantida classificação 47013 da revisão anterior, com reconferência pendente na implantação.

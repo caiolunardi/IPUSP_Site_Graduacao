@@ -143,3 +143,16 @@ O responsável autorizou incorporar as melhorias editoriais seguras, mantendo a 
 | NOV-24 | Fichas, mapa, registro e inventário coerentes com lote inicial; histórico conservado como tal. | Atualizar registros após aceite e produção. |
 
 **Nota normativa:** atualizada a confirmação dos arts. 254–258 e 263 no texto consolidado, não apenas em transcrição de 2023. Fonte da transferência externa: RG art. 77, parágrafo único. O prazo de recurso geral segue na pauta até canal local aprovado. PAPFE permanece com link ao edital atual e sem cristalizar data ambígua; ausência de reprodução da data anterior não comprova retificação. O lote não contém imagens ou vídeos não autorizados. As 37 minutas foram mantidas, mas somente 35 são candidatas ao pacote inicial.
+
+## Conferência complementar de matrizes e redação (24/12/2026)
+
+O responsável definiu o Júpiter como referência das informações curriculares do site; as regras de cálculo internas do GRADIP serão tratadas separadamente. Não se alterou o portal. Foram conferidas nesta rodada as seis matrizes 47011/47012: [47011-0](https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=47&codcur=47011&codhab=0&tipo=V), [47011-100](https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=47&codcur=47011&codhab=100&tipo=V), [47011-300](https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=47&codcur=47011&codhab=300&tipo=V); [47012-0](https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=47&codcur=47012&codhab=0&tipo=V), [47012-100](https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=47&codcur=47012&codhab=100&tipo=V), [47012-200](https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=47&codcur=47012&codhab=200&tipo=V). As três URLs 47013 ficaram indisponíveis para nova consulta pela busca web; mantidas as informações já conferidas e a confirmação do responsável, sem tratar a rota 47013-100 como regular. Revalidar as três na implantação.
+
+- C02: duração ideal e máxima por habilitação.
+- C03: AAC e AEX conforme a matriz; ausência de AAC no 47011/47013 e na Licenciatura, de AEX no 47011.
+- A07: créditos-aula para disciplinas; horas para estágio, AAC e AEX quando exigidos, conforme campos da ferramenta. Não confundir contagem auxiliar com integralização oficial.
+- O03: Trabalho de Pesquisa I e II conforme a habilitação e currículo.
+- A04 e O04: correções pontuais de redação, sem mudança de regra.
+- V03: defeito resolvido presencialmente, sem formulário, com avaliação e recolhimento pela equipe; custo zero se confirmado o defeito.
+
+Os demais textos foram confrontados com os pontos deste lote; orientações de A06, O02 e FAQ remetem à matriz e/ou ao procedimento correspondente e não precisam de alteração nesta rodada. Pendências de aceitação, produção, PPPs autorizados e CG permanecem abertas. Não foram introduzidos números internos do portal, estimativas de extensão nem anexos de trabalho.
