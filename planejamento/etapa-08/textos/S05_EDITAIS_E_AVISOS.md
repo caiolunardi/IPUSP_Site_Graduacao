@@ -21,7 +21,7 @@ Datas da edição, atualizadas em 24/12/2026. Acompanhe a fonte oficial para ret
 
 - [Formas de ingresso](../../etapa-04/textos/I01_FORMAS_DE_INGRESSO.md)
 - [Primeiros passos dos ingressantes](../../etapa-04/textos/I04_PRIMEIROS_PASSOS_DOS_INGRESSANTES.md)
-- [Estudante especial](../../etapa-04/textos/I03_ESTUDANTE_ESPECIAL.md)
+- [Estudante especial](../../etapa-04/textos/I03_ESTUDANTE_ESPECIAL.md) (sem oferta atual)
 - [Iniciação científica](../../etapa-06/textos/O03_INICIACAO_CIENTIFICA.md)
 - [Extensão universitária](../../etapa-06/textos/O04_EXTENSAO_UNIVERSITARIA.md)
 - [Intercâmbio e mobilidade](../../etapa-06/textos/O06_INTERCAMBIO_E_MOBILIDADE.md)

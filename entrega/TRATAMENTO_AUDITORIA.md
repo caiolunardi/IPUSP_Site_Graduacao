@@ -33,7 +33,7 @@
 | AUD-15 | Condicionado | C01 recupera 70 vagas, horário integral, duração e oportunidades com suporte do PPP 47013. Selecionar material audiovisual vigente e informações de infraestrutura/orientação. |
 | AUD-16 | Condicionado | I01 distingue portador de diploma e modalidades adicionais; reserva de vagas por edição. Confirmar edital de medalhistas específico de Psicologia antes de anunciar. |
 | AUD-17 | Corrigido | I02 resume cinco vagas e requisitos do edital 43/2026, incluindo histórico e seleção. S05 concentra o prazo e momento da prova. Arquivar edição e conferir retificações. |
-| AUD-18 | Pendente | I03 esclarece que seleção depende de vagas. Limite de três disciplinas do FAQ antigo não foi publicado como regra vigente; CG precisa confirmar. |
+| AUD-18 | Parcialmente resolvido | Serviço de Graduação confirmou em 24/12/2026 que o IPUSP não oferece vagas atualmente, conforme decisão da CG comunicada pelo presidente. I03/S04 refletem a situação; localização da deliberação e eventual regra futura de limite de disciplinas ainda dependem da CG. |
 | AUD-19 | Condicionado | O03 distingue Trabalho de Pesquisa I e II do currículo 47013 da IC opcional, conforme matriz; CG confirma. |
 | AUD-20 | Pendente | Tutoria Científico-Acadêmica dos ingressantes: confirmar vigência com CG; não confundir com PAP. I04 e O05 preservam espaço para a referência. |
 | AUD-21 | Pendente | C03/A06 remetem à CoC-Licenciatura quanto à ATPA, sem inventar horas. Confirmar manual, formulário e aplicabilidade por currículo ou arquivar. |
