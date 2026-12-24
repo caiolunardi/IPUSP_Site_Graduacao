@@ -14,7 +14,7 @@ Este registro começa **sem aprovações**. O merge integra a proposta de trabal
 | I04 | [Primeiros passos dos ingressantes](../planejamento/etapa-04/textos/I04_PRIMEIROS_PASSOS_DOS_INGRESSANTES.md) | A revisar | Serviço de Graduação |  |
 | A01 | [Calendário acadêmico](../planejamento/etapa-05/textos/A01_CALENDARIO_ACADEMICO.md) | A revisar | Serviço de Graduação / PRG |  |
 | A02 | [Grade horária](../planejamento/etapa-05/textos/A02_GRADE_HORARIA.md) | A revisar | Serviço de Graduação / CG |  |
-| A03 | [Matrícula e retificação](../planejamento/etapa-05/textos/A03_MATRICULA_E_RETIFICACAO.md) | A revisar | Serviço de Graduação / PRG |  |
+| A03 | [Matrícula e retificação](../planejamento/etapa-05/textos/A03_MATRICULA_E_RETIFICACAO.md) | A revisar (canal de retificação confirmado) | Serviço de Graduação / PRG | 24/12/2026: retificação pelo Júpiter, sem formulário GRADIP; janelas e demais procedimentos em revisão. |
 | A04 | [Exclusão e trancamentos](../planejamento/etapa-05/textos/A04_EXCLUSAO_E_TRANCAMENTOS.md) | A revisar (janela total confirmada) | Serviço de Graduação / CG | 24/12/2026: formulário de trancamento total aberto o ano inteiro; exclusão oficial Júpiter e complementar GRADIP confirmadas; datas locais a definir. |
 | A05 | [Cancelamento, reativação e retorno](../planejamento/etapa-05/textos/A05_CANCELAMENTO_REATIVACAO_E_RETORNO.md) | A revisar (reativação confirmada) | Serviço de Graduação / CG | 24/12/2026: reativação por e-mail até uma semana antes da primeira interação de matrícula; demais procedimentos aguardam validação. |
 | A06 | [Requerimentos acadêmicos](../planejamento/etapa-05/textos/A06_REQUERIMENTOS_ACADEMICOS.md) | A revisar | Serviço de Graduação / CG / CoC-Licenciatura e áreas competentes |  |

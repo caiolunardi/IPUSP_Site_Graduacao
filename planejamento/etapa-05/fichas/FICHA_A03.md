@@ -33,7 +33,7 @@ PRG confirma matrícula interativa, classificação das optativas, gravação e 
 
 ## Pendências antes de aprovar
 
-Validar retificação e requerimento por fase, estudantes IP e de outras unidades, canal, documentos, decisões e comunicação; eliminar instrução presencial conflitante somente após decisão. Revalidar regra de exclusão em A04; não misturar critérios PAPFE com matrícula.
+Retificação exclusivamente pelo Júpiter, sem formulário GRADIP, confirmada em 24/12/2026. Validar requerimento por fase, estudantes IP e de outras unidades, documentos, decisões e comunicação; eliminar instrução presencial conflitante somente após decisão. Revalidar regra de exclusão em A04; não misturar critérios PAPFE com matrícula.
 
 ## Inserção e manutenção
 
@@ -43,4 +43,4 @@ Usar o título como título nativo WordPress, subtítulos hierárquicos, listas 
 
 ### Condição específica desta revisão
 
-MA e responsabilidade pelo registro aparecem no FAQ de produção; uma interação consta do calendário USP 2027. Confirmar regra local de notas e fluxo IPUSP por fase; não fixar canal de retificação até validação.
+MA e responsabilidade pelo registro aparecem no FAQ de produção; uma interação consta do calendário USP 2027. Confirmar regra local de notas e fluxo IPUSP por fase. Canal de retificação definido: Júpiter. Eventual sistema de chamados futuro só será anunciado após implantação.
