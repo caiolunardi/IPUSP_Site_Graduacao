@@ -4,7 +4,7 @@ Proposta de reorganização e atualização do conteúdo da seção de Graduaç�
 
 **Situação:** proposta completa para revisão institucional. Este repositório não é o site oficial nem representa conteúdo já aprovado para publicação.
 
-**Comece aqui:** [Navegar pela página inicial proposta](planejamento/etapa-08/textos/G00_GRADUACAO.md) ou [Índice das 37 páginas para revisão](entrega/INDICE_PARA_REVISAO.md). Os links internos são clicáveis no repositório; a TI substituirá os caminhos relativos dos arquivos pelas URLs finais no WordPress. Consulte também a [revisão pós-auditoria](entrega/TRATAMENTO_AUDITORIA.md), [decisões pendentes](entrega/PENDENCIAS_DE_VALIDACAO.md) e [instruções de implantação](entrega/GUIA_WORDPRESS.md) e [proposta de menu lateral](entrega/MENU_LATERAL.md).
+**Comece aqui:** [Navegar pela página inicial proposta](planejamento/etapa-08/textos/G00_GRADUACAO.md) ou [Índice das 37 páginas para revisão](entrega/INDICE_PARA_REVISAO.md). Os links internos são clicáveis no repositório; a TI substituirá os caminhos relativos dos arquivos pelas URLs finais no WordPress. Consulte também a [revisão pós-auditoria](entrega/TRATAMENTO_AUDITORIA.md), [decisões pendentes](entrega/PENDENCIAS_DE_VALIDACAO.md) e [instruções de implantação](entrega/GUIA_WORDPRESS.md) e [proposta de menu lateral](entrega/MENU_LATERAL.md). Para a última curadoria, consulte [mídias e documentos](entrega/INVENTARIO_MIDIAS_E_DOCUMENTOS.md) e a [conferência de links](entrega/CONFERENCIA_LINKS.md).
 
 **Limite da proposta:** preparar e organizar conteúdo para o tema WordPress institucional já definido, sem alterar sua interface, identidade visual, componentes ou responsividade.
 

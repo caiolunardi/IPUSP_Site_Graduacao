@@ -42,3 +42,10 @@ Confirmar tratamento dos diplomas da transição e de egressos antigos, prazo e 
 Usar título nativo do WordPress, subtítulos hierárquicos, listas e links descritivos. Não inserir esta ficha na página pública. Designar responsáveis pela revisão de regras, procedimentos, sistemas e mensagens vigentes.
 
 **Revisão editorial de 24/12/2026:** as alterações e condições de aceite estão na [matriz de tratamento da auditoria](../../../entrega/TRATAMENTO_AUDITORIA.md). A página continua sendo proposta, sujeita à validação institucional.
+
+
+## Curadoria de mídias e links (24/12/2026)
+
+Conferência de 24/12: NetunoWeb público aponta para os serviços oficiais de diplomas Alumni e autenticação digital no Portal de Serviços da USP. Links inseridos no texto; aberturas estáticas verificadas por consulta pública, sem submissão de dados ou autenticação. O verificador MEC continua sem resposta verificável; não acrescentar link direto até confirmação.
+
+[Inventário de mídias e documentos](../../../entrega/INVENTARIO_MIDIAS_E_DOCUMENTOS.md) · [Conferência de links](../../../entrega/CONFERENCIA_LINKS.md).

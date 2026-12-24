@@ -21,6 +21,14 @@ A estrutura curricular articula os fundamentos da Psicologia, conhecimentos de o
 
 Durante a graduação, é possível participar de pesquisas, projetos de extensão e monitorias. Os estágios supervisionados são realizados em diferentes campos de prática, como o Centro Escola do Instituto de Psicologia (CEIP) e instituições externas.
 
+## Conheça o curso em vídeo
+
+- [Psicologia na USP – São Paulo](https://www.youtube.com/watch?v=HenXvhA_oeY) (Pró-Reitoria de Graduação).
+- [O curso de Psicologia da USP](https://www.youtube.com/watch?v=NvyQioqUOLo).
+- [Por que Psicologia?](https://www.youtube.com/watch?v=WeafAHoQoOI).
+- [Experiências no Instituto de Psicologia](https://www.youtube.com/watch?v=oo9hCo0z9ng).
+- [A vida no Instituto de Psicologia](https://www.youtube.com/watch?v=JgWNRwQD06g).
+
 ## Leia mais sobre o curso
 
 - [Formação e habilitações](C02_FORMACAO_E_HABILITACOES.md)

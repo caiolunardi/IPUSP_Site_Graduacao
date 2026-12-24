@@ -10,6 +10,8 @@ Este é o ponto de entrada para revisar o novo conteúdo. Leia os links de texto
 - [Mapa dos links internos por página](MAPA_DE_LINKS_INTERNOS.md)
 - [Auditoria editorial da proposta](../planejamento/etapa-08/AUDITORIA_EDITORIAL.md)
 - [Guia de implantação em WordPress](GUIA_WORDPRESS.md)
+- [Inventário de mídias e documentos](INVENTARIO_MIDIAS_E_DOCUMENTOS.md)
+- [Conferência atual dos links](CONFERENCIA_LINKS.md)
 
 ## Como revisar
 

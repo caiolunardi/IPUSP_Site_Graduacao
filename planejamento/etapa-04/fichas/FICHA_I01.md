@@ -32,3 +32,10 @@ Revisar os editais vigentes na data da implantação. Confirmar se haverá edita
 ### Condição específica desta revisão
 
 ENEM-USP 2027 admite portadores de diploma reconhecido e exige ENEM da edição; conferir regras da modalidade na fonte https://www.fuvest.br/enem-usp/. Não anunciar vaga de medalhista sem edital para Psicologia.
+
+
+## Curadoria de mídias e links (24/12/2026)
+
+O vídeo explicativo antigo de ingresso apresentou 404 no oEmbed; não migrou. Mantidos os links oficiais de seleção. A campanha ENEMUSP_2022 não será republicada.
+
+[Inventário de mídias e documentos](../../../entrega/INVENTARIO_MIDIAS_E_DOCUMENTOS.md) · [Conferência de links](../../../entrega/CONFERENCIA_LINKS.md).

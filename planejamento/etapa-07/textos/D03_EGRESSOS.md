@@ -11,7 +11,7 @@ O [Alumni USP](https://alumni.usp.br/) reúne pessoas que concluíram sua forma�
 - Endereço de e-mail Alumni e acesso a recursos acadêmicos da USP.
 - Consulta a documentos acadêmicos disponibilizados nos sistemas da Universidade.
 
-Acesse o portal e siga as instruções de cadastro ou ativação do seu vínculo. Para dificuldades de acesso, consulte as [perguntas frequentes do Alumni USP](https://alumni.usp.br/faq/). Conheça também os [serviços e benefícios da plataforma](https://alumni.usp.br/vantagem/).
+Acesse o [Portal de Serviços da USP](https://portalservicos.usp.br/) e siga as [orientações de cadastro ou recadastro no Alumni USP](https://alumni.usp.br/como-se-cadastrar-ou-recadastrar-no-novo-servico-alumni-usp/). Para dificuldades de acesso, consulte as [perguntas frequentes do Alumni USP](https://alumni.usp.br/faq/). Conheça também os [serviços e benefícios da plataforma](https://alumni.usp.br/vantagem/).
 
 ## Documentos acadêmicos
 

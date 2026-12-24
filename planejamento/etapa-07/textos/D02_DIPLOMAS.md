@@ -10,7 +10,7 @@ A USP passou a emitir os diplomas de graduação exclusivamente em formato digit
 
 ## Como acessar o diploma digital
 
-1. Acesse o [Alumni USP](https://alumni.usp.br/) e entre na plataforma. Se necessário, siga as instruções de cadastro ou ativação.
+1. Acesse o [serviço de diplomas do Alumni USP](https://portalservicos.usp.br/alumni/diploma-virtual?codmnu=12930) no Portal de Serviços da USP. Se necessário, siga as [orientações de cadastro ou recadastro do Alumni USP](https://alumni.usp.br/como-se-cadastrar-ou-recadastrar-no-novo-servico-alumni-usp/).
 2. Procure o serviço de diplomas e selecione o documento correspondente à habilitação concluída.
 3. Quando disponibilizados, faça o download dos arquivos e guarde-os em local seguro.
 
@@ -27,8 +27,8 @@ O diploma virtual certificado, oferecido pela USP antes da adoção do documento
 
 ## Como confirmar a autenticidade
 
-- Para diplomas digitais, utilize o código ou QR Code apresentado no documento para consultar a validação disponibilizada pela instituição. O verificador do MEC confere a estrutura do XML; para confirmar a autenticidade do diploma, use o código ou QR Code do documento.
-- Para diplomas tradicionais, consulte as [orientações de confirmação de autenticidade da Secretaria Geral](https://sites.usp.br/secretariageral/registro-de-diplomas/confirmacao-de-autenticidade-de-diploma/), que encaminham ao serviço oficial de consulta.
+- Para diplomas digitais, utilize o código ou QR Code apresentado no documento ou consulte o [serviço de autenticação de diplomas digitais da USP](https://portalservicos.usp.br/iddigital?codmnu=11255). O verificador do MEC confere a estrutura do XML; para confirmar a autenticidade do diploma, use o código ou QR Code do documento.
+- Para diplomas tradicionais, consulte as [orientações de confirmação de autenticidade da Secretaria Geral](https://sites.usp.br/secretariageral/registro-de-diplomas/confirmacao-de-autenticidade-de-diploma/), ou acesse diretamente a [consulta pública de registro do diploma no NetunoWeb](https://uspdigital.usp.br/netunoweb/ntwPublicoRlConfirmaDiploma.jsp?codmnu=7071).
 
 Não envie documentos ou dados acadêmicos a serviços de verificação não oficiais.
 

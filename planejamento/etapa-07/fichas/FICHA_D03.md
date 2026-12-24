@@ -37,3 +37,10 @@ Validar se haverá seção de memória das turmas, o responsável por ela, sua f
 Usar título nativo do WordPress, subtítulos hierárquicos, listas e links descritivos. Não inserir esta ficha na página pública. Designar responsáveis pela revisão de regras, procedimentos, sistemas e mensagens vigentes.
 
 **Revisão editorial de 24/12/2026:** as alterações e condições de aceite estão na [matriz de tratamento da auditoria](../../../entrega/TRATAMENTO_AUDITORIA.md). A página continua sendo proposta, sujeita à validação institucional.
+
+
+## Curadoria de mídias e links (24/12/2026)
+
+O guia oficial do Alumni informa integração ao Portal de Serviços da USP desde novembro de 2025. Inseridos os links do portal e do guia de cadastro/recadastro, sem reproduzir o formulário nem presumir acesso autenticado.
+
+[Inventário de mídias e documentos](../../../entrega/INVENTARIO_MIDIAS_E_DOCUMENTOS.md) · [Conferência de links](../../../entrega/CONFERENCIA_LINKS.md).
