@@ -1,0 +1,41 @@
+# Ficha editorial — A01 Calendário acadêmico
+
+**Não publicar esta ficha no site.** Texto: [A01_CALENDARIO_ACADEMICO.md](../textos/A01_CALENDARIO_ACADEMICO.md).
+
+| Campo | Informação |
+| --- | --- |
+| Destino proposto | `/graduacao/vida-academica/calendario/` (endereço definitivo a confirmar) |
+| Origem | P06, P24 |
+| Público | Alunos, ingressantes e interessados em prazos |
+| Responsável editorial sugerido | Serviço de Graduação / PRG |
+| Situação | Proposta para validação institucional |
+| Conferência | 23/12/2026, horário de São Paulo |
+
+## Fontes e verificação
+
+Calendário PRG 2027 confirmado novamente na fonte oficial; conservar as duas edições do modelo. A edição 2027 está acessível em PDF, com exclusão, matrícula e prazos definidos por Unidade. Menus Júpiter 2026/2027 conferidos. Não repetir datas em outras páginas. As duas telas de arquivos foram abertas, mas não se compararam bytes dos PDFs incorporados; o PDF PRG é a fonte principal.
+
+- [Calendário PRG 2027](https://prg.usp.br/wp-content/uploads/Calendario-Escolar-2027.pdf)
+- [JúpiterWeb](https://uspdigital.usp.br/jupiterweb/)
+
+## Links internos a resolver na entrega
+
+| Rótulo no texto | Destino |
+| --- | --- |
+| Matrícula e retificação | A03 |
+| Grade horária | A02 |
+| Exclusão e trancamentos | A04 |
+| Editais e avisos | S05 |
+| Comunicados e deliberações da Comissão de Graduação | S07 |
+| Serviço de Graduação | S01 |
+| edital do respectivo processo seletivo | I01/I02 |
+
+Resolver no índice final; não criar hiperlinks fictícios ou publicar conteúdo enquanto a informação e os destinos estiverem pendentes. Links a fontes e serviços externos não equivalem a teste autenticado nem a aprovação institucional.
+
+## Pendências antes de aprovar
+
+Confirmar edição na implantação, prazos locais e eventual arquivo histórico; reavaliar calendário antes de cada semestre.
+
+## Inserção e manutenção
+
+Usar o título como título nativo WordPress, subtítulos hierárquicos, listas e links descritivos. O texto não inclui esta ficha. Manter somente a página canônica do assunto; revisar quando houver mudança na regra, fluxo, oferta ou canal, e antes do semestre pertinente. Designar titular e substituto para manutenção.
