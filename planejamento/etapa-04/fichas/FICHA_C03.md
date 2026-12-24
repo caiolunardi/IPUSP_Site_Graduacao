@@ -19,7 +19,9 @@
 | Rótulo no texto | Destino |
 | --- | --- |
 | Serviço de Graduação | S01 |
+| Confirme a matriz 47013-100 com o Serviço de Graduação | S01 |
 | Estágios curriculares | O01 |
+| CoC-Licenciatura | S03 |
 | Requerimentos acadêmicos | A06 |
 | Grade horária | A02 |
 | Créditos e acompanhamento curricular | A07 |
@@ -35,3 +37,5 @@
 ### Condição específica desta revisão
 
 PPP 47013, item 7: extinção de AAC no 47013 e 60 h no 47012, Formação de Psicólogo/Bacharelado. Coortes 2022–2026 inferidas; confirmar com a CG. ATPA/PCC apenas com posição da CoC; não publicar totais em conflito nem PPPs sem autorização.
+
+**Revisão editorial AUD-02 (24/12/2026):** Link 47013-100 retirado da tabela até correção/revalidação do título divergente no Júpiter; encaminhamento explícito ao Serviço de Graduação. CoC-Licenciatura tem link. Não recalcular regras por inferência. A página permanece em revisão; nenhuma liberação de produção ocorreu.

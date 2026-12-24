@@ -26,7 +26,6 @@
 | Rótulo no texto | Destino |
 | --- | --- |
 | Estrutura curricular e disciplinas | C03 |
-| Comunicados e deliberações da CG | S07 |
 | Serviço de Graduação | S01 |
 
 ## Pendências antes de aprovar
@@ -40,3 +39,5 @@ Usar o título como título nativo WordPress, subtítulos hierárquicos, listas 
 **Revisão editorial de 24/12/2026:** as alterações e condições de aceite estão na [matriz de tratamento da auditoria](../../../entrega/TRATAMENTO_AUDITORIA.md). A página continua sendo proposta, sujeita à validação institucional.
 
 **Recuperação:** Res. 3583/1989 (arts. 1–4) e 4076/1994 (exceção a critério da Unidade) localizadas e consultadas; não confundir a recuperação com avaliação consecutiva revogada pela Res. 8696/2024.
+
+**Revisão editorial AUD-02 (24/12/2026):** Normas de revisão de provas e exercícios domiciliares com links primários; retirada de S07 até comunicado real. MEC antigo e alternativa gov.br não validados diretamente (desafio); reconfirmar com TI. A página permanece em revisão; nenhuma liberação de produção ocorreu.

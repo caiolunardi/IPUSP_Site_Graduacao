@@ -150,3 +150,7 @@ A07 e S02 incluem os links oficiais das Resoluções CoG 3583/1989 (recuperaçã
 ## Confirmação do canal de segunda via BUSP (24/12/2026)
 
 V03 passa a ligar diretamente ao [Portal GRADIP](https://gradip-plataforma-beta.gradip-usp.workers.dev/), que já constava entre os destinos externos: substitui uma remissão interna de navegação por um acesso direto a destino existente. O responsável confirmou o formulário; teste funcional em produção ainda necessário. Não houve mudança na quantidade de URLs HTTPS distintas.
+
+## Candidata pós-AUD-02 (24/12/2026)
+
+Conferidos estruturalmente os 37 textos de trabalho, incluindo duas minutas retidas: 200 ocorrências de links relativos válidos, 112 endereços HTTPS distintos e 3 destinos mailto distintos. A parte ativa contém 35 páginas; nenhum link relativo aponta a O02 ou S07. O02 aponta à página institucional anterior, consultada diretamente. Foram retirados os seis links de vídeo até a autorização, e o endereço 47013-100 com identificação divergente; os links externos novos foram verificados em fonte oficial quando acessíveis. O PDF de AEX oficial abriu e confirma o Júpiter; as normas de exercícios domiciliares e revisão de provas foram localizadas nas versões atuais; o horário ENEM-USP foi conferido em indexação FUVEST. O endereço alternativo MEC apresentou desafio, por isso não substitui automaticamente o anterior. Não houve nova varredura HTTP integral, autenticação nem testes de serviço. Conferir links no lançamento.

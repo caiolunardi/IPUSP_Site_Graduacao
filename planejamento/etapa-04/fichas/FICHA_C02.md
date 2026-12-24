@@ -24,3 +24,5 @@
 Confirmar com o Serviço de Graduação e CoC os requisitos, janela e canal de abertura das habilitações por currículo, inclusive eventual situação após a conclusão, antes da publicação de A06. Validar a descrição de atuação da Licenciatura. Redirecionar o endereço antigo /habilitacoes-graduacao/ para C02, em vez de deixar duas respostas indexadas.
 
 **Revisão editorial de 24/12/2026:** as alterações e condições de aceite estão na [matriz de tratamento da auditoria](../../../entrega/TRATAMENTO_AUDITORIA.md). A página continua sendo proposta, sujeita à validação institucional.
+
+**Revisão editorial AUD-02 (24/12/2026):** Redação direta; não amplia competências profissionais. A página permanece em revisão; nenhuma liberação de produção ocorreu.

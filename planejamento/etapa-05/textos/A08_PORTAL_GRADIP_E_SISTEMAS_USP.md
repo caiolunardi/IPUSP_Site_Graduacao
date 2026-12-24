@@ -1,37 +1,41 @@
 # Portal GRADIP e sistemas USP
 
-O GRADIP é o portal de serviços do Instituto de Psicologia. O JúpiterWeb é o sistema acadêmico da graduação da USP. Use cada um de acordo com o que precisa fazer.
+O GRADIP recebe os pedidos feitos ao Serviço de Graduação do IPUSP. A matrícula, as notas e o histórico ficam no JúpiterWeb, que é o sistema da USP.
 
 ## Portal de Serviços dos Alunos (GRADIP)
 
-**[Acessar o Portal de Serviços dos Alunos](https://gradip-plataforma-beta.gradip-usp.workers.dev/)**
+**[Abrir o GRADIP](https://gradip-plataforma-beta.gradip-usp.workers.dev/)**
 
-O Portal de Serviços dos Alunos concentra os pedidos digitais ao Serviço de Graduação. Escolha o requerimento, siga as instruções do formulário e acompanhe o protocolo. Os serviços sujeitos a prazos têm períodos próprios de solicitação. Veja [Requerimentos acadêmicos](A06_REQUERIMENTOS_ACADEMICOS.md) para conhecer os pedidos. Se você já tem um protocolo anterior à implantação do novo portal, fale com o [Serviço de Graduação](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) para saber como acompanhá-lo.
+Para fazer um pedido, entre com o seu **e-mail USP**, pelo botão do Google. Se o portal não reconhecer o seu cadastro, fale com o [Serviço de Graduação](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).
 
-### Consultas e ferramentas do GRADIP
+| Pedido | Orientações |
+| --- | --- |
+| Exclusão de disciplinas, no período complementar | [Exclusão e trancamentos](A04_EXCLUSAO_E_TRANCAMENTOS.md) |
+| Trancamento parcial ou total | [Exclusão e trancamentos](A04_EXCLUSAO_E_TRANCAMENTOS.md) |
+| Abertura de Bacharelado ou Licenciatura | [Requerimentos acadêmicos](A06_REQUERIMENTOS_ACADEMICOS.md) |
+| Colação de grau | [Conclusão e colação de grau](../../etapa-07/textos/D01_CONCLUSAO_E_COLACAO_DE_GRAU.md) |
+| Segunda via do BUSP por perda, roubo ou furto | [Cartão USP e BUSP](../../etapa-06/textos/V03_CARTAO_USP_E_BUSP.md) |
 
-- [Grade horária visual](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/grade-aluno): visualize a oferta publicada por dia e horário; sem grade publicada, consulte as turmas no Júpiter.
-- [Contagem de créditos](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/contagem-creditos): acompanhe o progresso curricular do 47012 nas três habilitações.
+Depois de enviar, acompanhe em "Meus pedidos", no próprio portal. Se você tem um protocolo antigo, de antes do novo portal, pergunte por ele ao Serviço de Graduação.
 
-Mais informações: [Grade horária](A02_GRADE_HORARIA.md) e [Créditos e acompanhamento curricular](A07_CREDITOS_E_ACOMPANHAMENTO_CURRICULAR.md).
+Ferramentas de consulta:
+
+- [Grade horária visual](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/grade-aluno). Veja [como usar](A02_GRADE_HORARIA.md).
+- [Contagem de créditos](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/contagem-creditos), para o currículo 47012. Veja [como usar](A07_CREDITOS_E_ACOMPANHAMENTO_CURRICULAR.md).
 
 ## JúpiterWeb
 
-**[Acessar o JúpiterWeb](https://uspdigital.usp.br/jupiterweb/)**
+**[Abrir o JúpiterWeb](https://uspdigital.usp.br/jupiterweb/)**
 
-Sistema acadêmico da graduação da USP. Consulte disciplinas, turmas e calendários na área pública; entre na área restrita para matrícula, histórico, notas e documentos disponíveis para seu perfil.
+Sem senha, você consulta disciplinas, turmas e calendários. Com o número USP e a Senha Única, faz a matrícula, vê notas e emite histórico e atestados.
 
-## Conta USP e Senha Única
-
-- [Orientações de primeiro acesso — PRG](https://prg.usp.br/jupiterweb-primeiro-acesso/)
-- [Gerenciar a Senha Única](https://id.usp.br/)
-
-Use sua conta institucional para os serviços que exigem identificação. Não compartilhe senha ou códigos de acesso.
+- [Primeiro acesso ao JúpiterWeb](https://prg.usp.br/jupiterweb-primeiro-acesso/)
+- [Criar ou recuperar a Senha Única](https://id.usp.br/)
 
 ## e-Disciplinas
 
-[Acessar o e-Disciplinas (Moodle USP)](https://edisciplinas.usp.br/), ambiente de apoio às atividades de ensino das disciplinas que utilizam esse recurso.
+O [e-Disciplinas](https://edisciplinas.usp.br/) é o Moodle da USP. Os professores que usam o sistema publicam ali textos, tarefas e avisos da turma.
 
 ## Precisa de ajuda?
 
-Para dúvidas sobre o procedimento acadêmico ou o acesso aos serviços do IPUSP, dê preferência ao WhatsApp. Veja os canais e horários em [Serviço de Graduação e documentos](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).
+Fale com o [Serviço de Graduação](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md), de preferência pelo WhatsApp. Não envie sua senha a ninguém.

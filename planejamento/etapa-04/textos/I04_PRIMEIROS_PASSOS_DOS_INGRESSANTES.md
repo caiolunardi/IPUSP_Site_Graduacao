@@ -1,6 +1,6 @@
 # Primeiros passos dos ingressantes
 
-Bem-vindo ao Instituto de Psicologia da USP! Depois da convocação, você precisa concluir as etapas de ingresso, criar sua conta institucional e acompanhar a matrícula nas disciplinas.
+Boas-vindas ao Instituto de Psicologia da USP! Depois da convocação, você precisa concluir as etapas de ingresso, criar sua conta institucional e acompanhar a matrícula nas disciplinas.
 
 ## 1. Conclua a matrícula de ingresso
 
@@ -16,7 +16,7 @@ Os prazos e os requisitos específicos dependem da modalidade e da chamada. Para
 
 ## 2. Crie sua Senha Única e seu e-mail institucional
 
-Siga as instruções recebidas da USP para acessar sua conta, utilizando seu Número USP. A Senha Única permite acessar os sistemas institucionais, e o endereço de e-mail USP é um canal importante de comunicação acadêmica.
+Siga as instruções recebidas da USP para acessar sua conta, utilizando seu Número USP. A Senha Única permite acessar os sistemas institucionais, e o e-mail USP é usado para receber avisos acadêmicos e acessar o Portal GRADIP.
 
 [Orientações oficiais de primeiro acesso, Senha Única e e-mail USP](https://prg.usp.br/jupiterweb-primeiro-acesso/)
 

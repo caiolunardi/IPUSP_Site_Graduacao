@@ -17,6 +17,7 @@
 | Rótulo no texto | Destino |
 | --- | --- |
 | Editais e avisos | S05 |
+| Formas de ingresso | I01 |
 
 ## Pendências
 
@@ -27,3 +28,5 @@ Obter registro formal da decisão da CG de suspender a oferta atual. Em caso de 
 ### Condição específica desta revisão
 
 Situação atual sem vagas confirmada pelo responsável em 24/12/2026. Não inferir extinção permanente. Limite local de três disciplinas só precisa ser definido se a oferta for retomada; a ausência de matrícula como ouvinte foi confirmada pelo responsável em 24/12/2026; a deliberação formal sobre a oferta continua pendente. Não anunciar calendário de seleção inexistente.
+
+**Revisão editorial AUD-02 (24/12/2026):** Versão curta, sem anunciar seleção inexistente. Não afirma extinção da modalidade geral. Manter deliberação local na pauta. A página permanece em revisão; nenhuma liberação de produção ocorreu.

@@ -31,7 +31,6 @@ Em 24/12/2026, o responsável também confirmou o [WhatsApp institucional](https
 | Calendário acadêmico | A01 |
 | Serviço de Graduação e documentos | S01 |
 | Editais e avisos | S05 |
-| Comunicados e deliberações da CG | S07 |
 | Grade horária | A02 |
 | Portal GRADIP e sistemas USP | A08 |
 | Apresentação | C01 |
@@ -46,7 +45,6 @@ Em 24/12/2026, o responsável também confirmou o [WhatsApp institucional](https
 | Exclusão e trancamentos | A04 |
 | Cancelamento, reativação e retorno | A05 |
 | Estágios curriculares | O01 |
-| Estágios não obrigatórios | O02 |
 | Bolsas de formação | O07 |
 | Iniciação científica | O03 |
 | Intercâmbio e mobilidade | O06 |
@@ -74,3 +72,5 @@ Usar título nativo WordPress, subtítulos hierárquicos e links descritivos; de
 ### Condição específica desta revisão
 
 Oito atalhos iniciais; três URLs diretas GRADIP e o WhatsApp institucional. Exigir grade oficial e contagem homologada; revisar rótulo 47012 simultaneamente com A07/A08 caso outros currículos sejam implantados. S07 condicionado ao primeiro comunicado.
+
+**Revisão editorial AUD-02 (24/12/2026):** Sete atalhos nesta versão; S07 não publicado e acesso removido. Estágios não obrigatórios aponta à página atual, sem redirecionamento até proposta da Área. Grade e créditos só após homologação portal. A página permanece em revisão; nenhuma liberação de produção ocorreu.

@@ -36,3 +36,5 @@ Validar calendário e materiais locais de recepção antes de publicar. Verifica
 ### Condição específica desta revisão
 
 Validar se a Tutoria Científico-Acadêmica dos ingressantes permanece ativa; caso confirmada, incluir aqui com referência em O05.
+
+**Revisão editorial AUD-02 (24/12/2026):** Orientação de e-mail USP para acesso ao GRADIP, dependente da homologação do fluxo de ingresso. A página permanece em revisão; nenhuma liberação de produção ocorreu.

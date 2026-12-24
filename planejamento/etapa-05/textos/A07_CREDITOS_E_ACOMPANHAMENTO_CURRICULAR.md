@@ -1,34 +1,48 @@
 # Créditos e acompanhamento curricular
 
-Saber quantos créditos você acumulou é apenas parte da conferência para concluir o curso. É preciso cumprir também as disciplinas e as demais exigências do seu currículo e habilitação.
+Para se formar, não basta somar créditos. É preciso cumprir as disciplinas, os estágios e as atividades que o seu currículo exige em cada habilitação.
 
-## Ferramenta de contagem de créditos do GRADIP
+## Contagem de créditos do GRADIP
 
-**[Acessar a contagem de créditos](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/contagem-creditos)**
+**[Abrir a contagem de créditos](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/contagem-creditos)**
 
-A ferramenta atende atualmente às três habilitações do currículo 47012. Selecione a sua habilitação e informe os créditos e as horas a partir dos registros acadêmicos; o gráfico mostra o que foi cumprido e o que falta. Quem está vinculado a outro currículo deve usar a matriz correspondente no Júpiter, sem aplicar a regra do 47012. A contagem serve para planejamento e não substitui a conferência de integralização pelo Serviço de Graduação.
+A ferramenta atende ao **currículo 47012**, nas três habilitações. Escolha a habilitação e digite os créditos e as horas que aparecem no seu histórico. O gráfico mostra o que falta.
 
-## Entenda os créditos
+Se o seu currículo não estiver contemplado na ferramenta, use a sua matriz em [Estrutura curricular e disciplinas](../../etapa-04/textos/C03_ESTRUTURA_CURRICULAR_E_DISCIPLINAS.md).
 
-Na USP, um crédito-aula corresponde a 15 horas e um crédito-trabalho corresponde a 30 horas no período letivo. Há também outros componentes curriculares, de acordo com o projeto pedagógico do curso.
+O resultado ajuda a planejar. Quem confirma a conclusão do curso é o [Serviço de Graduação](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).
 
-## Como conferir seu progresso
+## Como conferir o que falta
 
-1. Acesse o [JúpiterWeb](https://uspdigital.usp.br/jupiterweb/) e confira seu currículo, habilitação e registros acadêmicos.
-2. Consulte [Estrutura curricular e disciplinas](../../etapa-04/textos/C03_ESTRUTURA_CURRICULAR_E_DISCIPLINAS.md) para identificar as exigências correspondentes à sua matriz.
-3. Compare disciplinas obrigatórias, optativas e demais componentes exigidos com o que já está registrado.
-4. Se houver divergência ou atividade ainda não reconhecida, consulte [Requerimentos acadêmicos](A06_REQUERIMENTOS_ACADEMICOS.md) ou procure o [Serviço de Graduação](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).
+1. No [JúpiterWeb](https://uspdigital.usp.br/jupiterweb/), veja o código do seu currículo e baixe o histórico escolar.
+2. Abra a sua matriz em [Estrutura curricular e disciplinas](../../etapa-04/textos/C03_ESTRUTURA_CURRICULAR_E_DISCIPLINAS.md).
+3. Marque as obrigatórias já cumpridas e some separadamente as optativas eletivas, as livres, os estágios e as atividades.
+4. Se algo que você fez não aparece no histórico, veja como registrar em [Requerimentos acadêmicos](A06_REQUERIMENTOS_ACADEMICOS.md).
 
-O período ideal calculado pelo Júpiter considera seu progresso nas disciplinas e ajuda na escolha de turmas durante a matrícula interativa.
+Um crédito-aula corresponde a 15 horas. Um crédito-trabalho, a 30 horas.
 
-[Como consultar o período ideal de matrícula — PRG](https://prg.usp.br/alunos-2/jupiter-web-em-videos/como-consultar-seu-periodo-ideal-pm/).
+O "período ideal" calculado pelo Júpiter influencia a disputa por vagas na matrícula. A PRG explica [como consultar o seu](https://prg.usp.br/alunos-2/jupiter-web-em-videos/como-consultar-seu-periodo-ideal-pm/).
 
 ## Notas e frequência
 
-Para aprovação em uma disciplina, é necessário obter nota final de pelo menos 5,0 e frequência mínima de 70%, conforme o Regimento Geral da USP.
+Você é aprovado com nota final a partir de 5,0 e frequência mínima de 70% na disciplina.
 
 ### Recuperação
 
-Se não obteve nota suficiente para aprovação, pode fazer recuperação quando ela estiver prevista no programa da disciplina, desde que tenha obtido nota final de pelo menos 3,0 e a frequência mínima exigida. As datas, atividades e critérios de avaliação são informados no programa da disciplina e no calendário acadêmico, nos termos da [Resolução CoG nº 3583/1989](https://leginf.usp.br/resolucoes/resolucao-cog-no-3583-de-29-de-setembro-de1989/).
+Pode fazer recuperação quem ficou com nota final entre 3,0 e 4,9 e teve a frequência mínima. O programa da disciplina informa como ela será feita. Se a disciplina não oferecer recuperação, o programa precisa dizer isso e justificar.
 
-Quando estiver perto de concluir, confira as orientações em [Conclusão e colação de grau](../../etapa-07/textos/D01_CONCLUSAO_E_COLACAO_DE_GRAU.md).
+As datas estão no [Calendário acadêmico](A01_CALENDARIO_ACADEMICO.md).
+
+### Revisão de prova ou trabalho escrito
+
+Peça a revisão ao professor responsável. Ela é feita na sua presença. Depois dela, cabe recurso ao Conselho do Departamento apenas para apontar questões formais ou suspeição.
+
+### Preciso me afastar ou justificar uma falta
+
+Atestado médico não abona faltas automaticamente. Em situações previstas na norma, é possível solicitar o regime de exercícios domiciliares. Ele depende da compatibilidade das atividades com o afastamento e não se aplica a todas as disciplinas, como estágios e atividades práticas.
+
+Procure o [Serviço de Graduação](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) no começo do afastamento. O regime não vale para o período anterior ao pedido. Nas hipóteses de maternidade, paternidade ou adoção, o prazo para requerer o regime é de 15 dias a partir do fato ou documento previsto na resolução. Casos de enfermidade psiquiátrica são analisados individualmente pela CG. Pergunte à equipe como entregar o atestado e não o envie pelo WhatsApp.
+
+O abono de faltas existe nas hipóteses específicas da norma. Para guarda religiosa, solicite ao Serviço de Graduação da Unidade responsável pela disciplina, com antecedência, a atividade alternativa; informe os dias de impedimento.
+
+**Normas:** [Resolução CoG 3583/1989](https://leginf.usp.br/resolucoes/resolucao-cog-no-3583-de-29-de-setembro-de1989/), [Resolução 8995/2026](https://leginf.usp.br/resolucoes/resolucao-no-8995-de-03-de-julho-de-2026/) e [Resolução CoG 8754/2025](https://leginf.usp.br/resolucoes/resolucao-cog-no-8754-de-26-de-fevereiro-de-2025-copy/).

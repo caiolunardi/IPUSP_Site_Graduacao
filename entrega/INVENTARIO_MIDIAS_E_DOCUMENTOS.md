@@ -32,7 +32,7 @@ Os títulos e canais abaixo foram consultados no ponto de metadados oEmbed do Yo
 | P01 | [Infraestrutura Física do IPUSP 2022](https://www.youtube.com/watch?v=S1XwODFRPX8) | 200; IP Comunica | C01 — experiências (se aprovado) | Reserva editorial — infraestrutura de 2022; conferir se ainda representa o IPUSP |
 | P21 | [A Vida Estudantil no IPUSP](https://www.youtube.com/watch?v=y9_huaf3McA) | 200; Instituto de Psicologia da USP | V02 — abertura | Selecionado como link complementar; verificar conteúdo, autorização e acessibilidade antes da publicação |
 
-A seleção inicial está inserida em C01 (cinco links) e V02 (um link). Os outros catorze vídeos disponíveis ficam catalogados como reserva, sem perda da referência. O vídeo explicativo antigo de ingresso não integra a proposta. Os endereços YouTube foram normalizados para `https://www.youtube.com/watch?v=…` preservando cada ID, sem dependência de playlist ou timestamp; os destinos de conteúdo são os mesmos.
+Após a AUD-02, a seleção inicial (cinco vídeos para C01 e um para V02) permanece somente neste inventário. Os links foram retirados dos textos candidatos até verificação integral, autorização e acessibilidade. Os outros catorze vídeos disponíveis ficam catalogados como reserva, sem perda da referência. O vídeo explicativo antigo de ingresso não integra a proposta. Os endereços YouTube foram normalizados para `https://www.youtube.com/watch?v=…` preservando cada ID, sem dependência de playlist ou timestamp; os destinos de conteúdo são os mesmos.
 
 ## 2. Imagens
 
@@ -99,3 +99,4 @@ O [inventário comparativo](../planejamento/INVENTARIO_COMPARATIVO.md) e o [regi
 - **S01:** dados atualizados de atendimento e equipe ainda dependem do Serviço de Graduação; sem fotografia individual.
 
 A [conferência de links e destinos](CONFERENCIA_LINKS.md) registra os resultados das consultas públicas; o [registro de pendências](PENDENCIAS_DE_VALIDACAO.md) conserva as decisões institucionais que ainda dependem dos responsáveis.
+**Disposição do lote inicial após AUD-02:** nenhuma imagem ou vídeo será inserido até autorização e verificação. Materiais de O02 permanecem no site atual até proposta da área, sem migração ou redirecionamento.

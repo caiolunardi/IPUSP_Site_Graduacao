@@ -42,3 +42,5 @@ Usar o título como título nativo WordPress, subseções hierárquicas, listas 
 ### Condição específica desta revisão
 
 Editais IP/CG/09/2026 e PAP 01/2027: oito e dez horas semanais, respectivamente; PAP a partir do segundo ano. Valores e períodos no edital/S05, não repetir valores na página estável.
+
+**Revisão editorial AUD-02 (24/12/2026):** Removido círculo entre editais e formulário; edital de monitoria é destino direto, formulário e lista de projetos só quando publicados; atualizar edição. A página permanece em revisão; nenhuma liberação de produção ocorreu.

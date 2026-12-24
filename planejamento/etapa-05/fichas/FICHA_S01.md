@@ -23,10 +23,10 @@ Página de produção acessada: informa atendimento 14h–18h desde 09/02/2026, 
 
 | Rótulo no texto | Destino |
 | --- | --- |
-| Diplomas | D02 |
 | Requerimentos acadêmicos | A06 |
+| Conclusão e colação de grau | D01 |
+| Diplomas | D02 |
 | Matrícula e retificação | A03 |
-| Estágios não obrigatórios | O02 |
 
 ## Pendências antes de aprovar
 
@@ -41,3 +41,5 @@ Usar o título como título nativo WordPress, subtítulos hierárquicos, listas 
 ### Condição específica desta revisão
 
 Endereço Bloco G, 1º andar, sala 14 e horário 14h–18h ratificados pelo Serviço de Graduação. O modelo de atendimento online do antigo Painel de Solicitações (arquivo PainelAtendimento.html e configuração ATENDIMENTO_ONLINE) foi usado como referência de redação e do número internacional, sem transportar seu horário antigo de 9h–17h. Confirmada a preferência por atendimento via mensagens e o atalho da página inicial. Não há aprovação integral da página: identificação, formatos e equipe seguem pendentes. Um canal futuro de chamados só deverá substituir o e-mail após implantação e validação do novo fluxo.
+
+**Revisão editorial AUD-02 (24/12/2026):** Orientação contra envio de atestado médico pelo WhatsApp; e-mail para orientações sobre certificado, sem prometer emissão imediata. O02 remete à página atual da área; equipe ainda pendente. A página permanece em revisão; nenhuma liberação de produção ocorreu.

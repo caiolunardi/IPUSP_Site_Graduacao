@@ -1,6 +1,6 @@
 # Etapa 2 — Proposta de mapa de navegação
 
-**Situação:** candidata a aprovação pelo Serviço de Graduação. Não é uma decisão de implantação. A URL pública final, o conteúdo e os redirecionamentos serão aprovados antes da publicação.
+**Situação:** candidata a aprovação pelo Serviço de Graduação. São 37 minutas planejadas; lote inicial de 35 páginas, mais link externo para a página de estágios existente. Não é uma decisão de implantação. A URL pública final, o conteúdo e os redirecionamentos serão aprovados antes da publicação.
 
 ## 1. Princípio de organização
 
@@ -35,7 +35,7 @@ ENSINO
     │   └── Portal GRADIP e sistemas USP [A08]
     ├── Formação e oportunidades
     │   ├── Estágios curriculares [O01]
-    │   ├── Estágios não obrigatórios [O02]
+    │   ├── Estágios não obrigatórios [O02 — link à página existente no lote inicial]
     │   ├── Iniciação científica [O03]
     │   ├── Extensão universitária [O04]
     │   ├── Monitoria e tutoria [O05]
@@ -52,7 +52,7 @@ ENSINO
     │   └── Egressos [D03]
     ├── Comissão de Graduação
     │   ├── Sobre a Comissão de Graduação [S06]
-    │   └── Comunicados e deliberações da CG [S07]
+    │   └── Comunicados e deliberações da CG [S07 — futuro, item retido]
     └── Informações e atendimento
         ├── Serviço de Graduação e documentos [S01]
         ├── Normas e documentos de referência [S02]
@@ -61,7 +61,7 @@ ENSINO
         └── Editais e avisos [S05]
 ```
 
-**Atalhos destacados em G00:** [Portal de Serviços dos Alunos (GRADIP)](https://gradip-plataforma-beta.gradip-usp.workers.dev/) (acesso oficial direto; A08 é a página-guia), [Grade horária visual](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/grade-aluno) (guia A02), [Contagem de créditos](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/contagem-creditos) (guia A07), calendário A01, [atendimento pelo WhatsApp](https://wa.me/551130914177) (acesso direto), atendimento S01, editais S05 e comunicados da CG S07. Não inserir novos itens de primeiro nível para funcionalidades que já tenham uma página principal. Os links contextuais devem apontar a ela.
+**Atalhos destacados em G00:** [Portal de Serviços dos Alunos (GRADIP)](https://gradip-plataforma-beta.gradip-usp.workers.dev/) (acesso oficial direto; A08 é a página-guia), [Grade horária visual](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/grade-aluno) (guia A02), [Contagem de créditos](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/contagem-creditos) (guia A07), calendário A01, [atendimento pelo WhatsApp](https://wa.me/551130914177) (acesso direto), atendimento S01 e editais S05. São sete atalhos iniciais; S07 permanece fora até a primeira deliberação ou comunicado autorizado. Não inserir novos itens de primeiro nível para funcionalidades que já tenham uma página principal. Os links contextuais devem apontar a ela.
 
 ## 3. Contrato de conteúdo por página
 
@@ -148,7 +148,7 @@ A [matriz da etapa 1](INVENTARIO_COMPARATIVO.md) informa todos os destinos de ca
 | `/apoio_aluno_gradip/cartao-usp/` | V03 |
 | `/colacao-de-grau/` | D01 |
 | `/apoio_aluno_gradip/diploma/` | D02 |
-| `/apoio_aluno_gradip/estagios/` | O02, com ligação O01 |
+| `/apoio_aluno_gradip/estagios/` | Manter a página existente e o link atual, sem redirecionamento até aprovação de O02 pela Área de Estágios |
 | `/apoio_aluno_gradip/estudante-especial/` | I03 |
 | `/apoio_aluno_gradip/grade-horaria/` | A02 |
 | `/apoio_aluno_gradip/intercambios/` | O06 |

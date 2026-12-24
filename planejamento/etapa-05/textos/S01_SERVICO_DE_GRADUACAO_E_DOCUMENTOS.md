@@ -13,7 +13,7 @@ Para esclarecer dúvidas e receber orientações, dê preferência ao WhatsApp d
 
 Ao enviar a primeira mensagem, informe seu nome completo, número USP (se tiver) e o assunto. As mensagens são atendidas por ordem de chegada. Se escrever fora do horário de atendimento, aguarde o retorno a partir do próximo dia útil. Não é necessário repetir a mensagem.
 
-O atendimento pelo WhatsApp é feito por mensagens, não por chamadas. Não envie senhas e encaminhe documentos somente quando solicitados pela equipe. Para pedidos de documentos, siga as orientações abaixo. Os demais pedidos formais devem seguir o procedimento indicado em [Requerimentos acadêmicos](A06_REQUERIMENTOS_ACADEMICOS.md).
+O atendimento pelo WhatsApp é feito por mensagens, não por chamadas. Não envie senhas nem atestados médicos pelo WhatsApp. Para outros documentos, aguarde a orientação da equipe. Para pedidos de documentos, siga as orientações abaixo. Os demais pedidos formais devem seguir o procedimento indicado em [Requerimentos acadêmicos](A06_REQUERIMENTOS_ACADEMICOS.md).
 
 ## Outros canais de atendimento
 
@@ -36,8 +36,10 @@ Os prazos abaixo são contados em dias úteis a partir do primeiro dia útil pos
 | Conteúdo programático de disciplina avulsa | 5 dias | 5 dias |
 | Conteúdo programático completo | 20 dias | 20 dias |
 
+Para orientações sobre o certificado de conclusão após a colação, escreva ao e-mail do Serviço de Graduação. Veja [Conclusão e colação de grau](../../etapa-07/textos/D01_CONCLUSAO_E_COLACAO_DE_GRAU.md).
+
 Outros serviços: [Diplomas](../../etapa-07/textos/D02_DIPLOMAS.md) e [Matrícula e retificação](A03_MATRICULA_E_RETIFICACAO.md).
 
 ## Estágios não obrigatórios
 
-Para contato com a Área de Estágios e orientações sobre formalização, veja [Estágios não obrigatórios](../../etapa-06/textos/O02_ESTAGIOS_NAO_OBRIGATORIOS.md).
+Para contato com a Área de Estágios e orientações sobre formalização, veja [Estágios não obrigatórios](https://www.ip.usp.br/site/apoio_aluno_gradip/estagios/).

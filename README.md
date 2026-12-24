@@ -2,7 +2,7 @@
 
 Proposta de reorganização e atualização do conteúdo da seção de Graduação do site institucional, destinada à análise do Serviço de Graduação e à implementação pela equipe de informática em WordPress.
 
-**Situação:** proposta completa para revisão institucional. Este repositório não é o site oficial nem representa conteúdo já aprovado para publicação.
+**Situação:** proposta editorial revisada após a AUD-02. São 37 minutas, das quais 35 compõem o lote candidato à entrega; O02 e S07 estão retidas. Este repositório de trabalho não é o site oficial, não é o pacote institucional e não autoriza publicação.
 
 **Comece aqui:** [Navegar pela página inicial proposta](planejamento/etapa-08/textos/G00_GRADUACAO.md) ou [Índice das 37 páginas para revisão](entrega/INDICE_PARA_REVISAO.md). Os links internos são clicáveis no repositório; a TI substituirá os caminhos relativos dos arquivos pelas URLs finais no WordPress. Consulte também a [revisão pós-auditoria](entrega/TRATAMENTO_AUDITORIA.md), [decisões pendentes](entrega/PENDENCIAS_DE_VALIDACAO.md) e [instruções de implantação](entrega/GUIA_WORDPRESS.md) e [proposta de menu lateral](entrega/MENU_LATERAL.md). Para a última curadoria, consulte [mídias e documentos](entrega/INVENTARIO_MIDIAS_E_DOCUMENTOS.md) e a [conferência de links](entrega/CONFERENCIA_LINKS.md).
 
@@ -29,7 +29,7 @@ Proposta de reorganização e atualização do conteúdo da seção de Graduaç�
 | 6 | [Textos e fichas de formação, oportunidades, vida universitária e permanência (O01–O07, V01–V04)](planejamento/etapa-06/README.md) | Proposta concluída; em revisão |
 | 7 | [Textos e fichas de conclusão de curso e egressos (D01–D03)](planejamento/etapa-07/README.md) | Proposta concluída; em revisão |
 | 8 | [Página inicial, perguntas frequentes, editais e avisos e auditoria editorial das 37 páginas](planejamento/etapa-08/README.md) | Proposta concluída; em revisão |
-| 9 | [Pacote de revisão e preparação para entrega](entrega/INDICE_PARA_REVISAO.md) | Preparado; aguardando aceite institucional |
+| 9 | [Pacote de revisão e preparação para entrega](entrega/INDICE_PARA_REVISAO.md) | Revisado após AUD-02; candidato de entrega separado após aceite |
 
 As etapas 1 e 2 precedem a redação definitiva. A produção seguirá por lotes, com revisão antes de consolidar a versão final.
 
@@ -52,4 +52,4 @@ As referências de trabalho e as observações que não constituem conteúdo par
 
 ## Próximo passo
 
-Revisar a estrutura e os 37 textos pelo índice, resolver as pendências aplicáveis com as áreas responsáveis, confirmar URLs da informática e registrar a aprovação de cada página. O pacote está organizado; a publicação no WordPress e a consolidação de textos aprovados em `paginas/` permanecem condicionadas ao aceite. A proposta de Estágios não obrigatórios seguirá para revisão da Área de Estágios.
+Revisar o lote de 35 páginas pelo índice e registrar aceite da versão editorial, comunicando as dependências de publicação. A entrega inicial à Informática está prevista para o começo de janeiro e a validação normativa com a CG para o fim do mês. Não confundir entrega em rascunho com autorização de produção. Manter a página existente de Estágios não obrigatórios no ar; S07 aguarda o primeiro comunicado autorizado. O pacote institucional terá somente o conteúdo aceito e o guia de implantação, sem o histórico deste repositório.

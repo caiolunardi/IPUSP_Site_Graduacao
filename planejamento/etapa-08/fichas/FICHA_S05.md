@@ -30,18 +30,12 @@ Relação datada, não declaração de que toda inscrição está aberta. FUVEST
 
 | Rótulo no texto | Destino |
 | --- | --- |
-| Transferência interna e externa | I02 |
 | Formas de ingresso | I01 |
+| Transferência interna e externa | I02 |
 | Monitoria e tutoria | O05 |
 | Bolsas de formação | O07 |
 | Apoio à permanência e acessibilidade | V01 |
-| Primeiros passos dos ingressantes | I04 |
-| Estudante especial | I03 |
-| Iniciação científica | O03 |
-| Extensão universitária | O04 |
-| Intercâmbio e mobilidade | O06 |
 | Calendário acadêmico | A01 |
-| Comunicados e deliberações da CG | S07 |
 
 ## Pendências antes de aprovar
 
@@ -56,3 +50,5 @@ Usar título nativo WordPress, subtítulos hierárquicos e links descritivos; de
 ### Condição específica desta revisão
 
 A data de fechamento do ENEM-USP (08/01/2027) foi confirmada; horário de 12h ainda requer verificação na edição oficial antes de publicar. PAPFE: link para fonte corrente (13/01, não 12/01). Atualizar cada entrada na entrega e arquivar processos encerrados.
+
+**Revisão editorial AUD-02 (24/12/2026):** Editais com acesso direto, remoção de prazos exclusivos de docentes/unidades e referência à edição. ENEM até 12h de 08/01 confirmado em indexação FUVEST. PAPFE remete ao item 10 do edital vigente, sem fixar 12/13 de janeiro enquanto discrepância não for formalmente resolvida. Atualizar as linhas no dia da publicação. A página permanece em revisão; nenhuma liberação de produção ocorreu.

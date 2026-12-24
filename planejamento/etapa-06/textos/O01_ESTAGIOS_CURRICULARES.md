@@ -4,7 +4,7 @@ Os estágios curriculares são obrigatórios, supervisionados e realizados dentr
 
 ## Como identificar os estágios da sua formação
 
-Consulte [Estrutura curricular e disciplinas](../../etapa-04/textos/C03_ESTRUTURA_CURRICULAR_E_DISCIPLINAS.md) para verificar sua matriz, as disciplinas de estágio, os requisitos e a carga horária exigida. As atividades podem envolver campos de prática do Instituto, como o Centro Escola do Instituto de Psicologia (CEIP), ou instituições externas, conforme o planejamento da disciplina.
+Consulte [Estrutura curricular e disciplinas](../../etapa-04/textos/C03_ESTRUTURA_CURRICULAR_E_DISCIPLINAS.md) para verificar sua matriz, as disciplinas de estágio, os requisitos e a carga horária exigida. Os estágios podem ocorrer no Centro Escola do Instituto de Psicologia (CEIP) ou em instituições externas, conforme a disciplina.
 
 ## Como participar
 
@@ -18,6 +18,6 @@ As atividades práticas podem ter horários variáveis. Verifique diretamente co
 
 ## Qual a diferença entre estágio curricular e não obrigatório?
 
-O estágio obrigatório faz parte dos requisitos de conclusão definidos no currículo. O estágio não obrigatório é uma atividade opcional de formação complementar, com procedimento próprio. Consulte [Estágios não obrigatórios](O02_ESTAGIOS_NAO_OBRIGATORIOS.md).
+O estágio obrigatório faz parte dos requisitos de conclusão definidos no currículo. O estágio não obrigatório é uma atividade opcional de formação complementar, com procedimento próprio. Consulte [Estágios não obrigatórios](https://www.ip.usp.br/site/apoio_aluno_gradip/estagios/).
 
 Para dúvidas de matrícula, integralização ou formalização acadêmica, procure o [Serviço de Graduação](../../etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).
