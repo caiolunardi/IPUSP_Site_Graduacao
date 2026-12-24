@@ -35,7 +35,7 @@ O conteúdo atual de P10/P23 reproduz Res.5490/2008, expressamente revogada com 
 
 ## Pendências antes de aprovar
 
-Confirmar tratamento dos diplomas da transição e de egressos antigos, prazo e disponibilidade real por habilitação, canal de acompanhamento, confirmação de autenticidade XML com registro da USP, casos de segunda via em formato digital, taxa atual, pagamento, comprovantes e canal local. Antes da publicação, testar os destinos do verificador sem dados pessoais e validar o fluxo com a SG. Não criar pedidos desnecessários para a primeira via, não cobrar taxa com base em valor desatualizado e não confundir RVD e diploma original. A eventual emissão de históricos permanece em S01.
+Confirmar tratamento dos diplomas da transição e de egressos antigos, prazo e disponibilidade real por habilitação, canal de acompanhamento, confirmação de autenticidade XML com registro da USP, casos de segunda via em formato digital, taxa atual, pagamento e comprovantes. Primeiro contato para segunda via por e-mail gradip@usp.br confirmado em 24/12/2026; eventual formulário ou chamado só após implantação. Antes da publicação, testar os destinos do verificador sem dados pessoais e validar o fluxo com a SG. Não criar pedidos desnecessários para a primeira via, não cobrar taxa com base em valor desatualizado e não confundir RVD e diploma original. A eventual emissão de históricos permanece em S01.
 
 ## Inserção e manutenção
 

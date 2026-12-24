@@ -20,7 +20,7 @@ A regularidade no Enade é condição para colar grau. Estudantes convocados dev
 ## Como participar da colação de grau
 
 1. Acompanhe os comunicados e as orientações do Serviço de Graduação para os concluintes.
-2. Acesse o [Portal de Serviços dos Alunos](https://gradip-plataforma-beta.gradip-usp.workers.dev/), informe a habilitação que está concluindo e encaminhe os dados solicitados no pedido de colação.
+2. Acesse o [Portal de Serviços dos Alunos](https://gradip-plataforma-beta.gradip-usp.workers.dev/), informe todas as habilitações que está concluindo e encaminhe os dados solicitados. Se for concluir mais de uma habilitação ao mesmo tempo, preencha um único pedido de colação.
 3. Aguarde a conferência acadêmica e a confirmação de que está apto a colar grau.
 4. Compareça na data e no local confirmados pela unidade, seguindo as orientações recebidas.
 

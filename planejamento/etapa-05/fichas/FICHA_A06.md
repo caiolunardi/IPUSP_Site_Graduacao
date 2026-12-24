@@ -33,7 +33,7 @@ Regimento Geral art.79: dispensa homologada pela CG após manifestação acadêm
 
 ## Pendências antes de aprovar
 
-Validar janela e elegibilidade B/L por currículo, documentos e fluxo de aproveitamento/dispensa, equivalências, AAC/AEX/ATPA/PCC (categorias, regras, provas, limites e canais), demais serviços operacionais e prazos. Não impor formulário antigo nem anunciar módulo GRADIP não confirmado.
+Validar janela e elegibilidade B/L por currículo, documentos e fluxo de aproveitamento/dispensa (primeiro contato por e-mail gradip@usp.br confirmado em 24/12/2026; formulário ou chamado futuro ainda não implantado), equivalências, AAC/AEX/ATPA/PCC (categorias, regras, provas, limites e canais), demais serviços operacionais e prazos. Não impor formulário antigo nem anunciar módulo GRADIP não confirmado.
 
 ## Inserção e manutenção
 
