@@ -61,7 +61,7 @@ ENSINO
         └── Editais e avisos [S05]
 ```
 
-**Atalhos destacados em G00:** [Portal de Serviços dos Alunos (GRADIP)](https://gradip-plataforma-beta.gradip-usp.workers.dev/) (acesso oficial direto; A08 é a página-guia), [Grade horária visual](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/grade-aluno) (guia A02), [Contagem de créditos](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/contagem-creditos) (guia A07), calendário A01, atendimento S01, editais S05 e comunicados da CG S07. Não inserir novos itens de primeiro nível para funcionalidades que já tenham uma página principal. Os links contextuais devem apontar a ela.
+**Atalhos destacados em G00:** [Portal de Serviços dos Alunos (GRADIP)](https://gradip-plataforma-beta.gradip-usp.workers.dev/) (acesso oficial direto; A08 é a página-guia), [Grade horária visual](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/grade-aluno) (guia A02), [Contagem de créditos](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/contagem-creditos) (guia A07), calendário A01, [atendimento pelo WhatsApp](https://wa.me/551130914177) (acesso direto), atendimento S01, editais S05 e comunicados da CG S07. Não inserir novos itens de primeiro nível para funcionalidades que já tenham uma página principal. Os links contextuais devem apontar a ela.
 
 ## 3. Contrato de conteúdo por página
 

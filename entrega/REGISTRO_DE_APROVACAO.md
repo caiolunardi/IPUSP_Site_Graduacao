@@ -36,7 +36,7 @@ Este registro começa **sem aprovações**. O merge integra a proposta de trabal
 | D03 | [Egressos](../planejamento/etapa-07/textos/D03_EGRESSOS.md) | A revisar | Serviço de Graduação / responsável institucional pelo acervo |  |
 | S06 | [Sobre a Comissão de Graduação](../planejamento/etapa-05/textos/S06_SOBRE_A_COMISSAO_DE_GRADUACAO.md) | A revisar | CG / Assistência Acadêmica |  |
 | S07 | [Comunicados e deliberações da CG](../planejamento/etapa-05/textos/S07_COMUNICADOS_E_DELIBERACOES_DA_CG.md) | A revisar | CG / Serviço de Graduação |  |
-| S01 | [Serviço de Graduação e documentos](../planejamento/etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) | A revisar | Serviço de Graduação |  |
+| S01 | [Serviço de Graduação e documentos](../planejamento/etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) | A revisar (contatos confirmados) | Serviço de Graduação | 24/12/2026: horário 14h–18h, endereço, telefone, e-mail e WhatsApp preferencial confirmados pelo responsável; equipe e prazos ainda em revisão. |
 | S02 | [Normas e documentos de referência](../planejamento/etapa-05/textos/S02_NORMAS_E_DOCUMENTOS_DE_REFERENCIA.md) | A revisar | Serviço de Graduação / CG e responsáveis pelos atos |  |
 | S03 | [Gestão do curso e demais colegiados](../planejamento/etapa-05/textos/S03_GESTAO_DO_CURSO_E_DEMAIS_COLEGIADOS.md) | A revisar | CG / CoC-Licenciatura / Conselho Acadêmico |  |
 | S04 | [Perguntas frequentes](../planejamento/etapa-08/textos/S04_PERGUNTAS_FREQUENTES.md) | A revisar | Serviço de Graduação |  |

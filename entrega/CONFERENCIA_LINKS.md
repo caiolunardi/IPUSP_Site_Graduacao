@@ -138,3 +138,7 @@ O endereço [verificador do diploma digital — referência do Inep](https://ver
 1. Após aprovação dos textos, consolidá-los sem histórico no repositório institucional, preservando o encadeamento entre páginas.
 2. Conferir os seis endereços com 503 a partir da rede disponível à Informática, o verificador MEC e os serviços que dependem de perfil autenticado; validar a grade, a contagem de créditos e os requerimentos do GRADIP em produção.
 3. Substituir os links relativos pelos endereços finais do WordPress, testar os destinos no material efetivamente inserido e conferir novamente editais, documentos e links externos no lançamento. Não copiar notas de auditoria para as páginas públicas.
+
+## Acréscimo após validação do atendimento (24/12/2026)
+
+A página S01 e a página inicial G00 passam a oferecer o [WhatsApp institucional](https://wa.me/551130914177), número internacional conferido com a configuração do atendimento online do sistema legado e confirmado pelo responsável. A versão anterior tinha 112 destinos HTTPS distintos; este lote acrescenta um (113 no total) e mantém os demais. Conferir abertura da conversa no dispositivo antes da entrega; não houve envio de mensagem. A08 acrescenta um link interno para S01; o destino A06 em S01 foi deslocado para as orientações de atendimento.

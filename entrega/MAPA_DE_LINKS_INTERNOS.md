@@ -4,13 +4,14 @@
 
 Ao implantar: preservar a posição e o rótulo dos links já inseridos, privilegiando as referências mais descritivas; atualizar somente os destinos. FAQ, atalhos e linhas distintas de editais podem repetir um destino quando isso facilita tarefas independentes. Para JúpiterWeb, usar o link direto oficial quando já existente ou a orientação de acesso A08 conforme o contexto avaliado. Não criar links para páginas que não tenham sido homologadas e publicadas.
 
-## Acessos operacionais diretos ao GRADIP (não converter em páginas WordPress)
+## Acessos operacionais diretos ao GRADIP e ao atendimento (não converter em páginas WordPress)
 
 | Serviço | Endereço oficial proposto | Páginas onde aparece |
 | --- | --- | --- |
 | Portal de Serviços dos Alunos | [Acessar](https://gradip-plataforma-beta.gradip-usp.workers.dev/) | G00, A04, A05, A06, A08 e D01 |
 | Grade horária visual | [Acessar](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/grade-aluno) | G00, A02 e A08 |
 | Contagem de créditos | [Acessar](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/contagem-creditos) | G00, A07 e A08 |
+| WhatsApp institucional | [Conversar](https://wa.me/551130914177) | G00 e S01 |
 
 Os atalhos de grade e contagem nas páginas principais devem ser testados antes da estreia; a contagem está restrita ao 47012 até homologação de outros currículos. S07 só entra no menu e nos vínculos públicos com o primeiro comunicado autorizado. Esses links externos levam diretamente às ferramentas; os links abaixo com ID A02, A07 e A08 levam às páginas editoriais de orientação. Preservar os fragmentos de rota na implantação.
 
@@ -197,6 +198,7 @@ Os atalhos de grade e contagem nas páginas principais devem ser testados antes 
 | Serviço de Graduação | [S01 — Serviço de Graduação e documentos](../planejamento/etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) |
 | Grade horária | [A02 — Grade horária](../planejamento/etapa-05/textos/A02_GRADE_HORARIA.md) |
 | Créditos e acompanhamento curricular | [A07 — Créditos e acompanhamento curricular](../planejamento/etapa-05/textos/A07_CREDITOS_E_ACOMPANHAMENTO_CURRICULAR.md) |
+| Serviço de Graduação e documentos | [S01 — Serviço de Graduação e documentos](../planejamento/etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) |
 
 ## O01 — [Estágios curriculares](../planejamento/etapa-06/textos/O01_ESTAGIOS_CURRICULARES.md)
 
