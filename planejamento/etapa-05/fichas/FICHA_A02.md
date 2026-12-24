@@ -28,7 +28,7 @@ Em 24/12/2026, os endereços específicos foram indicados pelo Serviço de Gradu
 
 A página deve distinguir grade publicada, prévia e oferta do Júpiter; não considerar prévia ou dados fictícios como grade oficial.
 
-## Links internos a resolver na entrega
+## Links internos
 
 | Rótulo no texto | Destino |
 | --- | --- |
@@ -37,8 +37,6 @@ A página deve distinguir grade publicada, prévia e oferta do Júpiter; não co
 | Matrícula e retificação | A03 |
 | Serviço de Graduação | S01 |
 
-Resolver no índice final; não criar hiperlinks fictícios ou publicar conteúdo enquanto a informação e os destinos estiverem pendentes. Links a fontes e serviços externos não equivalem a teste autenticado nem a aprovação institucional.
-
 ## Pendências antes de aprovar
 
 O acesso direto à grade visual foi indicado e inserido em destaque. Confirmar a grade acadêmica vigente ratificada, semestre, publicação, versão e apresentação no GRADIP, além da disponibilidade do endereço na implantação. Confirmar consulta de salas, atividades práticas e arquivo de versões; não chamar o PDF de reservas de grade completa.
@@ -46,3 +44,9 @@ O acesso direto à grade visual foi indicado e inserido em destaque. Confirmar a
 ## Inserção e manutenção
 
 Usar o título como título nativo WordPress, subtítulos hierárquicos, listas e links descritivos. O texto não inclui esta ficha. Manter somente a página canônica do assunto; revisar quando houver mudança na regra, fluxo, oferta ou canal, e antes do semestre pertinente. Designar titular e substituto para manutenção.
+
+**Revisão editorial de 24/12/2026:** as alterações e condições de aceite estão na [matriz de tratamento da auditoria](../../../entrega/TRATAMENTO_AUDITORIA.md). A página continua sendo proposta, sujeita à validação institucional.
+
+### Condição específica desta revisão
+
+API pública /api/catalogo/grade retornou grades=[] em 24/12. Prévia/fictício identificado no código, não visto em navegador. Bloqueio de lançamento: publicar a grade ratificada do semestre, conferir status/versão/dados e o atalho; preservar a grade antiga como acervo só após decisão de curadoria e confirmar escopo de teóricas/práticas. Júpiter é alternativa oficial.

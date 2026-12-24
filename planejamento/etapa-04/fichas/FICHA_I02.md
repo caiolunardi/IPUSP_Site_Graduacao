@@ -13,8 +13,17 @@
 
 ## Links internos
 
-Editais e avisos → S05; Serviço de Graduação → S01.
+| Rótulo no texto | Destino |
+| --- | --- |
+| Editais e avisos | S05 |
+| Serviço de Graduação | S01 |
 
 ## Pendências
 
 Confirmar as publicações da edição em curso à data da implantação, resultados ou retificações e canal local quando aplicável. O site atual tem uma página de transferência interna e outra de transferência interna e externa; as duas terão destino único I02. Preservar documentos e resultados do histórico conforme política institucional, sem publicar dados nominais no repositório.
+
+**Revisão editorial de 24/12/2026:** as alterações e condições de aceite estão na [matriz de tratamento da auditoria](../../../entrega/TRATAMENTO_AUDITORIA.md). A página continua sendo proposta, sujeita à validação institucional.
+
+### Condição específica desta revisão
+
+Edital IP/ATAC 43/2026 §§2–5, 10 (5 vagas, elegibilidade, prova). As datas ficam em S05; arquivar a edição quando encerrada. Distinguir número do edital de ano de ingresso.

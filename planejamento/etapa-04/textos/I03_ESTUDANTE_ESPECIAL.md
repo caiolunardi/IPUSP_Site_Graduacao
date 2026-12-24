@@ -1,12 +1,12 @@
 # Estudante especial
 
-A modalidade de estudante especial permite cursar disciplinas isoladas de graduação, quando houver oferta de vagas e seleção pela unidade responsável. Trata-se de matrícula formal na disciplina, e não de participação como ouvinte. Ela não equivale ao ingresso regular no curso de Psicologia nem confere, por si só, direito a diploma de graduação.
+Estudantes especiais podem cursar disciplinas isoladas da graduação, quando há vagas e aprovação no processo seletivo. A matrícula é formal e permite obter certificado após aprovação, mas não dá direito ao diploma de graduação.
 
 ## Quem pode participar
 
 Em regra, a modalidade é destinada a pessoas que tenham concluído o Ensino Médio ou equivalente, observadas as exceções previstas nas normas da USP. Estudantes regularmente matriculados na USP não podem se inscrever nessa categoria.
 
-A Comissão de Graduação define os critérios de admissão e seleção da unidade, respeitando a regulamentação universitária.
+A Comissão de Graduação define os critérios de seleção do Instituto. O IPUSP pode não abrir o processo em determinado semestre.
 
 ## Como solicitar
 
@@ -16,7 +16,7 @@ A Comissão de Graduação define os critérios de admissão e seleção da unid
 
 [Consultar o catálogo de disciplinas do JúpiterWeb](https://uspdigital.usp.br/jupiterweb/jupDisciplinaBusca?tipo=D)
 
-A existência de uma disciplina no catálogo não garante que ela tenha vagas para estudante especial. Consulte [Editais e avisos](../../etapa-08/textos/S05_EDITAIS_E_AVISOS.md) e o [Serviço de Graduação](../../etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) antes de encaminhar documentação.
+A seleção, quando oferecida, será divulgada em [Editais e avisos](../../etapa-08/textos/S05_EDITAIS_E_AVISOS.md). Nem todas as disciplinas aceitam estudantes especiais.
 
 ## Depois da aprovação
 

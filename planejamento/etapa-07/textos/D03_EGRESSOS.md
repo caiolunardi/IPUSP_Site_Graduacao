@@ -1,6 +1,6 @@
 # Egressos
 
-A conclusão do curso não precisa encerrar seu vínculo com a Universidade. Quem se formou no Instituto de Psicologia pode continuar a fazer parte da comunidade USP, acompanhar oportunidades e acessar serviços destinados a egressos.
+Quem se formou no IPUSP pode continuar utilizando serviços destinados aos egressos da USP, como e-mail Alumni, documentos acadêmicos e oportunidades profissionais.
 
 ## Alumni USP
 
@@ -17,8 +17,8 @@ Acesse o portal e siga as instruções de cadastro ou ativação do seu vínculo
 
 Precisa recuperar seu diploma? Consulte [Diplomas](D02_DIPLOMAS.md).
 
-Para solicitar histórico escolar, conteúdo programático ou outros documentos da graduação, consulte [Serviço de Graduação e documentos](../../etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md). Se seus dados acadêmicos estiverem incorretos, procure o [Serviço de Graduação](../../etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).
+Para solicitar histórico escolar, conteúdo programático ou corrigir dados acadêmicos, veja [Serviço de Graduação e documentos](../../etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).
 
 ## Continue em contato com o Instituto
 
-Acompanhe as atividades e notícias no [site institucional do IPUSP](https://www.ip.usp.br/site/) e as oportunidades divulgadas pelo Alumni USP. A participação da comunidade de egressos contribui para fortalecer o vínculo entre diferentes gerações de profissionais formados pelo Instituto.
+Acompanhe as atividades e notícias no [site institucional do IPUSP](https://www.ip.usp.br/site/) e as oportunidades divulgadas pelo Alumni USP.

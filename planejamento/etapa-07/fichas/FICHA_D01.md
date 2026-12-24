@@ -21,18 +21,14 @@ A página atual de colação informa convocação dos aptos, organização da Di
 - [FAQ Enade — Inep](https://www.gov.br/inep/pt-br/acesso-a-informacao/perguntas-frequentes/exame-nacional-de-desempenho-dos-estudantes-enade)
 - [Enade — modalidades e informações oficiais](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enade)
 
-## Links internos a resolver na entrega
+## Links internos
 
 | Rótulo no texto | Destino |
 | --- | --- |
 | Créditos e acompanhamento curricular | A07 |
-| JúpiterWeb | A08 |
-| Portal GRADIP e sistemas USP | A08 |
-| Serviço de Graduação e documentos | S01 |
 | Serviço de Graduação | S01 |
+| Serviço de Graduação e documentos | S01 |
 | Diplomas | D02 |
-
-Resolver links internos somente no mapa final; o link a uma fonte oficial não constitui teste autenticado ou aprovação de um procedimento.
 
 ## Pendências antes de aprovar
 
@@ -41,3 +37,9 @@ Confirmar fluxo hoje vigente de conferência e solicitação por habilitação, 
 ## Inserção e manutenção
 
 Usar título nativo do WordPress, subtítulos hierárquicos, listas e links descritivos. Não inserir esta ficha na página pública. Designar responsáveis pela revisão de regras, procedimentos, sistemas e mensagens vigentes.
+
+**Revisão editorial de 24/12/2026:** as alterações e condições de aceite estão na [matriz de tratamento da auditoria](../../../entrega/TRATAMENTO_AUDITORIA.md). A página continua sendo proposta, sujeita à validação institucional.
+
+### Condição específica desta revisão
+
+Regularidade Enade e gratuidade/segunda oportunidade de colação na Portaria GR 8737/2025. Confirmar procedimento de procuração, canal de colação (ensaio restrito em 24/12), prazo e acesso real.

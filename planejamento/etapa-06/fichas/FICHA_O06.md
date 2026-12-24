@@ -24,14 +24,12 @@ P14 links foram seguidos: /graduacao/ é a página da CCInt para graduandos USP,
 - [AUCANI convênios](https://internationaloffice.usp.br/new/cooperacoes/instituicoes-conveniadas/)
 - [Mundus](https://uspdigital.usp.br/mundus/)
 
-## Links internos a resolver na entrega
+## Links internos
 
 | Rótulo no texto | Destino |
 | --- | --- |
 | Requerimentos acadêmicos | A06 |
 | Serviço de Graduação | S01 |
-
-Resolver no índice final; não criar hiperlinks fictícios nem resolver links de páginas de outras áreas por redirecionamento indiscriminado. Links a fontes e sistemas externos não equivalem a teste autenticado ou ratificação do procedimento.
 
 ## Pendências antes de aprovar
 
@@ -40,3 +38,5 @@ Confirmar denominação e contatos atuais CCInt/cooperação nacional, vigência
 ## Inserção e manutenção
 
 Usar o título como título nativo WordPress, subseções hierárquicas, listas e links descritivos. Não inserir esta ficha no site. Ao publicar, confirmar edição e situação de editais e documentos, não copiar prazos e valores em várias páginas e designar titular e substituto da manutenção.
+
+**Revisão editorial de 24/12/2026:** as alterações e condições de aceite estão na [matriz de tratamento da auditoria](../../../entrega/TRATAMENTO_AUDITORIA.md). A página continua sendo proposta, sujeita à validação institucional.

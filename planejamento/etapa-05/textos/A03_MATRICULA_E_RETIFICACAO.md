@@ -10,7 +10,7 @@ A matrícula nas disciplinas é renovada a cada semestre. Se você está ingress
 4. Salve a inscrição e guarde o comprovante.
 5. Após cada consolidação, confira o resultado. Se necessário, ajuste sua seleção na interação seguinte, quando houver.
 
-Participar da primeira interação ajuda no planejamento da oferta e na escolha de turmas. Uma inscrição não garante vaga: acompanhe a situação até a matrícula estar efetivada.
+É obrigatório participar de pelo menos uma interação de matrícula. Inscrição não garante vaga. Após a consolidação, a disciplina deve aparecer com a situação MA (matriculado). Acompanhar o resultado é responsabilidade do estudante; cursar uma disciplina sem matrícula regular pode impedir o registro de nota e frequência.
 
 [Tutorial de matrícula interativa da PRG](https://prg.usp.br/alunos-2/jupiter-web-em-videos/matricula-interativa/).
 
@@ -24,6 +24,6 @@ Se não participou da matrícula interativa, procure o [Serviço de Graduação]
 
 ## Retificação
 
-A retificação é a fase de ajustes da matrícula, nos prazos e condições divulgados para a Unidade. Consulte os avisos do semestre antes de solicitar inclusão ou retirada de disciplinas. Verifique o resultado no Júpiter após o processamento.
+Na retificação é possível corrigir a matrícula, solicitando inclusão ou retirada de disciplinas no prazo definido pelo IPUSP. Após o processamento, confira a situação no Júpiter.
 
 Para desistir de uma disciplina, veja [Exclusão e trancamentos](A04_EXCLUSAO_E_TRANCAMENTOS.md). Para entender o acompanhamento de créditos e os requisitos do currículo, consulte [Créditos e acompanhamento curricular](A07_CREDITOS_E_ACOMPANHAMENTO_CURRICULAR.md).

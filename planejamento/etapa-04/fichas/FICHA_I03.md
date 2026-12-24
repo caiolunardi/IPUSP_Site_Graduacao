@@ -14,8 +14,16 @@
 
 ## Links internos
 
-Editais e avisos → S05; Serviço de Graduação → S01.
+| Rótulo no texto | Destino |
+| --- | --- |
+| Editais e avisos | S05 |
 
 ## Pendências
 
 Confirmar com a CG se haverá oferta da graduação, a edição, número máximo de disciplinas, documentos, canal e datas. O texto geral não promete inscrição aberta nem divulga um limite local sem validação. A decisão sobre oferta deve ser datada na página e encaminhar ao edital correspondente. Diferenciar da categoria ouvinte e de aluno especial da pós-graduação.
+
+**Revisão editorial de 24/12/2026:** as alterações e condições de aceite estão na [matriz de tratamento da auditoria](../../../entrega/TRATAMENTO_AUDITORIA.md). A página continua sendo proposta, sujeita à validação institucional.
+
+### Condição específica desta revisão
+
+Limite local de três disciplinas e inexistência de ouvinte constam do FAQ anterior, mas precisam de ratificação da CG. Não anunciar calendário de seleção inexistente.

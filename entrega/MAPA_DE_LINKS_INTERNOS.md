@@ -8,38 +8,46 @@ Ao implantar: preservar a posição e o rótulo dos links já inseridos, privile
 
 | Serviço | Endereço oficial proposto | Páginas onde aparece |
 | --- | --- | --- |
-| Portal de Serviços dos Alunos | [Acessar](https://gradip-plataforma-beta.gradip-usp.workers.dev/) | G00 e A08 |
+| Portal de Serviços dos Alunos | [Acessar](https://gradip-plataforma-beta.gradip-usp.workers.dev/) | G00, A04, A05, A06, A08 e D01 |
 | Grade horária visual | [Acessar](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/grade-aluno) | G00, A02 e A08 |
 | Contagem de créditos | [Acessar](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/contagem-creditos) | G00, A07 e A08 |
 
-Esses links externos levam diretamente às ferramentas; os links abaixo com ID A02, A07 e A08 levam às páginas editoriais de orientação. Preservar os fragmentos de rota na implantação.
+Os atalhos de grade e contagem nas páginas principais devem ser testados antes da estreia; a contagem está restrita ao 47012 até homologação de outros currículos. S07 só entra no menu e nos vínculos públicos com o primeiro comunicado autorizado. Esses links externos levam diretamente às ferramentas; os links abaixo com ID A02, A07 e A08 levam às páginas editoriais de orientação. Preservar os fragmentos de rota na implantação.
+
 
 ## G00 — [Graduação](../planejamento/etapa-08/textos/G00_GRADUACAO.md)
 
 | Rótulo no texto | Destino editorial |
 | --- | --- |
-| Portal GRADIP e sistemas USP | [A08 — Portal GRADIP e sistemas USP](../planejamento/etapa-05/textos/A08_PORTAL_GRADIP_E_SISTEMAS_USP.md) |
 | Calendário acadêmico | [A01 — Calendário acadêmico](../planejamento/etapa-05/textos/A01_CALENDARIO_ACADEMICO.md) |
-| Grade horária | [A02 — Grade horária](../planejamento/etapa-05/textos/A02_GRADE_HORARIA.md) |
 | Serviço de Graduação e documentos | [S01 — Serviço de Graduação e documentos](../planejamento/etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) |
 | Editais e avisos | [S05 — Editais e avisos](../planejamento/etapa-08/textos/S05_EDITAIS_E_AVISOS.md) |
 | Comunicados e deliberações da CG | [S07 — Comunicados e deliberações da CG](../planejamento/etapa-05/textos/S07_COMUNICADOS_E_DELIBERACOES_DA_CG.md) |
+| Grade horária | [A02 — Grade horária](../planejamento/etapa-05/textos/A02_GRADE_HORARIA.md) |
+| Portal GRADIP e sistemas USP | [A08 — Portal GRADIP e sistemas USP](../planejamento/etapa-05/textos/A08_PORTAL_GRADIP_E_SISTEMAS_USP.md) |
 | Apresentação | [C01 — Apresentação](../planejamento/etapa-04/textos/C01_APRESENTACAO.md) |
+| habilitações | [C02 — Formação e habilitações](../planejamento/etapa-04/textos/C02_FORMACAO_E_HABILITACOES.md) |
 | Formas de ingresso | [I01 — Formas de ingresso](../planejamento/etapa-04/textos/I01_FORMAS_DE_INGRESSO.md) |
 | Transferência interna e externa | [I02 — Transferência interna e externa](../planejamento/etapa-04/textos/I02_TRANSFERENCIA_INTERNA_E_EXTERNA.md) |
 | Primeiros passos dos ingressantes | [I04 — Primeiros passos dos ingressantes](../planejamento/etapa-04/textos/I04_PRIMEIROS_PASSOS_DOS_INGRESSANTES.md) |
 | Matrícula e retificação | [A03 — Matrícula e retificação](../planejamento/etapa-05/textos/A03_MATRICULA_E_RETIFICACAO.md) |
 | Créditos e acompanhamento curricular | [A07 — Créditos e acompanhamento curricular](../planejamento/etapa-05/textos/A07_CREDITOS_E_ACOMPANHAMENTO_CURRICULAR.md) |
+| Estrutura curricular e disciplinas | [C03 — Estrutura curricular e disciplinas](../planejamento/etapa-04/textos/C03_ESTRUTURA_CURRICULAR_E_DISCIPLINAS.md) |
 | Requerimentos acadêmicos | [A06 — Requerimentos acadêmicos](../planejamento/etapa-05/textos/A06_REQUERIMENTOS_ACADEMICOS.md) |
+| Exclusão e trancamentos | [A04 — Exclusão e trancamentos](../planejamento/etapa-05/textos/A04_EXCLUSAO_E_TRANCAMENTOS.md) |
+| Cancelamento, reativação e retorno | [A05 — Cancelamento, reativação e retorno](../planejamento/etapa-05/textos/A05_CANCELAMENTO_REATIVACAO_E_RETORNO.md) |
 | Estágios curriculares | [O01 — Estágios curriculares](../planejamento/etapa-06/textos/O01_ESTAGIOS_CURRICULARES.md) |
 | Estágios não obrigatórios | [O02 — Estágios não obrigatórios](../planejamento/etapa-06/textos/O02_ESTAGIOS_NAO_OBRIGATORIOS.md) |
 | Bolsas de formação | [O07 — Bolsas de formação](../planejamento/etapa-06/textos/O07_BOLSAS_DE_FORMACAO.md) |
+| Iniciação científica | [O03 — Iniciação científica](../planejamento/etapa-06/textos/O03_INICIACAO_CIENTIFICA.md) |
+| Intercâmbio e mobilidade | [O06 — Intercâmbio e mobilidade](../planejamento/etapa-06/textos/O06_INTERCAMBIO_E_MOBILIDADE.md) |
 | Apoio à permanência e acessibilidade | [V01 — Apoio à permanência e acessibilidade](../planejamento/etapa-06/textos/V01_APOIO_A_PERMANENCIA_E_ACESSIBILIDADE.md) |
 | Vida universitária e participação estudantil | [V02 — Vida universitária e participação estudantil](../planejamento/etapa-06/textos/V02_VIDA_UNIVERSITARIA_E_PARTICIPACAO_ESTUDANTIL.md) |
 | Conclusão e colação de grau | [D01 — Conclusão e colação de grau](../planejamento/etapa-07/textos/D01_CONCLUSAO_E_COLACAO_DE_GRAU.md) |
 | Diplomas | [D02 — Diplomas](../planejamento/etapa-07/textos/D02_DIPLOMAS.md) |
 | Egressos | [D03 — Egressos](../planejamento/etapa-07/textos/D03_EGRESSOS.md) |
 | Sobre a Comissão de Graduação | [S06 — Sobre a Comissão de Graduação](../planejamento/etapa-05/textos/S06_SOBRE_A_COMISSAO_DE_GRADUACAO.md) |
+| Gestão do curso e demais colegiados | [S03 — Gestão do curso e demais colegiados](../planejamento/etapa-05/textos/S03_GESTAO_DO_CURSO_E_DEMAIS_COLEGIADOS.md) |
 | Perguntas frequentes | [S04 — Perguntas frequentes](../planejamento/etapa-08/textos/S04_PERGUNTAS_FREQUENTES.md) |
 | Normas e documentos de referência | [S02 — Normas e documentos de referência](../planejamento/etapa-05/textos/S02_NORMAS_E_DOCUMENTOS_DE_REFERENCIA.md) |
 | Serviço de Graduação | [S01 — Serviço de Graduação e documentos](../planejamento/etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) |
@@ -48,6 +56,7 @@ Esses links externos levam diretamente às ferramentas; os links abaixo com ID A
 
 | Rótulo no texto | Destino editorial |
 | --- | --- |
+| Bacharelado ou pela Licenciatura | [C02 — Formação e habilitações](../planejamento/etapa-04/textos/C02_FORMACAO_E_HABILITACOES.md) |
 | Formação e habilitações | [C02 — Formação e habilitações](../planejamento/etapa-04/textos/C02_FORMACAO_E_HABILITACOES.md) |
 | Estrutura curricular e disciplinas | [C03 — Estrutura curricular e disciplinas](../planejamento/etapa-04/textos/C03_ESTRUTURA_CURRICULAR_E_DISCIPLINAS.md) |
 | Formas de ingresso | [I01 — Formas de ingresso](../planejamento/etapa-04/textos/I01_FORMAS_DE_INGRESSO.md) |
@@ -68,20 +77,20 @@ Esses links externos levam diretamente às ferramentas; os links abaixo com ID A
 | Rótulo no texto | Destino editorial |
 | --- | --- |
 | Serviço de Graduação | [S01 — Serviço de Graduação e documentos](../planejamento/etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) |
-| Requerimentos acadêmicos | [A06 — Requerimentos acadêmicos](../planejamento/etapa-05/textos/A06_REQUERIMENTOS_ACADEMICOS.md) |
 | Estágios curriculares | [O01 — Estágios curriculares](../planejamento/etapa-06/textos/O01_ESTAGIOS_CURRICULARES.md) |
-| Créditos e acompanhamento curricular | [A07 — Créditos e acompanhamento curricular](../planejamento/etapa-05/textos/A07_CREDITOS_E_ACOMPANHAMENTO_CURRICULAR.md) |
+| Requerimentos acadêmicos | [A06 — Requerimentos acadêmicos](../planejamento/etapa-05/textos/A06_REQUERIMENTOS_ACADEMICOS.md) |
 | Grade horária | [A02 — Grade horária](../planejamento/etapa-05/textos/A02_GRADE_HORARIA.md) |
+| Créditos e acompanhamento curricular | [A07 — Créditos e acompanhamento curricular](../planejamento/etapa-05/textos/A07_CREDITOS_E_ACOMPANHAMENTO_CURRICULAR.md) |
 
 ## I01 — [Formas de ingresso](../planejamento/etapa-04/textos/I01_FORMAS_DE_INGRESSO.md)
 
 | Rótulo no texto | Destino editorial |
 | --- | --- |
 | Transferência interna e externa | [I02 — Transferência interna e externa](../planejamento/etapa-04/textos/I02_TRANSFERENCIA_INTERNA_E_EXTERNA.md) |
-| Estudante especial | [I03 — Estudante especial](../planejamento/etapa-04/textos/I03_ESTUDANTE_ESPECIAL.md) |
-| Primeiros passos dos ingressantes | [I04 — Primeiros passos dos ingressantes](../planejamento/etapa-04/textos/I04_PRIMEIROS_PASSOS_DOS_INGRESSANTES.md) |
 | Editais e avisos | [S05 — Editais e avisos](../planejamento/etapa-08/textos/S05_EDITAIS_E_AVISOS.md) |
 | Intercâmbio e mobilidade | [O06 — Intercâmbio e mobilidade](../planejamento/etapa-06/textos/O06_INTERCAMBIO_E_MOBILIDADE.md) |
+| Estudante especial | [I03 — Estudante especial](../planejamento/etapa-04/textos/I03_ESTUDANTE_ESPECIAL.md) |
+| Primeiros passos dos ingressantes | [I04 — Primeiros passos dos ingressantes](../planejamento/etapa-04/textos/I04_PRIMEIROS_PASSOS_DOS_INGRESSANTES.md) |
 
 ## I02 — [Transferência interna e externa](../planejamento/etapa-04/textos/I02_TRANSFERENCIA_INTERNA_E_EXTERNA.md)
 
@@ -95,7 +104,6 @@ Esses links externos levam diretamente às ferramentas; os links abaixo com ID A
 | Rótulo no texto | Destino editorial |
 | --- | --- |
 | Editais e avisos | [S05 — Editais e avisos](../planejamento/etapa-08/textos/S05_EDITAIS_E_AVISOS.md) |
-| Serviço de Graduação | [S01 — Serviço de Graduação e documentos](../planejamento/etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) |
 
 ## I04 — [Primeiros passos dos ingressantes](../planejamento/etapa-04/textos/I04_PRIMEIROS_PASSOS_DOS_INGRESSANTES.md)
 
@@ -116,14 +124,15 @@ Esses links externos levam diretamente às ferramentas; os links abaixo com ID A
 
 | Rótulo no texto | Destino editorial |
 | --- | --- |
+| editais e avisos | [S05 — Editais e avisos](../planejamento/etapa-08/textos/S05_EDITAIS_E_AVISOS.md) |
+| Serviço de Graduação | [S01 — Serviço de Graduação e documentos](../planejamento/etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) |
+| Formas de ingresso | [I01 — Formas de ingresso](../planejamento/etapa-04/textos/I01_FORMAS_DE_INGRESSO.md) |
+| Transferência interna e externa | [I02 — Transferência interna e externa](../planejamento/etapa-04/textos/I02_TRANSFERENCIA_INTERNA_E_EXTERNA.md) |
 | Matrícula e retificação | [A03 — Matrícula e retificação](../planejamento/etapa-05/textos/A03_MATRICULA_E_RETIFICACAO.md) |
 | Grade horária | [A02 — Grade horária](../planejamento/etapa-05/textos/A02_GRADE_HORARIA.md) |
 | Exclusão e trancamentos | [A04 — Exclusão e trancamentos](../planejamento/etapa-05/textos/A04_EXCLUSAO_E_TRANCAMENTOS.md) |
 | Editais e avisos | [S05 — Editais e avisos](../planejamento/etapa-08/textos/S05_EDITAIS_E_AVISOS.md) |
 | Comunicados e deliberações da Comissão de Graduação | [S07 — Comunicados e deliberações da CG](../planejamento/etapa-05/textos/S07_COMUNICADOS_E_DELIBERACOES_DA_CG.md) |
-| Serviço de Graduação | [S01 — Serviço de Graduação e documentos](../planejamento/etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) |
-| Formas de ingresso | [I01 — Formas de ingresso](../planejamento/etapa-04/textos/I01_FORMAS_DE_INGRESSO.md) |
-| Transferência interna e externa | [I02 — Transferência interna e externa](../planejamento/etapa-04/textos/I02_TRANSFERENCIA_INTERNA_E_EXTERNA.md) |
 
 ## A02 — [Grade horária](../planejamento/etapa-05/textos/A02_GRADE_HORARIA.md)
 
@@ -149,10 +158,10 @@ Esses links externos levam diretamente às ferramentas; os links abaixo com ID A
 
 | Rótulo no texto | Destino editorial |
 | --- | --- |
-| Calendário acadêmico | [A01 — Calendário acadêmico](../planejamento/etapa-05/textos/A01_CALENDARIO_ACADEMICO.md) |
 | Cancelamento, reativação e retorno | [A05 — Cancelamento, reativação e retorno](../planejamento/etapa-05/textos/A05_CANCELAMENTO_REATIVACAO_E_RETORNO.md) |
-| Serviço de Graduação | [S01 — Serviço de Graduação e documentos](../planejamento/etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) |
+| Calendário acadêmico | [A01 — Calendário acadêmico](../planejamento/etapa-05/textos/A01_CALENDARIO_ACADEMICO.md) |
 | Comissão de Graduação | [S06 — Sobre a Comissão de Graduação](../planejamento/etapa-05/textos/S06_SOBRE_A_COMISSAO_DE_GRADUACAO.md) |
+| Serviço de Graduação | [S01 — Serviço de Graduação e documentos](../planejamento/etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) |
 
 ## A05 — [Cancelamento, reativação e retorno](../planejamento/etapa-05/textos/A05_CANCELAMENTO_REATIVACAO_E_RETORNO.md)
 
@@ -160,7 +169,6 @@ Esses links externos levam diretamente às ferramentas; os links abaixo com ID A
 | --- | --- |
 | Exclusão e trancamentos | [A04 — Exclusão e trancamentos](../planejamento/etapa-05/textos/A04_EXCLUSAO_E_TRANCAMENTOS.md) |
 | Serviço de Graduação | [S01 — Serviço de Graduação e documentos](../planejamento/etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) |
-| Comissão de Graduação (CG) | [S06 — Sobre a Comissão de Graduação](../planejamento/etapa-05/textos/S06_SOBRE_A_COMISSAO_DE_GRADUACAO.md) |
 
 ## A06 — [Requerimentos acadêmicos](../planejamento/etapa-05/textos/A06_REQUERIMENTOS_ACADEMICOS.md)
 
@@ -170,7 +178,6 @@ Esses links externos levam diretamente às ferramentas; os links abaixo com ID A
 | Serviço de Graduação e documentos | [S01 — Serviço de Graduação e documentos](../planejamento/etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) |
 | Formação e habilitações | [C02 — Formação e habilitações](../planejamento/etapa-04/textos/C02_FORMACAO_E_HABILITACOES.md) |
 | Estrutura curricular e disciplinas | [C03 — Estrutura curricular e disciplinas](../planejamento/etapa-04/textos/C03_ESTRUTURA_CURRICULAR_E_DISCIPLINAS.md) |
-| Portal GRADIP e sistemas USP | [A08 — Portal GRADIP e sistemas USP](../planejamento/etapa-05/textos/A08_PORTAL_GRADIP_E_SISTEMAS_USP.md) |
 | Serviço de Graduação | [S01 — Serviço de Graduação e documentos](../planejamento/etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) |
 
 ## A07 — [Créditos e acompanhamento curricular](../planejamento/etapa-05/textos/A07_CREDITOS_E_ACOMPANHAMENTO_CURRICULAR.md)
@@ -186,36 +193,34 @@ Esses links externos levam diretamente às ferramentas; os links abaixo com ID A
 
 | Rótulo no texto | Destino editorial |
 | --- | --- |
+| Requerimentos acadêmicos | [A06 — Requerimentos acadêmicos](../planejamento/etapa-05/textos/A06_REQUERIMENTOS_ACADEMICOS.md) |
+| Serviço de Graduação | [S01 — Serviço de Graduação e documentos](../planejamento/etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) |
 | Grade horária | [A02 — Grade horária](../planejamento/etapa-05/textos/A02_GRADE_HORARIA.md) |
 | Créditos e acompanhamento curricular | [A07 — Créditos e acompanhamento curricular](../planejamento/etapa-05/textos/A07_CREDITOS_E_ACOMPANHAMENTO_CURRICULAR.md) |
-| Requerimentos acadêmicos | [A06 — Requerimentos acadêmicos](../planejamento/etapa-05/textos/A06_REQUERIMENTOS_ACADEMICOS.md) |
-| Serviço de Graduação e documentos | [S01 — Serviço de Graduação e documentos](../planejamento/etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) |
-| Serviço de Graduação | [S01 — Serviço de Graduação e documentos](../planejamento/etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) |
 
 ## O01 — [Estágios curriculares](../planejamento/etapa-06/textos/O01_ESTAGIOS_CURRICULARES.md)
 
 | Rótulo no texto | Destino editorial |
 | --- | --- |
 | Estrutura curricular e disciplinas | [C03 — Estrutura curricular e disciplinas](../planejamento/etapa-04/textos/C03_ESTRUTURA_CURRICULAR_E_DISCIPLINAS.md) |
-| Grade horária | [A02 — Grade horária](../planejamento/etapa-05/textos/A02_GRADE_HORARIA.md) |
 | Matrícula e retificação | [A03 — Matrícula e retificação](../planejamento/etapa-05/textos/A03_MATRICULA_E_RETIFICACAO.md) |
 | Estágios não obrigatórios | [O02 — Estágios não obrigatórios](../planejamento/etapa-06/textos/O02_ESTAGIOS_NAO_OBRIGATORIOS.md) |
 | Serviço de Graduação | [S01 — Serviço de Graduação e documentos](../planejamento/etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) |
-| JúpiterWeb | [A08 — Portal GRADIP e sistemas USP](../planejamento/etapa-05/textos/A08_PORTAL_GRADIP_E_SISTEMAS_USP.md) |
 
 ## O02 — [Estágios não obrigatórios](../planejamento/etapa-06/textos/O02_ESTAGIOS_NAO_OBRIGATORIOS.md)
 
 | Rótulo no texto | Destino editorial |
 | --- | --- |
+| Estrutura curricular e disciplinas | [C03 — Estrutura curricular e disciplinas](../planejamento/etapa-04/textos/C03_ESTRUTURA_CURRICULAR_E_DISCIPLINAS.md) |
 | Requerimentos acadêmicos | [A06 — Requerimentos acadêmicos](../planejamento/etapa-05/textos/A06_REQUERIMENTOS_ACADEMICOS.md) |
 | Serviço de Graduação | [S01 — Serviço de Graduação e documentos](../planejamento/etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) |
-| JúpiterWeb | [A08 — Portal GRADIP e sistemas USP](../planejamento/etapa-05/textos/A08_PORTAL_GRADIP_E_SISTEMAS_USP.md) |
 
 ## O03 — [Iniciação científica](../planejamento/etapa-06/textos/O03_INICIACAO_CIENTIFICA.md)
 
 | Rótulo no texto | Destino editorial |
 | --- | --- |
 | Bolsas de formação | [O07 — Bolsas de formação](../planejamento/etapa-06/textos/O07_BOLSAS_DE_FORMACAO.md) |
+| estrutura curricular | [C03 — Estrutura curricular e disciplinas](../planejamento/etapa-04/textos/C03_ESTRUTURA_CURRICULAR_E_DISCIPLINAS.md) |
 
 ## O04 — [Extensão universitária](../planejamento/etapa-06/textos/O04_EXTENSAO_UNIVERSITARIA.md)
 
@@ -274,6 +279,7 @@ Esses links externos levam diretamente às ferramentas; os links abaixo com ID A
 | Rótulo no texto | Destino editorial |
 | --- | --- |
 | Serviço de Graduação | [S01 — Serviço de Graduação e documentos](../planejamento/etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) |
+| Portal GRADIP e sistemas USP | [A08 — Portal GRADIP e sistemas USP](../planejamento/etapa-05/textos/A08_PORTAL_GRADIP_E_SISTEMAS_USP.md) |
 | Apoio à permanência e acessibilidade | [V01 — Apoio à permanência e acessibilidade](../planejamento/etapa-06/textos/V01_APOIO_A_PERMANENCIA_E_ACESSIBILIDADE.md) |
 
 ## V04 — [Biblioteca e recursos de estudo](../planejamento/etapa-06/textos/V04_BIBLIOTECA_E_RECURSOS_DE_ESTUDO.md)
@@ -287,10 +293,8 @@ Esses links externos levam diretamente às ferramentas; os links abaixo com ID A
 | Rótulo no texto | Destino editorial |
 | --- | --- |
 | Créditos e acompanhamento curricular | [A07 — Créditos e acompanhamento curricular](../planejamento/etapa-05/textos/A07_CREDITOS_E_ACOMPANHAMENTO_CURRICULAR.md) |
-| JúpiterWeb | [A08 — Portal GRADIP e sistemas USP](../planejamento/etapa-05/textos/A08_PORTAL_GRADIP_E_SISTEMAS_USP.md) |
-| Portal GRADIP e sistemas USP | [A08 — Portal GRADIP e sistemas USP](../planejamento/etapa-05/textos/A08_PORTAL_GRADIP_E_SISTEMAS_USP.md) |
-| Serviço de Graduação e documentos | [S01 — Serviço de Graduação e documentos](../planejamento/etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) |
 | Serviço de Graduação | [S01 — Serviço de Graduação e documentos](../planejamento/etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) |
+| Serviço de Graduação e documentos | [S01 — Serviço de Graduação e documentos](../planejamento/etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) |
 | Diplomas | [D02 — Diplomas](../planejamento/etapa-07/textos/D02_DIPLOMAS.md) |
 
 ## D02 — [Diplomas](../planejamento/etapa-07/textos/D02_DIPLOMAS.md)
@@ -306,7 +310,6 @@ Esses links externos levam diretamente às ferramentas; os links abaixo com ID A
 | --- | --- |
 | Diplomas | [D02 — Diplomas](../planejamento/etapa-07/textos/D02_DIPLOMAS.md) |
 | Serviço de Graduação e documentos | [S01 — Serviço de Graduação e documentos](../planejamento/etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) |
-| Serviço de Graduação | [S01 — Serviço de Graduação e documentos](../planejamento/etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) |
 
 ## S06 — [Sobre a Comissão de Graduação](../planejamento/etapa-05/textos/S06_SOBRE_A_COMISSAO_DE_GRADUACAO.md)
 
@@ -356,11 +359,10 @@ Esses links externos levam diretamente às ferramentas; os links abaixo com ID A
 | Transferência interna e externa | [I02 — Transferência interna e externa](../planejamento/etapa-04/textos/I02_TRANSFERENCIA_INTERNA_E_EXTERNA.md) |
 | Estudante especial | [I03 — Estudante especial](../planejamento/etapa-04/textos/I03_ESTUDANTE_ESPECIAL.md) |
 | Matrícula e retificação | [A03 — Matrícula e retificação](../planejamento/etapa-05/textos/A03_MATRICULA_E_RETIFICACAO.md) |
-| Primeiros passos dos ingressantes | [I04 — Primeiros passos dos ingressantes](../planejamento/etapa-04/textos/I04_PRIMEIROS_PASSOS_DOS_INGRESSANTES.md) |
-| Portal GRADIP e sistemas USP | [A08 — Portal GRADIP e sistemas USP](../planejamento/etapa-05/textos/A08_PORTAL_GRADIP_E_SISTEMAS_USP.md) |
-| Grade horária | [A02 — Grade horária](../planejamento/etapa-05/textos/A02_GRADE_HORARIA.md) |
+| roteiro para ingressantes | [I04 — Primeiros passos dos ingressantes](../planejamento/etapa-04/textos/I04_PRIMEIROS_PASSOS_DOS_INGRESSANTES.md) |
 | Calendário acadêmico | [A01 — Calendário acadêmico](../planejamento/etapa-05/textos/A01_CALENDARIO_ACADEMICO.md) |
-| Estrutura curricular e disciplinas | [C03 — Estrutura curricular e disciplinas](../planejamento/etapa-04/textos/C03_ESTRUTURA_CURRICULAR_E_DISCIPLINAS.md) |
+| Grade horária | [A02 — Grade horária](../planejamento/etapa-05/textos/A02_GRADE_HORARIA.md) |
+| matriz correspondente ao seu vínculo | [C03 — Estrutura curricular e disciplinas](../planejamento/etapa-04/textos/C03_ESTRUTURA_CURRICULAR_E_DISCIPLINAS.md) |
 | Créditos e acompanhamento curricular | [A07 — Créditos e acompanhamento curricular](../planejamento/etapa-05/textos/A07_CREDITOS_E_ACOMPANHAMENTO_CURRICULAR.md) |
 | Exclusão e trancamentos | [A04 — Exclusão e trancamentos](../planejamento/etapa-05/textos/A04_EXCLUSAO_E_TRANCAMENTOS.md) |
 | Cancelamento, reativação e retorno | [A05 — Cancelamento, reativação e retorno](../planejamento/etapa-05/textos/A05_CANCELAMENTO_REATIVACAO_E_RETORNO.md) |
@@ -373,20 +375,19 @@ Esses links externos levam diretamente às ferramentas; os links abaixo com ID A
 | Conclusão e colação de grau | [D01 — Conclusão e colação de grau](../planejamento/etapa-07/textos/D01_CONCLUSAO_E_COLACAO_DE_GRAU.md) |
 | Diplomas | [D02 — Diplomas](../planejamento/etapa-07/textos/D02_DIPLOMAS.md) |
 | Serviço de Graduação e documentos | [S01 — Serviço de Graduação e documentos](../planejamento/etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) |
+| Serviço de Graduação | [S01 — Serviço de Graduação e documentos](../planejamento/etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) |
 | Editais e avisos | [S05 — Editais e avisos](../planejamento/etapa-08/textos/S05_EDITAIS_E_AVISOS.md) |
 | Comunicados e deliberações da CG | [S07 — Comunicados e deliberações da CG](../planejamento/etapa-05/textos/S07_COMUNICADOS_E_DELIBERACOES_DA_CG.md) |
-| Serviço de Graduação | [S01 — Serviço de Graduação e documentos](../planejamento/etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) |
-| JúpiterWeb | [A08 — Portal GRADIP e sistemas USP](../planejamento/etapa-05/textos/A08_PORTAL_GRADIP_E_SISTEMAS_USP.md) |
 
 ## S05 — [Editais e avisos](../planejamento/etapa-08/textos/S05_EDITAIS_E_AVISOS.md)
 
 | Rótulo no texto | Destino editorial |
 | --- | --- |
 | Transferência interna e externa | [I02 — Transferência interna e externa](../planejamento/etapa-04/textos/I02_TRANSFERENCIA_INTERNA_E_EXTERNA.md) |
+| Formas de ingresso | [I01 — Formas de ingresso](../planejamento/etapa-04/textos/I01_FORMAS_DE_INGRESSO.md) |
 | Monitoria e tutoria | [O05 — Monitoria e tutoria](../planejamento/etapa-06/textos/O05_MONITORIA_E_TUTORIA.md) |
 | Bolsas de formação | [O07 — Bolsas de formação](../planejamento/etapa-06/textos/O07_BOLSAS_DE_FORMACAO.md) |
 | Apoio à permanência e acessibilidade | [V01 — Apoio à permanência e acessibilidade](../planejamento/etapa-06/textos/V01_APOIO_A_PERMANENCIA_E_ACESSIBILIDADE.md) |
-| Formas de ingresso | [I01 — Formas de ingresso](../planejamento/etapa-04/textos/I01_FORMAS_DE_INGRESSO.md) |
 | Primeiros passos dos ingressantes | [I04 — Primeiros passos dos ingressantes](../planejamento/etapa-04/textos/I04_PRIMEIROS_PASSOS_DOS_INGRESSANTES.md) |
 | Estudante especial | [I03 — Estudante especial](../planejamento/etapa-04/textos/I03_ESTUDANTE_ESPECIAL.md) |
 | Iniciação científica | [O03 — Iniciação científica](../planejamento/etapa-06/textos/O03_INICIACAO_CIENTIFICA.md) |
@@ -395,4 +396,4 @@ Esses links externos levam diretamente às ferramentas; os links abaixo com ID A
 | Calendário acadêmico | [A01 — Calendário acadêmico](../planejamento/etapa-05/textos/A01_CALENDARIO_ACADEMICO.md) |
 | Comunicados e deliberações da CG | [S07 — Comunicados e deliberações da CG](../planejamento/etapa-05/textos/S07_COMUNICADOS_E_DELIBERACOES_DA_CG.md) |
 
-Os vínculos acima correspondem às fichas editoriais. A substituição final dos destinos depende das rotas aprovadas e de uma leitura de contexto na interface.
+Os vínculos foram conferidos contra os textos desta revisão. As rotas finais dependem da aprovação e do WordPress.

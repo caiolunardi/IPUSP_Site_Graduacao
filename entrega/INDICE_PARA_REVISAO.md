@@ -99,3 +99,7 @@ Comece pela página inicial e percorra os oito grupos na sequência abaixo. Regi
 ## Aprovação
 
 Usar [registro de validação](REGISTRO_DE_APROVACAO.md) para documentar decisões, responsáveis e versões. Quando aprovados, somente os textos finais devem ser consolidados em `paginas/`. Fichas, auditoria e notas permanecem separadas.
+
+## Revisão pós-auditoria
+
+Use a [matriz de tratamento e roteiro de aceite](TRATAMENTO_AUDITORIA.md) durante a leitura das páginas. A redação foi revista em 24/12/2026; os textos ainda são minutas. Conferir, em especial, as condições de estreia do GRADIP, os pedidos dependentes da CG e as fontes atualizadas de editais.

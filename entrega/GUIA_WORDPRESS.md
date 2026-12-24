@@ -1,6 +1,6 @@
 # Guia de implantação em WordPress
 
-**Preparado para a equipe de informática, a ser utilizado somente após o aceite editorial.** A proposta contém 37 textos; nenhum é declarado homologado neste pacote. O site institucional explica, o Portal GRADIP presta serviços quando implantados e o Júpiter mantém registros e operações acadêmicas.
+**Preparado para a equipe de informática, a ser utilizado somente após o aceite editorial.** A proposta contém 37 textos; nenhum é declarado homologado neste pacote. O site institucional explica, o Portal GRADIP será o canal de serviços digitais na estreia e o Júpiter mantém registros e operações acadêmicas.
 
 ## 1. Preparação
 
@@ -30,7 +30,7 @@ Abertura breve, seguida pelos sete atalhos principais (portal GRADIP, grade visu
 ### Publicações, avisos e CG
 
 - S05: usar entradas datadas por processo/edição, com área responsável, publicação, situação, próximo prazo, retificação e destino original. Arquivar publicações encerradas sem apresentá-las como inscrições abertas.
-- S07: publicar apenas comunicados, deliberações e orientações formalmente autorizados; identificar origem, data, vigência e eventual substituição. Não divulgar requerimentos individuais.
+- S07: manter a minuta e retirar seus links do menu público enquanto não houver o primeiro comunicado autorizado; publicar apenas comunicados, deliberações e orientações formalmente autorizados; identificar origem, data, vigência e eventual substituição. Não divulgar requerimentos individuais.
 - S06: composição, atribuições, mandatos e canal institucional conforme validação da CG.
 - Caso o template ofereça posts/categorias, usar registros reutilizáveis por assunto, sem multiplicar PDFs e regras em páginas diferentes. Mudanças da fonte devem ser refletidas no índice correspondente.
 
@@ -47,9 +47,13 @@ Usar a [matriz das 24 rotas e destinos complementares](../planejamento/MAPA_DE_N
 - [ ] Todas as páginas autorizadas possuem título, caminho definitivo, menu e conteúdo correspondentes ao aceite.
 - [ ] Links internos levam ao conteúdo correto, externos são verificados, documentos abrem e não há destinos provisórios.
 - [ ] Assuntos repetidos remetem ao conteúdo canônico em vez de replicar instruções.
-- [ ] Navegação funciona em desktop e celular; teclas Tab/Enter, foco visível, ordem de leitura e controles expansíveis operáveis por teclado.
+- [ ] Desktop e celular: testar largura de 320 CSS px e zoom de 200%; texto e controles não se sobrepõem, tabelas largas podem rolar dentro do próprio bloco.
+- [ ] Navegar apenas por Tab, Shift+Tab, Enter e Espaço; menu e acordeões operáveis, foco visível e ordem coerente, sem armadilha de teclado.
+- [ ] Testar com leitor de tela uma jornada de ingresso, busca de grade e documentos; títulos, links, tabelas e estados são anunciados de forma compreensível.
+- [ ] Conferir contraste (WCAG AA: texto comum 4,5:1, grande 3:1), imagens com alternativa adequada e ausência de informação transmitida apenas pela cor.
 - [ ] Títulos hierárquicos, links descritivos, textos alternativos, contraste e tabelas de leitura adequada; não depender de cor ou imagem para dados essenciais.
 - [ ] Testes de jornada: candidato encontra ingresso; aluno encontra grade, matrícula, solicitação e estágio; concluinte encontra colação e diploma; cidadão encontra CG e atendimento.
+- [ ] GRADIP está em produção, com os serviços discente anunciados testados de ponta a ponta com dados sintéticos; nenhum link operacional encaminha ao ensaio ou à prévia de grade. A07/G00/A08 indicam exatamente os currículos homologados. Teste a consulta oficial, as três URLs diretas, solicitação e acompanhamento. Confirmar o tratamento dos protocolos anteriores e atualizar os endereços se houver domínio institucional definitivo.
 - [ ] Conteúdo e procedimentos locais foram conferidos; S05 e S07 têm responsáveis que podem atualizar avisos e documentos.
 - [ ] Redirecionamentos conferidos e sem ciclos; páginas existentes preservadas onde necessário; plano de reversão disponível.
 - [ ] Somente após aceite institucional e técnico, autorizar publicação. Confirmar navegação e links novamente após implantação.

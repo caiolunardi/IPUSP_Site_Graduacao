@@ -1,6 +1,6 @@
 # Requerimentos acadêmicos
 
-Esta página orienta pedidos relacionados à sua formação. Para inclusão de disciplinas, consulte [Matrícula e retificação](A03_MATRICULA_E_RETIFICACAO.md). Para documentos, consulte [Serviço de Graduação e documentos](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).
+Nesta página estão os pedidos ligados à formação: aproveitamento de estudos, abertura de outra habilitação e registro de atividades. Inclusão de disciplinas segue o procedimento de [Matrícula e retificação](A03_MATRICULA_E_RETIFICACAO.md); para histórico e declarações, veja [Serviço de Graduação e documentos](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).
 
 ## Aproveitamento de estudos
 
@@ -10,19 +10,19 @@ O reconhecimento depende de avaliação acadêmica e não é automático. Para d
 
 ## Abertura de habilitação
 
-Se deseja cursar o Bacharelado ou a Licenciatura, conheça as diferenças em [Formação e habilitações](../../etapa-04/textos/C02_FORMACAO_E_HABILITACOES.md). Confira as condições do seu currículo, o período de solicitação e o procedimento aplicável antes de requerer a abertura.
+O Bacharelado e a Licenciatura têm requisitos distintos. De acordo com as orientações curriculares do Júpiter, a abertura do Bacharelado é possível a partir do 7º semestre e a da Licenciatura a partir do 2º, até o fim do semestre de conclusão do Psicólogo ou do Bacharelado. Veja [Formação e habilitações](../../etapa-04/textos/C02_FORMACAO_E_HABILITACOES.md) e encaminhe o pedido pelo GRADIP no período previsto.
 
 ## Registro de atividades formativas
 
 Identifique a categoria da atividade de acordo com seu currículo:
 
-- **AAC:** Atividades Acadêmicas Complementares, quando exigidas na formação.
+- **AAC:** Atividades Acadêmicas Complementares. O reconhecimento depende do currículo; veja as matrizes em [Estrutura curricular e disciplinas](../../etapa-04/textos/C03_ESTRUTURA_CURRICULAR_E_DISCIPLINAS.md).
 - **AEX:** Atividades Extensionistas Curriculares, realizadas no âmbito da extensão universitária.
 - **ATPA:** Atividades Teórico-Práticas de Aprofundamento, quando previstas no currículo da Licenciatura.
 - **PCC:** Prática como Componente Curricular, quando prevista na matriz aplicável.
 
-As modalidades possuem regras próprias de reconhecimento. Não considere que uma atividade poderá ser automaticamente contabilizada em categorias diferentes. Para verificar as exigências, consulte [Estrutura curricular e disciplinas](../../etapa-04/textos/C03_ESTRUTURA_CURRICULAR_E_DISCIPLINAS.md).
+Cada categoria tem critérios próprios de reconhecimento. Confira a exigência de sua matriz antes de encaminhar comprovantes.
 
 ## Como encaminhar o pedido
 
-Consulte [Portal GRADIP e sistemas USP](A08_PORTAL_GRADIP_E_SISTEMAS_USP.md) para identificar os canais disponíveis. Se o procedimento não estiver disponível em sistema ou se houver dúvida sobre a documentação, procure o [Serviço de Graduação](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md). Guarde o protocolo e acompanhe a decisão antes de considerar o requisito cumprido.
+Acesse o [Portal de Serviços dos Alunos](https://gradip-plataforma-beta.gradip-usp.workers.dev/) e escolha o requerimento, se disponível para seu caso. Anexe os documentos solicitados. Guarde o protocolo e acompanhe a decisão. Se o procedimento não estiver disponível ou você tiver dúvida sobre os documentos, fale com o [Serviço de Graduação](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).

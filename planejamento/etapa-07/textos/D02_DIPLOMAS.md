@@ -1,6 +1,6 @@
 # Diplomas
 
-Encontre aqui as orientações para obter e conferir seu diploma de graduação da USP, inclusive se você já se formou há muitos anos.
+O diploma comprova a conclusão de uma habilitação. As orientações abaixo valem também para quem já se formou há muitos anos.
 
 ## Primeira via
 
@@ -27,7 +27,7 @@ O diploma virtual certificado, oferecido pela USP antes da adoção do documento
 
 ## Como confirmar a autenticidade
 
-- Para diplomas digitais, utilize o código ou QR Code apresentado no documento para consultar a validação disponibilizada pela instituição. A verificação da estrutura do XML no serviço do MEC não substitui a conferência de autenticidade e validade do documento emitido pela USP.
+- Para diplomas digitais, utilize o código ou QR Code apresentado no documento para consultar a validação disponibilizada pela instituição. O verificador do MEC confere a estrutura do XML; para confirmar a autenticidade do diploma, use o código ou QR Code do documento.
 - Para diplomas tradicionais, consulte as [orientações de confirmação de autenticidade da Secretaria Geral](https://sites.usp.br/secretariageral/registro-de-diplomas/confirmacao-de-autenticidade-de-diploma/), que encaminham ao serviço oficial de consulta.
 
 Não envie documentos ou dados acadêmicos a serviços de verificação não oficiais.

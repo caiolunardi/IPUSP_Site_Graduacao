@@ -1,12 +1,12 @@
 # Formas de ingresso
 
-O curso de Psicologia do IPUSP é gratuito e oferecido pela Universidade de São Paulo. O ingresso regular ocorre na habilitação Formação de Psicólogo. Os processos seletivos têm regras, modalidades de concorrência, vagas e calendários próprios, publicados a cada edição.
+O curso de Psicologia do IPUSP é gratuito. O ingresso regular ocorre pela Formação de Psicólogo, por meio do Vestibular FUVEST, do ENEM-USP ou do Provão Paulista Seriado. Cada processo tem edital e calendário próprios.
 
 ## Processos de seleção
 
 ### Vestibular FUVEST
 
-O vestibular é organizado pela Fundação Universitária para o Vestibular (FUVEST). Consulte as regras da edição, a carreira Psicologia no campus de São Paulo, as vagas, os documentos e as etapas da seleção.
+A FUVEST organiza o vestibular da USP. No edital, procure a carreira Psicologia, campus de São Paulo, e a distribuição de vagas por modalidade de concorrência.
 
 [Acompanhar o Vestibular da USP — FUVEST](https://www.fuvest.br/vestibular-da-usp/)
 
@@ -24,16 +24,16 @@ Modalidade de ingresso vinculada ao Provão Paulista Seriado do Ensino Médio, s
 
 ## Ações afirmativas e outras modalidades
 
-As modalidades de vagas e os requisitos de comprovação variam entre os processos. Consulte os respectivos editais e as orientações da Pró-Reitoria de Graduação (PRG), inclusive para modalidades adicionais quando houver oferta de vagas para o curso.
+As reservas de vagas e os documentos exigidos dependem do processo seletivo. Outras modalidades, como o ingresso por competições do conhecimento, dependem da oferta de vagas para Psicologia na edição.
 
 [Consultar orientações de matrícula e ingresso da USP para 2027](https://prg.usp.br/instrucoes-para-matricula-2027/)
 
 ## Outras possibilidades
 
 - **Transferência:** para estudantes de graduação que pretendem mudar de curso ou instituição, quando houver processo e vagas. Consulte [Transferência interna e externa](I02_TRANSFERENCIA_INTERNA_E_EXTERNA.md).
-- **Portadores de diploma de graduação:** eventual oferta depende de edital específico. Consulte [Editais e avisos](../../etapa-08/textos/S05_EDITAIS_E_AVISOS.md).
+- **Já tenho diploma de graduação:** é possível concorrer pelos processos regulares, inclusive pelo ENEM-USP, observadas as regras do edital. Quem já concluiu o mesmo curso na USP não pode se matricular novamente, salvo as exceções regulamentadas. As vagas exclusivas para graduados dependem de edital próprio do IPUSP. Acompanhe [Editais e avisos](../../etapa-08/textos/S05_EDITAIS_E_AVISOS.md).
 - **Candidatos estrangeiros:** podem consultar os requisitos dos processos seletivos regulares e verificar as condições do [Programa de Estudantes-Convênio de Graduação (PEC-G)](https://prg.usp.br/programa-de-estudantes-convenio-de-graduacao-pec-g/). Para mobilidade temporária, consulte [Intercâmbio e mobilidade](../../etapa-06/textos/O06_INTERCAMBIO_E_MOBILIDADE.md).
-- **[Estudante especial](I03_ESTUDANTE_ESPECIAL.md):** modalidade para disciplinas isoladas, distinta do ingresso regular. Consulte Estudante especial.
+- **Quero cursar disciplinas isoladas:** veja [Estudante especial](I03_ESTUDANTE_ESPECIAL.md).
 
 ## Foi convocado para ingressar?
 

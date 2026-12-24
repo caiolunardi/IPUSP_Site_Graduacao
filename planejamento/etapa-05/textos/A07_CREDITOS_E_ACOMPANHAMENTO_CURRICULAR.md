@@ -1,12 +1,12 @@
 # Créditos e acompanhamento curricular
 
-Acompanhe o que já foi cumprido e o que falta para concluir sua formação. O total de créditos, por si só, não garante a integralização curricular: é preciso cumprir as exigências da sua matriz e habilitação.
+Saber quantos créditos você acumulou é apenas parte da conferência para concluir o curso. É preciso cumprir também as disciplinas e as demais exigências do seu currículo e habilitação.
 
 ## Ferramenta de contagem de créditos do GRADIP
 
 **[Acessar a contagem de créditos](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/contagem-creditos)**
 
-Selecione o currículo e a habilitação, informe os créditos e as horas já cumpridos e acompanhe visualmente seu progresso e os requisitos que faltam para concluir o curso. Utilize seus registros acadêmicos como referência. O resultado auxilia o planejamento, mas não substitui a conferência de integralização pelo Serviço de Graduação.
+A ferramenta atende atualmente às três habilitações do currículo 47012. Selecione a sua habilitação e informe os créditos e as horas a partir dos registros acadêmicos; o gráfico mostra o que foi cumprido e o que falta. Quem está vinculado a outro currículo deve usar a matriz correspondente no Júpiter, sem aplicar a regra do 47012. A contagem serve para planejamento e não substitui a conferência de integralização pelo Serviço de Graduação.
 
 ## Entenda os créditos
 
@@ -19,7 +19,7 @@ Na USP, um crédito-aula corresponde a 15 horas e um crédito-trabalho correspon
 3. Compare disciplinas obrigatórias, optativas e demais componentes exigidos com o que já está registrado.
 4. Se houver divergência ou atividade ainda não reconhecida, consulte [Requerimentos acadêmicos](A06_REQUERIMENTOS_ACADEMICOS.md) ou procure o [Serviço de Graduação](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).
 
-Ao planejar a matrícula, verifique também seu período ideal calculado. Esse indicador considera o progresso nas disciplinas e auxilia a matrícula interativa; não substitui a conferência de todos os requisitos para conclusão.
+O período ideal calculado pelo Júpiter considera seu progresso nas disciplinas e ajuda na escolha de turmas durante a matrícula interativa.
 
 [Como consultar o período ideal de matrícula — PRG](https://prg.usp.br/alunos-2/jupiter-web-em-videos/como-consultar-seu-periodo-ideal-pm/).
 

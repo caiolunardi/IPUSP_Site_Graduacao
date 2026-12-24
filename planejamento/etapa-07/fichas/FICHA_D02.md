@@ -26,14 +26,12 @@ O conteúdo atual de P10/P23 reproduz Res.5490/2008, expressamente revogada com 
 - [Verificador de estrutura XML MEC — destino a reconferir](https://verificadordiplomadigital.mec.gov.br/visualizar)
 - [Portaria MEC 70/2025 — texto normativo](https://mecnormas.mec.gov.br/pesquisa/detalhar/4596)
 
-## Links internos a resolver na entrega
+## Links internos
 
 | Rótulo no texto | Destino |
 | --- | --- |
 | Conclusão e colação de grau | D01 |
 | Serviço de Graduação | S01 |
-
-Resolver links internos somente no mapa final; o link a uma fonte oficial não constitui teste autenticado ou aprovação de um procedimento.
 
 ## Pendências antes de aprovar
 
@@ -42,3 +40,5 @@ Confirmar tratamento dos diplomas da transição e de egressos antigos, prazo e 
 ## Inserção e manutenção
 
 Usar título nativo do WordPress, subtítulos hierárquicos, listas e links descritivos. Não inserir esta ficha na página pública. Designar responsáveis pela revisão de regras, procedimentos, sistemas e mensagens vigentes.
+
+**Revisão editorial de 24/12/2026:** as alterações e condições de aceite estão na [matriz de tratamento da auditoria](../../../entrega/TRATAMENTO_AUDITORIA.md). A página continua sendo proposta, sujeita à validação institucional.

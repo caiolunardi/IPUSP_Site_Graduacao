@@ -15,8 +15,20 @@
 
 ## Links internos
 
-Transferência interna e externa → I02; Estudante especial → I03 (rótulo da modalidade e remissão); Primeiros passos dos ingressantes → I04; Editais e avisos → S05; Intercâmbio e mobilidade → O06.
+| Rótulo no texto | Destino |
+| --- | --- |
+| Transferência interna e externa | I02 |
+| Editais e avisos | S05 |
+| Intercâmbio e mobilidade | O06 |
+| Estudante especial | I03 |
+| Primeiros passos dos ingressantes | I04 |
 
 ## Pendências
 
 Revisar os editais vigentes na data da implantação. Confirmar se haverá edital de portadores de diploma e eventual oferta de Competições do Conhecimento para o IPUSP antes de anunciar disponibilidade. Não transportar a distribuição de vagas e cotas do site anterior, manual de 2019 ou dados de SiSU. A página usa os processos oficiais como referência única.
+
+**Revisão editorial de 24/12/2026:** as alterações e condições de aceite estão na [matriz de tratamento da auditoria](../../../entrega/TRATAMENTO_AUDITORIA.md). A página continua sendo proposta, sujeita à validação institucional.
+
+### Condição específica desta revisão
+
+ENEM-USP 2027 admite portadores de diploma reconhecido e exige ENEM da edição; conferir regras da modalidade na fonte https://www.fuvest.br/enem-usp/. Não anunciar vaga de medalhista sem edital para Psicologia.

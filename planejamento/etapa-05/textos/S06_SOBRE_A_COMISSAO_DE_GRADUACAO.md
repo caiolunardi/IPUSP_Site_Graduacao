@@ -1,12 +1,12 @@
 # Sobre a Comissão de Graduação
 
-A Comissão de Graduação (CG) do Instituto de Psicologia é o colegiado responsável por orientar e acompanhar o ensino de graduação, em consonância com as diretrizes da Universidade de São Paulo e com o projeto pedagógico do curso.
+A Comissão de Graduação (CG) é o colegiado responsável pelo ensino de graduação do Instituto de Psicologia, seguindo as diretrizes da Universidade de São Paulo.
 
 ## O que a CG faz
 
 - Acompanha o ensino, a organização curricular e a avaliação da formação.
-- Analisa propostas acadêmicas, programas de disciplinas, vagas e processos de reconhecimento do curso, segundo suas competências.
-- Examina processos acadêmicos de sua competência, como transferências e reativação de matrícula.
+- Analisa propostas acadêmicas, programas de disciplinas, vagas e processos de reconhecimento do curso.
+- Examina processos acadêmicos, como transferências e pedidos de reativação de matrícula.
 - Articula o trabalho das áreas responsáveis pela formação e propõe melhorias do ensino.
 
 ## Composição

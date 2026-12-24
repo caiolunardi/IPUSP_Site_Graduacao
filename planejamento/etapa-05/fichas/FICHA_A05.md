@@ -19,15 +19,12 @@ Regimento Geral consolidado arts.74–76 e 80: cancelamento voluntário/administ
 - [Resolução 5434/2008 (alteração)](https://leginf.usp.br/?resolucao=resolucao-no-5434-de-05-de-marco-de-2008)
 - [Resolução 3973/1992](https://leginf.usp.br/resolucoes/resolucao-cog-no-3973-de-20-de-novembro-de1992/)
 
-## Links internos a resolver na entrega
+## Links internos
 
 | Rótulo no texto | Destino |
 | --- | --- |
 | Exclusão e trancamentos | A04 |
 | Serviço de Graduação | S01 |
-| Comissão de Graduação (CG) | S06 |
-
-Resolver no índice final; não criar hiperlinks fictícios ou publicar conteúdo enquanto a informação e os destinos estiverem pendentes. Links a fontes e serviços externos não equivalem a teste autenticado nem a aprovação institucional.
 
 ## Pendências antes de aprovar
 
@@ -36,3 +33,9 @@ Confirmar processo local de cancelamento voluntário, reativação após trancam
 ## Inserção e manutenção
 
 Usar o título como título nativo WordPress, subtítulos hierárquicos, listas e links descritivos. O texto não inclui esta ficha. Manter somente a página canônica do assunto; revisar quando houver mudança na regra, fluxo, oferta ou canal, e antes do semestre pertinente. Designar titular e substituto para manutenção.
+
+**Revisão editorial de 24/12/2026:** as alterações e condições de aceite estão na [matriz de tratamento da auditoria](../../../entrega/TRATAMENTO_AUDITORIA.md). A página continua sendo proposta, sujeita à validação institucional.
+
+### Condição específica desta revisão
+
+Regimento Geral arts. 75, 76 e 80 (consolidado) verificados. Confirmar prazo local de uma semana antes da primeira interação, canal de reativação/retorno/cancelamento e exceção de vaga. Não anunciar formulário específico sem homologação.

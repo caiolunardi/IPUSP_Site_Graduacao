@@ -127,3 +127,7 @@ Total atualizado: 98 destinos HTTPS distintos, 92 respostas 200/206 e seis 503. 
 | G00, A07, A08 | [Contagem de créditos](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/contagem-creditos) | Rota discente confirmada no catálogo e nas seções do aluno; base HTTP 200 anteriormente, execução no navegador a validar. |
 
 Total atualizado: 100 URLs HTTPS distintas, 98 já consultadas por HTTP nas rodadas anteriores (92 resultados 200/206, seis 503). As duas novas URLs com fragmento não são recursos HTTP distintos da base; não atribuir status de funcionamento apenas pela resposta do servidor. Confirmar ambas após implantação do portal em produção.
+
+## Revisão pós-auditoria, 24/12/2026
+
+A verificação anterior é preservada como evidência histórica. Os textos revistos têm 101 URLs HTTPS distintas; o [tratamento da auditoria](../../entrega/TRATAMENTO_AUDITORIA.md) registra a contagem e as pendências de homologação. A nova referência normativa de trancamento é a [Resolução CoG 4811/2000](https://leginf.usp.br/resolucoes/resolucao-cog-no-4811-de-26-de-dezembro-de-2000/), consultada em 24/12/2026. Não houve nova varredura HTTP de todos os endereços.

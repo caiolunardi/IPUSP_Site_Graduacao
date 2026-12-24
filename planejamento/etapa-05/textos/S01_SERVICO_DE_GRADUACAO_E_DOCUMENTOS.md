@@ -1,12 +1,12 @@
 # Serviço de Graduação e documentos
 
-O Serviço de Graduação do Instituto de Psicologia atende estudantes, egressos e demais interessados em assuntos acadêmicos do curso.
+O Serviço de Graduação do Instituto de Psicologia atende estudantes, egressos e candidatos em assuntos relacionados ao ingresso, à matrícula, à formação e à documentação acadêmica.
 
 ## Atendimento
 
 - E-mail: [gradip@usp.br](mailto:gradip@usp.br)
 - Telefone: (11) 3091-4177
-- Endereço: Av. Prof. Mello Moraes, 1721, sala 14, Cidade Universitária, São Paulo – SP, CEP 05508-030.
+- Endereço: Av. Prof. Mello Moraes, 1721, Bloco G, 1º andar, sala 14, Cidade Universitária, São Paulo – SP, CEP 05508-030.
 - Horário: segunda a sexta-feira, das 14h às 18h, observados feriados e eventuais alterações divulgadas pelo Instituto.
 
 ## Documentos acadêmicos
@@ -24,8 +24,8 @@ Os prazos abaixo são contados em dias úteis a partir do primeiro dia útil pos
 | Conteúdo programático de disciplina avulsa | 5 dias | 5 dias |
 | Conteúdo programático completo | 20 dias | 20 dias |
 
-Para [diplomas](../../etapa-07/textos/D02_DIPLOMAS.md), consulte Diplomas. Para procedimentos que envolvam a formação ou a matrícula, consulte [Requerimentos acadêmicos](A06_REQUERIMENTOS_ACADEMICOS.md) e [Matrícula e retificação](A03_MATRICULA_E_RETIFICACAO.md).
+Outros serviços: [Diplomas](../../etapa-07/textos/D02_DIPLOMAS.md), [Requerimentos acadêmicos](A06_REQUERIMENTOS_ACADEMICOS.md) e [Matrícula e retificação](A03_MATRICULA_E_RETIFICACAO.md).
 
 ## Estágios não obrigatórios
 
-O atendimento específico relacionado a [estágios não obrigatórios](../../etapa-06/textos/O02_ESTAGIOS_NAO_OBRIGATORIOS.md) está organizado em página própria: Estágios não obrigatórios.
+Para contato com a Área de Estágios e orientações sobre formalização, veja [Estágios não obrigatórios](../../etapa-06/textos/O02_ESTAGIOS_NAO_OBRIGATORIOS.md).

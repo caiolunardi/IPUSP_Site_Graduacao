@@ -20,13 +20,12 @@ PRPI mantém página de IC/IT com PIBIC/PIBITI 2026/2027 e outros programas; IPU
 - [PIBIC IPUSP](https://www.ip.usp.br/site/pibic/)
 - [Pré-IC PRPI](https://prpi.usp.br/programas/pre-iniciacao-cientifica/)
 
-## Links internos a resolver na entrega
+## Links internos
 
 | Rótulo no texto | Destino |
 | --- | --- |
 | Bolsas de formação | O07 |
-
-Resolver no índice final; não criar hiperlinks fictícios nem resolver links de páginas de outras áreas por redirecionamento indiscriminado. Links a fontes e sistemas externos não equivalem a teste autenticado ou ratificação do procedimento.
+| estrutura curricular | C03 |
 
 ## Pendências antes de aprovar
 
@@ -35,3 +34,9 @@ Validar canal local, procedimentos para IC sem bolsa, formalização de orienta�
 ## Inserção e manutenção
 
 Usar o título como título nativo WordPress, subseções hierárquicas, listas e links descritivos. Não inserir esta ficha no site. Ao publicar, confirmar edição e situação de editais e documentos, não copiar prazos e valores em várias páginas e designar titular e substituto da manutenção.
+
+**Revisão editorial de 24/12/2026:** as alterações e condições de aceite estão na [matriz de tratamento da auditoria](../../../entrega/TRATAMENTO_AUDITORIA.md). A página continua sendo proposta, sujeita à validação institucional.
+
+### Condição específica desta revisão
+
+Matriz 47013-0 inclui Trabalho de Pesquisa I e II; confirmar a posição no currículo e separar de IC opcional.

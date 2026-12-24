@@ -21,15 +21,13 @@ Edital local IP/CG/09/2026 acessível no site público, 7 páginas, vigência 01
 - [PAP–Tutoria PRG](https://prg.usp.br/programa-de-apoio-pedagogico-pap-tutoria-2/)
 - [PAP–Tutoria 01/2027](https://prg.usp.br/wp-content/uploads/Edital-PAP-Tutoria-01-2027-1.pdf)
 
-## Links internos a resolver na entrega
+## Links internos
 
 | Rótulo no texto | Destino |
 | --- | --- |
 | Editais e avisos | S05 |
 | Bolsas de formação | O07 |
 | Primeiros passos dos ingressantes | I04 |
-
-Resolver no índice final; não criar hiperlinks fictícios nem resolver links de páginas de outras áreas por redirecionamento indiscriminado. Links a fontes e sistemas externos não equivalem a teste autenticado ou ratificação do procedimento.
 
 ## Pendências antes de aprovar
 
@@ -38,3 +36,9 @@ Validar a edição vigente na implantação, disponibilização pública dos pro
 ## Inserção e manutenção
 
 Usar o título como título nativo WordPress, subseções hierárquicas, listas e links descritivos. Não inserir esta ficha no site. Ao publicar, confirmar edição e situação de editais e documentos, não copiar prazos e valores em várias páginas e designar titular e substituto da manutenção.
+
+**Revisão editorial de 24/12/2026:** as alterações e condições de aceite estão na [matriz de tratamento da auditoria](../../../entrega/TRATAMENTO_AUDITORIA.md). A página continua sendo proposta, sujeita à validação institucional.
+
+### Condição específica desta revisão
+
+Editais IP/CG/09/2026 e PAP 01/2027: oito e dez horas semanais, respectivamente; PAP a partir do segundo ano. Valores e períodos no edital/S05, não repetir valores na página estável.

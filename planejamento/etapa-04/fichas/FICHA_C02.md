@@ -14,8 +14,13 @@
 
 ## Links internos
 
-Requerimentos acadêmicos → A06; Estrutura curricular e disciplinas → C03. Vincular as duas frases correspondentes no último parágrafo.
+| Rótulo no texto | Destino |
+| --- | --- |
+| Requerimentos acadêmicos | A06 |
+| Estrutura curricular e disciplinas | C03 |
 
 ## Pendências
 
 Confirmar com o Serviço de Graduação e CoC os requisitos, janela e canal de abertura das habilitações por currículo, inclusive eventual situação após a conclusão, antes da publicação de A06. Validar a descrição de atuação da Licenciatura. Redirecionar o endereço antigo /habilitacoes-graduacao/ para C02, em vez de deixar duas respostas indexadas.
+
+**Revisão editorial de 24/12/2026:** as alterações e condições de aceite estão na [matriz de tratamento da auditoria](../../../entrega/TRATAMENTO_AUDITORIA.md). A página continua sendo proposta, sujeita à validação institucional.

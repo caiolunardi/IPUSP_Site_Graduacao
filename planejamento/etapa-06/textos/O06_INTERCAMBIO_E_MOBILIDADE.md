@@ -1,13 +1,13 @@
 # Intercâmbio e mobilidade
 
-A mobilidade acadêmica permite realizar parte da formação em outra instituição, no Brasil ou no exterior, de acordo com as condições do programa e o planejamento acadêmico.
+Estudantes do IPUSP podem, por meio de programas de mobilidade, cursar parte da graduação em outra instituição brasileira ou estrangeira.
 
 ## Sou estudante do IPUSP e quero estudar no exterior
 
 1. Pesquise instituições, disciplinas, requisitos de idioma e condições de mobilidade.
 2. Consulte os convênios e os editais disponíveis. Um convênio não garante oferta de vagas.
 3. Planeje as disciplinas com a orientação acadêmica do Instituto e verifique as possibilidades de reconhecimento no retorno.
-4. Candidate-se conforme as regras do edital. Após a aceitação definitiva, organize a documentação, seguro, visto quando aplicável e despesas de viagem e permanência.
+4. Inscreva-se no edital. Após o aceite, organize documentação, seguro, moradia, custos de viagem e, se exigido, visto.
 5. No retorno, encaminhe os documentos acadêmicos para análise de aproveitamento e regularização.
 
 - [Orientações do IPUSP para graduação no exterior](https://www.ip.usp.br/site/graduacao/)

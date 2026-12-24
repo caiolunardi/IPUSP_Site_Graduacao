@@ -1,6 +1,6 @@
 # Estágios curriculares
 
-Os estágios curriculares obrigatórios integram a formação em Psicologia. São experiências supervisionadas previstas no projeto pedagógico e necessárias à conclusão da habilitação correspondente.
+Os estágios curriculares são obrigatórios, supervisionados e realizados dentro das disciplinas previstas na matriz de cada habilitação.
 
 ## Como identificar os estágios da sua formação
 
@@ -8,7 +8,7 @@ Consulte [Estrutura curricular e disciplinas](../../etapa-04/textos/C03_ESTRUTUR
 
 ## Como participar
 
-1. Consulte a oferta e os requisitos da disciplina de estágio em [Grade horária](../../etapa-05/textos/A02_GRADE_HORARIA.md) e no [JúpiterWeb](../../etapa-05/textos/A08_PORTAL_GRADIP_E_SISTEMAS_USP.md).
+1. Consulte a oferta e os requisitos da disciplina no [JúpiterWeb](https://uspdigital.usp.br/jupiterweb/).
 2. Realize a matrícula conforme as orientações de [Matrícula e retificação](../../etapa-05/textos/A03_MATRICULA_E_RETIFICACAO.md).
 3. Siga as instruções do docente responsável quanto às atividades, supervisão, campo de estágio e formalização.
 4. Quando houver estágio em uma instituição externa, confirme com o responsável a documentação, a aprovação do plano, o termo de compromisso e a cobertura contra acidentes pessoais antes de iniciar.
