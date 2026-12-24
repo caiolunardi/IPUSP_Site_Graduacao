@@ -28,7 +28,6 @@ A Lei de Estágio foi consultada no Planalto, mas a checagem HTTP direta obteve 
 | --- | --- |
 | Estrutura curricular e disciplinas | C03 |
 | Matrícula e retificação | A03 |
-| Estágios não obrigatórios | O02 |
 | Serviço de Graduação | S01 |
 
 ## Pendências antes de aprovar
@@ -40,3 +39,5 @@ Validar procedimentos por habilitação, tipos de estágio e campos de prática,
 Usar o título como título nativo WordPress, subseções hierárquicas, listas e links descritivos. Não inserir esta ficha no site. Ao publicar, confirmar edição e situação de editais e documentos, não copiar prazos e valores em várias páginas e designar titular e substituto da manutenção.
 
 **Revisão editorial de 24/12/2026:** as alterações e condições de aceite estão na [matriz de tratamento da auditoria](../../../entrega/TRATAMENTO_AUDITORIA.md). A página continua sendo proposta, sujeita à validação institucional.
+
+**Revisão editorial AUD-02 (24/12/2026):** Link de estágios não obrigatórios aponta à página institucional atual, preservada até proposta da área. A página permanece em revisão; nenhuma liberação de produção ocorreu.

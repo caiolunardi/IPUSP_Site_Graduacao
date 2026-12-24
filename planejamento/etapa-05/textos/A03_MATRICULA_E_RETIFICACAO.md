@@ -12,13 +12,15 @@ A matrícula nas disciplinas é renovada a cada semestre. Se você está ingress
 
 É obrigatório participar de pelo menos uma interação de matrícula. Inscrição não garante vaga. Após a consolidação, a disciplina deve aparecer com a situação MA (matriculado). Acompanhar o resultado é responsabilidade do estudante; cursar uma disciplina sem matrícula regular pode impedir o registro de nota e frequência.
 
+Em regra, a matrícula deve ter pelo menos 12 horas-aula semanais. Há exceções para conclusão do curso, impedimento por reprovação em pré-requisito e força maior reconhecida pela CG. Se estiver nessa situação, procure o Serviço de Graduação antes do processamento da matrícula.
+
 [Tutorial de matrícula interativa da PRG](https://prg.usp.br/alunos-2/jupiter-web-em-videos/matricula-interativa/).
 
 ## Requerimentos de matrícula
 
-Quando houver necessidade de inclusão não atendida nas interações, consulte o período de requerimentos. No Júpiter, informe o motivo, a justificativa, a disciplina, a turma e a classificação no seu currículo. Cadastre um pedido por turma e acompanhe a decisão.
+Não conseguiu vaga nas interações? Peça a inclusão pelo Júpiter durante o período de requerimentos indicado no [Calendário acadêmico](A01_CALENDARIO_ACADEMICO.md). No Júpiter, informe o motivo, a justificativa, a disciplina, a turma e a classificação no seu currículo. Cadastre um pedido por turma e acompanhe a decisão.
 
-Se não participou da matrícula interativa, procure o [Serviço de Graduação](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) para orientação. O deferimento depende da análise competente; o envio do requerimento não equivale à matrícula.
+Se não participou da matrícula interativa, procure o [Serviço de Graduação](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) para orientação. Enviar o requerimento não garante a matrícula. Acompanhe a resposta no Júpiter.
 
 [Tutorial de requerimentos da PRG](https://prg.usp.br/alunos-2/jupiter-web-em-videos/requerimento-de-matricula-online/).
 

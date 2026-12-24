@@ -1,30 +1,31 @@
 # Cartão USP e BUSP
 
-O Cartão USP identifica o estudante perante a Universidade. O Bilhete USP (BUSP) é utilizado nos ônibus circulares do campus Butantã.
+São dois cartões. O **Cartão USP** identifica você na Universidade. O **BUSP** permite usar gratuitamente determinadas linhas circulares entre a Cidade Universitária e o metrô Butantã.
 
 ## Cartão USP
 
-- **Digital:** utilize o aplicativo [e-Card USP](https://sti.usp.br/gestao-e-governanca/apps-usp/e-card-usp/) com suas credenciais institucionais.
-- **Físico:** entre no [JúpiterWeb](https://uspdigital.usp.br/jupiterweb/), acesse o menu Cartões USP e faça a solicitação conforme sua situação. Acompanhe o pedido e siga as orientações para retirada e ativação.
+A versão digital fica no aplicativo [e-Card USP](https://sti.usp.br/gestao-e-governanca/apps-usp/e-card-usp/). Entre com o número USP e a Senha Única.
 
-[Tutorial de solicitação do Cartão USP — PRG](https://prg.usp.br/alunos-2/jupiter-web-em-videos/como-solicitar-seu-cartao-usp/).
+Para ter o cartão físico, faça o pedido no [JúpiterWeb](https://uspdigital.usp.br/jupiterweb/), no menu Cartão USP. A PRG tem um [tutorial em vídeo](https://prg.usp.br/alunos-2/jupiter-web-em-videos/como-solicitar-seu-cartao-usp/).
 
-A segunda via pode ter cobrança ou isenção, dependendo do motivo. Em caso de perda, dano ou alteração dos dados, fale com o [Serviço de Graduação](../../etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) antes de pagar a taxa.
+A segunda via pode ser cobrada ou não, conforme o motivo. Antes de pagar, fale com o [Serviço de Graduação](../../etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).
 
-## Bilhete USP (BUSP)
+## BUSP
 
-O BUSP permite o uso gratuito de determinadas linhas circulares que conectam a Cidade Universitária ao metrô Butantã.
+**Primeira via:** peça no JúpiterWeb, no menu Cartão USP, opção Solicitação Bilhete USP.
 
-1. Para a primeira via, entre no JúpiterWeb e escolha Cartão USP, depois Solicitação Bilhete USP.
-2. Acompanhe a solicitação e as orientações de retirada.
-3. Para segunda via, acesse o [Portal de Serviços dos Alunos (GRADIP)](https://gradip-plataforma-beta.gradip-usp.workers.dev/) e preencha o formulário de segunda via do BUSP. A cobrança depende do motivo; cartões defeituosos têm reposição sem custo segundo a Prefeitura do campus.
+**Segunda via:** depende do que aconteceu com o cartão.
 
-Estudantes visitantes ou em intercâmbio devem consultar a Unidade sobre a solicitação adequada ao vínculo.
+| Situação | O que fazer | Custo |
+| --- | --- | --- |
+| Parou de funcionar | Leve o cartão ao [Serviço de Graduação](../../etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md), no horário de atendimento. | Sem custo |
+| Roubo ou furto | Peça no [GRADIP](https://gradip-plataforma-beta.gradip-usp.workers.dev/) e anexe o boletim de ocorrência. | A equipe orienta sobre eventual isenção |
+| Perda | Peça no [GRADIP](https://gradip-plataforma-beta.gradip-usp.workers.dev/) e aguarde as instruções de pagamento. | Taxa informada no portal |
 
-[Orientações oficiais do BUSP — Prefeitura do Campus](https://puspc.usp.br/mobilidade/busp/).
+Mais informações: [BUSP na Prefeitura do Campus](https://puspc.usp.br/mobilidade/busp/).
 
-## Passe escolar SPTrans e ARTESP
+Está no IPUSP em intercâmbio ou como visitante? Pergunte ao Serviço de Graduação qual cartão corresponde ao seu vínculo.
 
-O Bilhete Único estudantil e o Cartão TOP com benefício escolar não são o BUSP. Consulte as orientações atuais da [PRIP — Transporte](https://prip.usp.br/servicos/transporte/) para saber como encaminhar a solicitação e concluir o procedimento com a operadora de transporte.
+## Passe escolar
 
-Para informações sobre alimentação e outros apoios, consulte [Apoio à permanência e acessibilidade](V01_APOIO_A_PERMANENCIA_E_ACESSIBILIDADE.md).
+O desconto em ônibus municipais, metrô, trens e ônibus intermunicipais é outro benefício, das empresas de transporte. A USP confirma o vínculo acadêmico para a solicitação junto à operadora. A PRIP explica como pedir em [Transporte](https://prip.usp.br/servicos/transporte/).

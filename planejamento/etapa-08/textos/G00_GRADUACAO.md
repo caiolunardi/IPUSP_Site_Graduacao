@@ -5,13 +5,12 @@ Graduação em Psicologia do Instituto de Psicologia da Universidade de São Pau
 ## Acesse os serviços mais utilizados
 
 - **[Portal de Serviços dos Alunos (GRADIP)](https://gradip-plataforma-beta.gradip-usp.workers.dev/)**
-- **[Grade horária visual](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/grade-aluno)** — horários publicados no GRADIP; as [turmas oficiais](https://uspdigital.usp.br/jupiterweb/) estão no Júpiter.
+- **[Grade horária visual](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/grade-aluno)** — visualização dos horários quando a grade estiver publicada; as [turmas oficiais](https://uspdigital.usp.br/jupiterweb/) estão no Júpiter.
 - **[Contagem de créditos](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/contagem-creditos)** — currículo 47012.
 - [Calendário acadêmico](../../etapa-05/textos/A01_CALENDARIO_ACADEMICO.md)
 - **[Atendimento pelo WhatsApp](https://wa.me/551130914177)**
 - [Serviço de Graduação e documentos](../../etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md)
 - [Editais e avisos](S05_EDITAIS_E_AVISOS.md)
-- [Comunicados e deliberações da CG](../../etapa-05/textos/S07_COMUNICADOS_E_DELIBERACOES_DA_CG.md)
 
 Para orientações sobre a [Grade horária](../../etapa-05/textos/A02_GRADE_HORARIA.md) e outros sistemas, consulte também [Portal GRADIP e sistemas USP](../../etapa-05/textos/A08_PORTAL_GRADIP_E_SISTEMAS_USP.md).
 
@@ -36,7 +35,7 @@ Para orientações sobre a [Grade horária](../../etapa-05/textos/A02_GRADE_HORA
 ### Quero ampliar minha formação
 
 - [Estágios curriculares](../../etapa-06/textos/O01_ESTAGIOS_CURRICULARES.md)
-- [Estágios não obrigatórios](../../etapa-06/textos/O02_ESTAGIOS_NAO_OBRIGATORIOS.md)
+- [Estágios não obrigatórios](https://www.ip.usp.br/site/apoio_aluno_gradip/estagios/)
 - [Bolsas de formação](../../etapa-06/textos/O07_BOLSAS_DE_FORMACAO.md)
 - [Iniciação científica](../../etapa-06/textos/O03_INICIACAO_CIENTIFICA.md)
 - [Intercâmbio e mobilidade](../../etapa-06/textos/O06_INTERCAMBIO_E_MOBILIDADE.md)

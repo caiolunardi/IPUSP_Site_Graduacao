@@ -1,39 +1,36 @@
 # Conclusão e colação de grau
 
-Para receber o diploma, primeiro é necessário concluir as exigências da sua habilitação e participar da colação de grau oficial da USP.
+A colação de grau é o ato oficial que confere o grau da habilitação concluída. Sem ela, a USP não emite o diploma.
 
-## Antes de concluir
+## Antes de pedir a colação
 
-- Consulte [Créditos e acompanhamento curricular](../../etapa-05/textos/A07_CREDITOS_E_ACOMPANHAMENTO_CURRICULAR.md) para conferir o cumprimento das exigências da sua matriz.
-- Verifique se notas, estágios e demais atividades obrigatórias já estão registrados no [JúpiterWeb](https://uspdigital.usp.br/jupiterweb/).
-- Confira seus dados cadastrais e comunique ao [Serviço de Graduação](../../etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) eventuais divergências.
-- Verifique a regularidade perante o Enade, conforme a edição e a modalidade de avaliação aplicáveis à sua formação.
-
-A previsão de integralização ou o término das aulas não substitui a conferência dos registros acadêmicos pelo Serviço de Graduação.
+- Confira se você cumpriu todas as exigências do seu currículo. A página [Créditos e acompanhamento curricular](../../etapa-05/textos/A07_CREDITOS_E_ACOMPANHAMENTO_CURRICULAR.md) mostra como fazer essa conta.
+- Veja no [JúpiterWeb](https://uspdigital.usp.br/jupiterweb/) se notas, estágios e atividades já foram lançados.
+- Confira seu nome e seus documentos no cadastro. É assim que eles vão aparecer no diploma. Se algo estiver errado, avise o [Serviço de Graduação](../../etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).
+- Verifique a sua situação no Enade.
 
 ### Enade
 
-A regularidade no Enade é condição para colar grau. Estudantes convocados devem cumprir as etapas definidas pelo Inep para a edição e a respectiva modalidade de avaliação. A situação deve constar no histórico escolar; se houver pendência, procure o Serviço de Graduação antes da colação.
+Quem está irregular no Enade não pode colar grau. Se você foi convocado, precisa cumprir todas as etapas indicadas pelo Inep. A situação aparece no histórico escolar. Se houver pendência, procure o Serviço de Graduação assim que perceber.
 
-[Orientações oficiais sobre o Enade — Inep](https://www.gov.br/inep/pt-br/acesso-a-informacao/perguntas-frequentes/exame-nacional-de-desempenho-dos-estudantes-enade)
+[Perguntas frequentes sobre o Enade (Inep)](https://www.gov.br/inep/pt-br/acesso-a-informacao/perguntas-frequentes/exame-nacional-de-desempenho-dos-estudantes-enade)
 
-## Como participar da colação de grau
+## Como pedir
 
-1. Acompanhe os comunicados e as orientações do Serviço de Graduação para os concluintes.
-2. Acesse o [Portal de Serviços dos Alunos](https://gradip-plataforma-beta.gradip-usp.workers.dev/), informe todas as habilitações que está concluindo e encaminhe os dados solicitados. Se for concluir mais de uma habilitação ao mesmo tempo, preencha um único pedido de colação.
-3. Aguarde a conferência acadêmica e a confirmação de que está apto a colar grau.
-4. Compareça na data e no local confirmados pela unidade, seguindo as orientações recebidas.
+1. Espere o aviso do Serviço de Graduação com o período de pedidos do semestre.
+2. Separe seu documento de identidade e a certidão de nascimento ou casamento. Siga as instruções de formato e envio do formulário.
+3. Entre no [Portal GRADIP](https://gradip-plataforma-beta.gradip-usp.workers.dev/) e preencha o pedido de colação. Se está concluindo mais de uma habilitação no mesmo semestre, marque todas no mesmo pedido.
+4. Aguarde a conferência. O Serviço de Graduação confirma se você está apto a colar grau.
+5. Compareça na data e no local informados.
 
-Acompanhe sua solicitação no portal. Em caso de dúvidas, fale com o Serviço de Graduação.
+## Se você não puder ir na data
 
-## Cerimônia oficial e situações especiais
+A USP prevê outra oportunidade de colação. Fale com o Serviço de Graduação antes da cerimônia, também para saber se o seu caso permite colação antecipada ou por procuração.
 
-A colação é o ato acadêmico que confere o grau. A participação na solenidade oficial é gratuita, conforme a [Portaria GR nº 8737/2025](https://leginf.usp.br/portarias/portaria-gr-no-8737-de-25-de-marco-de-2025/).
+A cerimônia oficial é gratuita, conforme a [Portaria GR 8737/2025](https://leginf.usp.br/portarias/portaria-gr-no-8737-de-25-de-marco-de-2025/). Festas e pacotes de formatura são contratados à parte e não substituem a colação.
 
-Festas e pacotes de formatura são particulares e não substituem a cerimônia oficial. Se você não puder comparecer à sessão regular ou concluir o curso em outra data, a Portaria prevê outra oportunidade de colação. Entre em contato com o Serviço de Graduação para acertar a data.
+## Certificado e diploma
 
-## Depois da colação
+O **certificado de conclusão** comprova que você já colou grau e pode ser usado enquanto o diploma não fica pronto. Para receber ou solicitar o certificado, escreva para [gradip@usp.br](mailto:gradip@usp.br).
 
-O registro da colação permite a emissão dos documentos de conclusão. O certificado de conclusão e o diploma são documentos distintos. Para obter o certificado ou esclarecer uma pendência, consulte [Serviço de Graduação e documentos](../../etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).
-
-Para acompanhar a emissão, acessar ou verificar seu diploma, consulte [Diplomas](D02_DIPLOMAS.md).
+A primeira via do **diploma** é emitida em formato digital sem novo pedido. Veja prazo e acesso em [Diplomas](D02_DIPLOMAS.md).

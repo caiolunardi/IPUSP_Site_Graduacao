@@ -24,7 +24,7 @@ Página atual da CG mostra composição nominal, sem vigência de mandatos expl�
 
 | Rótulo no texto | Destino |
 | --- | --- |
-| Comunicados e deliberações da CG | S07 |
+| editais e avisos da graduação | S05 |
 | Serviço de Graduação | S01 |
 | Normas e documentos de referência | S02 |
 
@@ -41,3 +41,5 @@ Usar o título como título nativo WordPress, subtítulos hierárquicos, listas 
 ### Condição específica desta revisão
 
 A página atual da CG lista os membros; confirmar composição, mandatos e atualização com a CG. Não inserir nomes sem confirmação.
+
+**Revisão editorial AUD-02 (24/12/2026):** S07 omitida até primeiro comunicado; remete a S05 e preserva área institucional CG; composição atual continua pendente. A página permanece em revisão; nenhuma liberação de produção ocorreu.

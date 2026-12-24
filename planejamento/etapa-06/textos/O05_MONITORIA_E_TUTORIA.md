@@ -10,7 +10,7 @@ Os docentes apresentam projetos ligados às disciplinas. Após a homologação, 
 
 **[Edital IP/CG/09/2026 — Monitoria IPUSP, 1º semestre de 2027 (PDF)](https://www.ip.usp.br/site/wp-content/uploads/2026/11/Edital-Monitoria-IP-2027-1.pdf)**
 
-Consulte os projetos homologados, o prazo de inscrição, o formulário e os documentos exigidos nos [Editais e avisos](../../etapa-08/textos/S05_EDITAIS_E_AVISOS.md). Ao participar, cumpra o plano de atividades e entregue os relatórios exigidos.
+O edital informa os documentos, prazos e critérios de seleção. O formulário de inscrição é divulgado com a lista de projetos homologados. Acompanhe as publicações em [Editais e avisos](../../etapa-08/textos/S05_EDITAIS_E_AVISOS.md). Ao participar, cumpra o plano de atividades e entregue os relatórios exigidos.
 
 ## Programa de Estímulo ao Ensino de Graduação (PEEG)
 

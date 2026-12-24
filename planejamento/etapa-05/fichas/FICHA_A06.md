@@ -25,10 +25,14 @@ Regimento Geral art.79: dispensa homologada pela CG após manifestação acadêm
 
 | Rótulo no texto | Destino |
 | --- | --- |
+| veja o roteiro de inscrição | O04 |
 | Matrícula e retificação | A03 |
+| Exclusão e trancamentos | A04 |
 | Serviço de Graduação e documentos | S01 |
 | Formação e habilitações | C02 |
 | Estrutura curricular e disciplinas | C03 |
+| Extensão universitária | O04 |
+| CoC-Licenciatura | S03 |
 | Serviço de Graduação | S01 |
 
 ## Pendências antes de aprovar
@@ -44,3 +48,5 @@ Usar o título como título nativo WordPress, subtítulos hierárquicos, listas 
 ### Condição específica desta revisão
 
 Confirmação das janelas de abertura de habilitação por currículo na CG/CoC; o Júpiter indica 7º e 2º semestres, com limite na Licenciatura. Não presumir que o novo portal dispõe de todos os tipos de requerimento; validar catálogos, registro de atividades e canais alternativos.
+
+**Revisão editorial AUD-02 (24/12/2026):** Canais confirmados na tabela e no texto; sem sugerir formulário inexistente. AEX instrução oficial Júpiter; não inferir que PCC não exige pedido. Elegibilidade e janelas Bach/Lic ainda aguardam confirmação por matriz; não prometer prazo de resposta. A página permanece em revisão; nenhuma liberação de produção ocorreu.

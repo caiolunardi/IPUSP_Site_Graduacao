@@ -22,15 +22,12 @@ Calendário PRG 2027 confirmado novamente na fonte oficial; conservar as duas ed
 
 | Rótulo no texto | Destino |
 | --- | --- |
-| editais e avisos | S05 |
-| Serviço de Graduação | S01 |
+| como pedir | A05 |
+| Editais e avisos | S05 |
+| Exclusão e trancamentos | A04 |
 | Formas de ingresso | I01 |
 | Transferência interna e externa | I02 |
-| Matrícula e retificação | A03 |
-| Grade horária | A02 |
-| Exclusão e trancamentos | A04 |
-| Editais e avisos | S05 |
-| Comunicados e deliberações da Comissão de Graduação | S07 |
+| Serviço de Graduação | S01 |
 
 ## Pendências antes de aprovar
 
@@ -47,3 +44,5 @@ Usar o título como título nativo WordPress, subtítulos hierárquicos, listas 
 Quadro transcrito em síntese do Calendário Escolar USP 2027 (PDF PRG). Exclusão para unidades participantes; estudante especial depende de vaga; requerimento e retificação a critério da unidade. Atualizar após retificação.
 
 **Validação operacional de 24/12/2026:** IPUSP adere à exclusão direta no Júpiter e oferece período complementar posterior pelo formulário de exclusão do GRADIP. Datas específicas a definir na programação anual; não anunciar formulário aberto fora da janela.
+
+**Revisão editorial AUD-02 (24/12/2026):** Inclui primeira/última interação, fim de aulas e recuperação; 14/06 e 22/11 são datas candidatas derivadas, não prazos locais ratificados. Datas de janela complementar e abertura parcial aguardam calendário anual. Retirada de inscrição de estudante especial sem oferta e S07. A página permanece em revisão; nenhuma liberação de produção ocorreu.

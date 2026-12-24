@@ -1,38 +1,47 @@
 # Cancelamento, reativação e retorno
 
-Trancamento total e cancelamento de matrícula têm consequências diferentes. O primeiro interrompe os estudos por um período; o segundo encerra o vínculo com a Universidade.
+O caminho depende da sua situação. Quem trancou a matrícula pede **reativação**. Quem teve a matrícula cancelada pela USP pode, em alguns casos, pedir **retorno**.
 
-## Quero cancelar meu vínculo
+## Quero voltar depois de um trancamento total
 
-O cancelamento de matrícula encerra o vínculo com a Universidade. É diferente do trancamento total, que possibilita um afastamento temporário. Se deseja interromper os estudos sem necessariamente abandonar o curso, consulte [Exclusão e trancamentos](A04_EXCLUSAO_E_TRANCAMENTOS.md) antes de decidir.
+Escreva para [gradip@usp.br](mailto:gradip@usp.br) até uma semana antes da primeira interação de matrícula do semestre em que pretende voltar. As datas estão no [Calendário acadêmico](A01_CALENDARIO_ACADEMICO.md).
 
-O cancelamento administrativo pode ocorrer, entre outras hipóteses do artigo 75 do Regimento Geral, quando o estudante:
+O Serviço de Graduação confere por quanto tempo a matrícula ficou trancada e se o seu currículo precisa de adaptação.
 
-- ultrapassa três anos de trancamento total;
-- deixa de fazer matrícula por dois semestres seguidos;
-- não obtém créditos por dois semestres seguidos, descontados os de trancamento total (há regra específica para disciplina anual);
-- tem reprovação por faltas em todas as disciplinas de um dos dois semestres do ano de ingresso.
+Para o primeiro semestre de 2027, esse prazo já passou. Se você precisa voltar agora, fale com o [Serviço de Graduação](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) o quanto antes para saber quais alternativas podem ser avaliadas.
 
-O Regimento também prevê cancelamento por motivo disciplinar, matrícula simultânea em graduação de outra instituição pública, diplomação anterior no mesmo curso da USP (ressalvadas exceções regulamentadas) ou acesso indevido à política de inclusão, após procedimento próprio.
+## Quero cancelar minha matrícula
 
-### Matrícula condicionada à decisão da CG
+O cancelamento encerra seu vínculo com a USP e não dá direito automático de voltar. Se a ideia é parar por um tempo, veja antes o trancamento total em [Exclusão e trancamentos](A04_EXCLUSAO_E_TRANCAMENTOS.md).
 
-O artigo 76 prevê análise pela CG quando a aprovação não alcança 20% dos créditos matriculados nos dois semestres anteriores, considerando as disciplinas concluídas, ou quando o estudante não integraliza o currículo no prazo máximo. Essas situações não equivalem automaticamente a cancelamento.
+Se decidiu cancelar, fale com o [Serviço de Graduação](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) para receber instruções sobre a formalização do pedido. Uma consulta ou mensagem não cancela a matrícula automaticamente.
 
-Para identificar a situação registrada no seu vínculo, fale com o [Serviço de Graduação](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).
+## Quando a USP cancela a matrícula
 
-## Quero voltar depois de um trancamento
+O artigo 75 do Regimento Geral prevê o cancelamento de quem:
 
-Solicite a reativação pelo e-mail [gradip@usp.br](mailto:gradip@usp.br) até uma semana antes da primeira interação de matrícula do semestre em que pretende voltar. O Serviço de Graduação verifica o período de afastamento e se há necessidade de adaptação curricular.
+- soma mais de três anos de trancamento total;
+- fica dois semestres seguidos sem fazer matrícula;
+- passa dois semestres seguidos sem obter nenhum crédito, sem contar os períodos de trancamento total;
+- é reprovado por faltas em todas as disciplinas de um dos dois semestres do ano de ingresso.
 
-## Minha matrícula foi cancelada
+Para quem cursa disciplina anual e não foi reprovado por faltas, a regra dos créditos considera quatro semestres seguidos, e não dois.
 
-O artigo 80 do Regimento Geral prevê a possibilidade de pedir retorno em situações específicas de cancelamento administrativo: afastamento total acima do limite, falta de renovação da matrícula, ausência de obtenção de créditos ou reprovação por frequência em todas as disciplinas de um dos dois semestres do ano de ingresso, conforme as condições dos artigos 75 e 80.
+Também podem levar ao cancelamento: punição disciplinar, matrícula em outra graduação pública ao mesmo tempo, diploma anterior no mesmo curso da USP, salvo exceções regulamentadas, e uso indevido da política de inclusão. Cada caso tem procedimento próprio.
 
-Nessas hipóteses, o pedido pode ser realizado uma vez, até cinco anos após o cancelamento, com justificativa. O deferimento depende da CG e das condições previstas no Regimento, inclusive de vaga quando aplicável. O cancelamento voluntário não dá direito automático ao retorno.
+## Quando a matrícula depende da Comissão de Graduação
 
-## Como proceder
+O artigo 76 trata de outra situação, em que o vínculo continua, mas a matrícula precisa ser autorizada pela [Comissão de Graduação](S06_SOBRE_A_COMISSAO_DE_GRADUACAO.md). Isso acontece com quem:
 
-Para reativação após trancamento total, utilize o e-mail conforme indicado acima. O [Portal de Serviços dos Alunos](https://gradip-plataforma-beta.gradip-usp.workers.dev/) reúne os demais requerimentos disponíveis. Se sua situação envolver cancelamento administrativo ou adaptação curricular, fale com o Serviço de Graduação antes de encaminhar o pedido. Aguarde a decisão e, se autorizado o retorno, acompanhe a matrícula no Júpiter.
+- foi aprovado em menos de 20% dos créditos matriculados nos dois semestres anteriores, considerando as disciplinas concluídas; ou
+- chegou ao prazo máximo do curso sem concluir.
 
-[Regimento Geral da USP — artigos 75, 76 e 80](https://leginf.usp.br/resolucoes/consolidada-resolucao-no-3745-de-19-de-outubro-de-1990/).
+## Minha matrícula foi cancelada. Posso voltar?
+
+Se o cancelamento ocorreu por um dos quatro motivos da primeira lista acima, você pode pedir retorno uma única vez, em até cinco anos, com justificativa. A Comissão de Graduação decide e indica as adaptações curriculares necessárias.
+
+O retorno depende de haver vaga, observadas as prioridades previstas no Regimento. A exceção é o cancelamento por faltas no ano de ingresso: se o pedido for aceito, você volta para a sua própria vaga.
+
+Fale com o [Serviço de Graduação](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) antes de preparar o pedido, para saber quais documentos reunir.
+
+[Regimento Geral da USP, artigos 75, 76 e 80](https://leginf.usp.br/resolucoes/consolidada-resolucao-no-3745-de-19-de-outubro-de-1990/)

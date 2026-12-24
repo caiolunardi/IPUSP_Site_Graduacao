@@ -1,35 +1,31 @@
 # Editais e avisos
 
-Nesta página estão os editais e avisos de interesse de candidatos e estudantes de graduação. Para se inscrever ou acompanhar resultados, use os links da publicação oficial.
+Inscrições e prazos de interesse de candidatos e estudantes de graduação. As condições completas estão nos respectivos editais.
 
-## Processos com edição divulgada para 2027
+**Atualizado em 24 de dezembro de 2026.**
 
-Datas da edição, atualizadas em 24/12/2026. Acompanhe a fonte oficial para retificações e resultados.
+## Para entrar no curso
 
-| Processo | Área responsável | Prazo ou etapa |
+| Processo | Prazo | Edital e inscrição |
 | --- | --- | --- |
-| Transferência interna IPUSP 2027 — edital IP/ATAC 43/2026 | IPUSP e FUVEST | Inscrições até 05/01/2027, às 12h; prova online em 17/01, às 9h. Consulte [Transferência interna e externa](../../etapa-04/textos/I02_TRANSFERENCIA_INTERNA_E_EXTERNA.md). |
-| ENEM-USP 2027 | USP e FUVEST | Inscrições até 08/01/2027. Consulte [Formas de ingresso](../../etapa-04/textos/I01_FORMAS_DE_INGRESSO.md). |
-| Vestibular FUVEST 2027 | FUVEST | Acompanhe as etapas e chamadas restantes da edição. Consulte [Formas de ingresso](../../etapa-04/textos/I01_FORMAS_DE_INGRESSO.md). |
-| Monitoria IPUSP — edital IP/CG/09/2026, 2027/1 | IPUSP, CG | Inscrições discentes previstas de 05 a 20/01/2027. Consulte [Monitoria e tutoria](../../etapa-06/textos/O05_MONITORIA_E_TUTORIA.md). |
-| PAP–Tutoria nº 01/2027 | PRG | Propostas das unidades até 31/12/2026; inscrições discentes de 18/01 a 19/02/2027. Consulte [Monitoria e tutoria](../../etapa-06/textos/O05_MONITORIA_E_TUTORIA.md). |
-| PEEG nº 01/2027 | PRG | Edital publicado, com seleção discente conforme cronograma. Consulte [Monitoria e tutoria](../../etapa-06/textos/O05_MONITORIA_E_TUTORIA.md). |
-| PUB 2026–2027 | Pró-Reitorias responsáveis | Propostas docentes até 03/01/2027; inscrições discentes de 17 a 22/02/2027 e, para ingressantes, de 01 a 16/04/2027. Consulte [Bolsas de formação](../../etapa-06/textos/O07_BOLSAS_DE_FORMACAO.md). |
-| PAPFE 2027 — edital PRIP nº 07/2026 | PRIP | Dois períodos de inscrição: [datas e orientações da PRIP](https://prip.usp.br/papfe/). Veja também [Apoio à permanência e acessibilidade](../../etapa-06/textos/V01_APOIO_A_PERMANENCIA_E_ACESSIBILIDADE.md). |
+| Transferência interna para o IPUSP | Até 5 de janeiro de 2027, às 12h. Prova online em 17 de janeiro, às 9h. | [Inscrição na FUVEST](https://www.fuvest.br/transferencia-ipusp/) e [edital IP/ATAC 43/2026 (PDF)](https://www.ip.usp.br/site/wp-content/uploads/2026/12/Edital-Transferencia-Interna-IP.pdf) |
+| ENEM-USP 2027 | Até 8 de janeiro de 2027, às 12h. | [Página do ENEM-USP](https://www.fuvest.br/enem-usp/) |
+| Vestibular FUVEST 2027 | Inscrições encerradas. Acompanhe as chamadas. | [Página do vestibular](https://www.fuvest.br/vestibular-da-usp/) |
 
-## Outros editais por assunto
+Quem pode concorrer em cada processo está em [Formas de ingresso](../../etapa-04/textos/I01_FORMAS_DE_INGRESSO.md) e [Transferência interna e externa](../../etapa-04/textos/I02_TRANSFERENCIA_INTERNA_E_EXTERNA.md).
 
-- [Formas de ingresso](../../etapa-04/textos/I01_FORMAS_DE_INGRESSO.md)
-- [Primeiros passos dos ingressantes](../../etapa-04/textos/I04_PRIMEIROS_PASSOS_DOS_INGRESSANTES.md)
-- [Estudante especial](../../etapa-04/textos/I03_ESTUDANTE_ESPECIAL.md) (sem oferta atual)
-- [Iniciação científica](../../etapa-06/textos/O03_INICIACAO_CIENTIFICA.md)
-- [Extensão universitária](../../etapa-06/textos/O04_EXTENSAO_UNIVERSITARIA.md)
-- [Intercâmbio e mobilidade](../../etapa-06/textos/O06_INTERCAMBIO_E_MOBILIDADE.md)
+## Para quem já é estudante
 
-## Calendário e comunicados
+| Programa | Prazo | Edital e inscrição |
+| --- | --- | --- |
+| Auxílio permanência (PAPFE) | As duas janelas constam do [edital PAPFE 2027 (PDF)](https://prip.usp.br/wp-content/uploads/sites/1632/2026/12/Edital-PAPFE-2027.pdf), item 10. | [PAPFE na PRIP](https://prip.usp.br/papfe/). A inscrição é feita pelo Júpiter. |
+| Monitoria do IPUSP, 1º semestre de 2027 | 5 a 20 de janeiro de 2027. | [Edital IP/CG/09/2026 (PDF)](https://www.ip.usp.br/site/wp-content/uploads/2026/11/Edital-Monitoria-IP-2027-1.pdf). O link do formulário sai com a lista de projetos. |
+| Tutoria (PAP) | 18 de janeiro a 19 de fevereiro de 2027. | [PAP-Tutoria na PRG](https://prg.usp.br/programa-de-apoio-pedagogico-pap-tutoria-2/) |
+| Monitoria da PRG (PEEG) | Conforme o cronograma do edital. | [PEEG na PRG](https://prg.usp.br/alunos-2/programas-especiais-2/programa-de-estimulo-ao-ensino-de-graduacao-peeg/) |
+| Bolsas PUB 2026-2027 | 17 a 22 de fevereiro de 2027. Ingressantes: 1º a 16 de abril. | [PUB na PRIP](https://prip.usp.br/pub/) |
 
-Para datas gerais e prazos do semestre, consulte [Calendário acadêmico](../../etapa-05/textos/A01_CALENDARIO_ACADEMICO.md). Para orientações e atos públicos da Comissão de Graduação, consulte [Comunicados e deliberações da CG](../../etapa-05/textos/S07_COMUNICADOS_E_DELIBERACOES_DA_CG.md).
+As diferenças entre os programas estão em [Monitoria e tutoria](../../etapa-06/textos/O05_MONITORIA_E_TUTORIA.md), [Bolsas de formação](../../etapa-06/textos/O07_BOLSAS_DE_FORMACAO.md) e [Apoio à permanência e acessibilidade](../../etapa-06/textos/V01_APOIO_A_PERMANENCIA_E_ACESSIBILIDADE.md).
 
-## Publicações encerradas e retificações
+## Datas do semestre
 
-Consulte a página do processo para localizar a edição, retificações e resultados que tenham sido divulgados oficialmente. Editais encerrados ficam disponíveis para consulta histórica.
+Matrícula, exclusão, trancamento e recuperação estão no [Calendário acadêmico](../../etapa-05/textos/A01_CALENDARIO_ACADEMICO.md).

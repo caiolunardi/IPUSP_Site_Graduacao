@@ -23,8 +23,10 @@ Regimento Geral consolidado arts.74–76 e 80: cancelamento voluntário/administ
 
 | Rótulo no texto | Destino |
 | --- | --- |
-| Exclusão e trancamentos | A04 |
+| Calendário acadêmico | A01 |
 | Serviço de Graduação | S01 |
+| Exclusão e trancamentos | A04 |
+| Comissão de Graduação | S06 |
 
 ## Pendências antes de aprovar
 
@@ -39,3 +41,5 @@ Usar o título como título nativo WordPress, subtítulos hierárquicos, listas 
 ### Condição específica desta revisão
 
 Regimento Geral arts. 75, 76 e 80 (consolidado) verificados. Reativação após trancamento total: solicitar por e-mail gradip@usp.br até uma semana antes da primeira interação de matrícula do semestre de retorno (confirmação do responsável em 24/12/2026). Não há formulário de reativação atual; eventual sistema de chamados só substituirá o e-mail quando implantado. Confirmar canais de retorno e cancelamento e exceção de vaga. Não anunciar formulário específico sem homologação.
+
+**Revisão editorial AUD-02 (24/12/2026):** Regra de uma semana mantida com datas das interações em A01. Para 2027/1 orientar contato sem prometer tolerância; retirar aviso temporal quando perder utilidade. Cancelamento e retorno: orientação de atendimento até definição do canal formal; inclui exceções do art. 75 §3 e art. 80. A página permanece em revisão; nenhuma liberação de produção ocorreu.

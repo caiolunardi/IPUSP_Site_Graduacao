@@ -1,28 +1,51 @@
 # Requerimentos acadêmicos
 
-Nesta página estão os pedidos ligados à formação: aproveitamento de estudos, abertura de outra habilitação e registro de atividades. Inclusão de disciplinas segue o procedimento de [Matrícula e retificação](A03_MATRICULA_E_RETIFICACAO.md); para histórico e declarações, veja [Serviço de Graduação e documentos](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).
+Cada pedido tem um canal. Encontre o seu na tabela e veja abaixo o que preparar.
+
+| O que você precisa | Onde pedir |
+| --- | --- |
+| Aproveitar disciplinas já cursadas | E-mail [gradip@usp.br](mailto:gradip@usp.br) |
+| Abrir Bacharelado ou Licenciatura | [Portal GRADIP](https://gradip-plataforma-beta.gradip-usp.workers.dev/) |
+| Registrar atividades complementares (AAC) | [JúpiterWeb](https://uspdigital.usp.br/jupiterweb/) |
+| Participar de extensão (AEX) | JúpiterWeb; [veja o roteiro de inscrição](../../etapa-06/textos/O04_EXTENSAO_UNIVERSITARIA.md) |
+| Incluir disciplinas ou retificar matrícula | [Matrícula e retificação](A03_MATRICULA_E_RETIFICACAO.md) |
+| Excluir disciplinas | [Exclusão e trancamentos](A04_EXCLUSAO_E_TRANCAMENTOS.md) |
+| Trancar | [Exclusão e trancamentos](A04_EXCLUSAO_E_TRANCAMENTOS.md) |
+| Histórico, atestado ou declaração | [Serviço de Graduação e documentos](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) |
 
 ## Aproveitamento de estudos
 
-Se já cursou disciplinas em outra instituição ou em outro curso, consulte a possibilidade de aproveitá-las. Reúna o histórico escolar e os programas das disciplinas que deseja apresentar para análise. Informe a disciplina ou exigência curricular correspondente no IPUSP. Encaminhe o pedido pelo e-mail [gradip@usp.br](mailto:gradip@usp.br) para receber orientações sobre a documentação.
+Se você já cursou disciplinas em outra instituição ou em outro curso da USP, pode pedir que elas contem no currículo do IPUSP.
 
-O reconhecimento depende de avaliação acadêmica e não é automático. Para disciplinas realizadas fora da USP, o Regimento Geral estabelece um limite de aproveitamento de dois terços dos créditos do currículo.
+Para preparar o pedido, reúna:
+
+- o histórico escolar;
+- o programa de cada disciplina cursada;
+- a indicação da disciplina do IPUSP que você quer dispensar com cada uma delas.
+
+Escreva para [gradip@usp.br](mailto:gradip@usp.br) para receber instruções sobre o envio. O órgão responsável pela disciplina manifesta-se e a Comissão de Graduação homologa o pedido. Disciplinas feitas fora da USP podem cobrir até dois terços dos créditos do currículo.
 
 ## Abertura de habilitação
 
-O Bacharelado e a Licenciatura têm requisitos distintos. De acordo com as orientações curriculares do Júpiter, a abertura do Bacharelado é possível a partir do 7º semestre e a da Licenciatura a partir do 2º, até o fim do semestre de conclusão do Psicólogo ou do Bacharelado. Veja [Formação e habilitações](../../etapa-04/textos/C02_FORMACAO_E_HABILITACOES.md) e encaminhe o pedido pelo formulário de abertura de habilitações do GRADIP, no período previsto.
+Conforme as orientações curriculares do Júpiter, observe os seguintes momentos de abertura, de acordo com a matriz em que está matriculado:
 
-## Registro de atividades formativas
+- **Bacharelado:** a partir do 7º semestre.
+- **Licenciatura:** a partir do 2º semestre e, no máximo, até o fim do semestre em que você conclui a Formação de Psicólogo ou o Bacharelado.
 
-Identifique a categoria da atividade de acordo com seu currículo:
+Preencha o formulário de abertura de habilitação no [Portal GRADIP](https://gradip-plataforma-beta.gradip-usp.workers.dev/). O formulário fica disponível no período divulgado pelo Serviço de Graduação. Observe as condições do seu currículo.
 
-- **AAC:** Atividades Acadêmicas Complementares. Se estiverem previstas no seu currículo, cadastre o pedido de reconhecimento pelo [JúpiterWeb](https://uspdigital.usp.br/jupiterweb/). Veja as matrizes em [Estrutura curricular e disciplinas](../../etapa-04/textos/C03_ESTRUTURA_CURRICULAR_E_DISCIPLINAS.md).
-- **AEX:** Atividades Extensionistas Curriculares, realizadas no âmbito da extensão universitária.
-- **ATPA:** Atividades Teórico-Práticas de Aprofundamento, quando previstas no currículo da Licenciatura.
-- **PCC:** Prática como Componente Curricular, quando prevista na matriz aplicável.
+O que se estuda em cada uma está em [Formação e habilitações](../../etapa-04/textos/C02_FORMACAO_E_HABILITACOES.md).
 
-Cada categoria tem critérios próprios de reconhecimento. Confira a exigência de sua matriz antes de encaminhar comprovantes.
+## Registro de atividades
 
-## Como encaminhar o pedido
+Veja primeiro em [Estrutura curricular e disciplinas](../../etapa-04/textos/C03_ESTRUTURA_CURRICULAR_E_DISCIPLINAS.md) quais destas atividades o seu currículo exige.
 
-Para as solicitações que não seguem os canais específicos indicados acima, acesse o [Portal de Serviços dos Alunos](https://gradip-plataforma-beta.gradip-usp.workers.dev/) e escolha o requerimento, se disponível para seu caso. Anexe os documentos solicitados. Guarde o protocolo e acompanhe a decisão. Se o procedimento não estiver disponível ou você tiver dúvida sobre os documentos, fale com o [Serviço de Graduação](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).
+- **Atividades Acadêmicas Complementares (AAC):** cadastre o pedido no JúpiterWeb, com os comprovantes.
+- **Atividades Extensionistas Curriculares (AEX):** a inscrição é feita no JúpiterWeb, antes de a atividade começar. Veja o passo a passo em [Extensão universitária](../../etapa-06/textos/O04_EXTENSAO_UNIVERSITARIA.md).
+- **Atividades Teórico-Práticas de Aprofundamento (ATPA), da Licenciatura:** antes de juntar comprovantes, pergunte à [CoC-Licenciatura](S03_GESTAO_DO_CURSO_E_DEMAIS_COLEGIADOS.md) se elas valem para o seu currículo.
+
+Para questões sobre a Prática como Componente Curricular (PCC), consulte a matriz da Licenciatura e a CoC-Licenciatura.
+
+## Acompanhe a resposta
+
+Guarde o protocolo ou o e-mail enviado. Os pedidos feitos no GRADIP aparecem em "Meus pedidos". Se o seu caso não está nesta página, fale com o [Serviço de Graduação](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).

@@ -32,16 +32,14 @@ O [FAQ antigo](https://www.ip.usp.br/site/faq-2/) mistura datas 2020/2021, curr�
 | Cancelamento, reativação e retorno | A05 |
 | Requerimentos acadêmicos | A06 |
 | Cartão USP e BUSP | V03 |
+| Editais e avisos | S05 |
 | Bolsas de formação | O07 |
 | Estágios curriculares | O01 |
-| Estágios não obrigatórios | O02 |
 | Apoio à permanência e acessibilidade | V01 |
 | Conclusão e colação de grau | D01 |
 | Diplomas | D02 |
 | Serviço de Graduação e documentos | S01 |
 | Serviço de Graduação | S01 |
-| Editais e avisos | S05 |
-| Comunicados e deliberações da CG | S07 |
 
 ## Pendências antes de aprovar
 
@@ -52,3 +50,5 @@ Revisar perguntas com quem atua no atendimento. Confirmar posição atual sobre 
 Usar título nativo WordPress, subtítulos hierárquicos e links descritivos; designar titular e substituto para manutenção. Não publicar esta ficha.
 
 **Revisão editorial de 24/12/2026:** as alterações e condições de aceite estão na [matriz de tratamento da auditoria](../../../entrega/TRATAMENTO_AUDITORIA.md). A página continua sendo proposta, sujeita à validação institucional.
+
+**Revisão editorial AUD-02 (24/12/2026):** Respostas diretas sobre AAC, AEX, abertura de habilitação, reativação e segunda via BUSP; O02 remete à página atual, S07 não aparece. A página permanece em revisão; nenhuma liberação de produção ocorreu.

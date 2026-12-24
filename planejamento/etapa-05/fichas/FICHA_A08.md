@@ -31,11 +31,13 @@ Em 24/12/2026, os endereços específicos foram indicados pelo Serviço de Gradu
 
 | Rótulo no texto | Destino |
 | --- | --- |
-| Requerimentos acadêmicos | A06 |
 | Serviço de Graduação | S01 |
-| Serviço de Graduação e documentos | S01 |
-| Grade horária | A02 |
-| Créditos e acompanhamento curricular | A07 |
+| Exclusão e trancamentos | A04 |
+| Requerimentos acadêmicos | A06 |
+| Conclusão e colação de grau | D01 |
+| Cartão USP e BUSP | V03 |
+| como usar | A02 |
+| como usar | A07 |
 
 ## Pendências antes de aprovar
 
@@ -50,3 +52,5 @@ Usar o título como título nativo WordPress, subtítulos hierárquicos, listas 
 ### Condição específica desta revisão
 
 Caio confirmou que a estreia do novo site deve ocorrer com o novo Portal GRADIP em produção. API /api/catalogo/formularios não apresentava serviços discentes abertos na consulta de 24/12/2026. Validar todos os serviços anunciados, autenticação, submissão/consulta, tratamento de protocolos anteriores e URLs. Não migrar pedidos antigos automaticamente nem descrever Apps Script como canal principal.
+
+**Revisão editorial AUD-02 (24/12/2026):** Orientação de acesso com e-mail USP via Google e acompanhamento em Meus pedidos, conforme código analisado na AUD-02; confirmar em produção, incluindo ingressantes, antes de publicar. Tabela deve conter somente serviços efetivamente disponíveis conforme janelas. A página permanece em revisão; nenhuma liberação de produção ocorreu.

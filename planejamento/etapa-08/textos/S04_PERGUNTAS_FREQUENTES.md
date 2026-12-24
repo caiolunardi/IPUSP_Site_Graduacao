@@ -34,23 +34,23 @@ O trancamento parcial permite deixar algumas disciplinas mantendo outras na matr
 
 ### Como volto ao curso depois de trancar ou cancelar a matrícula?
 
-Após trancamento total, peça a reativação por e-mail com pelo menos uma semana de antecedência da primeira interação de matrícula do semestre de retorno. Já o cancelamento encerra o vínculo: o retorno depende das hipóteses previstas no Regimento Geral e da decisão da CG. Veja [Cancelamento, reativação e retorno](../../etapa-05/textos/A05_CANCELAMENTO_REATIVACAO_E_RETORNO.md).
+Após trancamento total, peça a reativação por e-mail com pelo menos uma semana de antecedência da primeira interação de matrícula do semestre de retorno. As primeiras interações estão no [Calendário acadêmico](../../etapa-05/textos/A01_CALENDARIO_ACADEMICO.md). Já o cancelamento encerra o vínculo: o retorno depende das hipóteses previstas no Regimento Geral e da decisão da CG. Veja [Cancelamento, reativação e retorno](../../etapa-05/textos/A05_CANCELAMENTO_REATIVACAO_E_RETORNO.md).
 
 ### Como solicito aproveitamento de estudos, abertura de habilitação ou registro de atividades?
 
-Para aproveitamento de estudos, encaminhe o pedido por e-mail ao Serviço de Graduação. Para AAC, cadastre o pedido no Júpiter. Para os demais requerimentos, siga o procedimento indicado para cada tipo de solicitação. A avaliação não é automática. Em [Requerimentos acadêmicos](../../etapa-05/textos/A06_REQUERIMENTOS_ACADEMICOS.md) estão as orientações por tipo de pedido.
+Para aproveitamento de estudos, encaminhe o pedido por e-mail ao Serviço de Graduação. Para AAC, cadastre o pedido no Júpiter. A abertura de Bacharelado ou Licenciatura é pedida pelo formulário do GRADIP. A inscrição em AEX é feita pelo Júpiter. A avaliação dos pedidos não é automática. Em [Requerimentos acadêmicos](../../etapa-05/textos/A06_REQUERIMENTOS_ACADEMICOS.md) estão as orientações por tipo de pedido.
 
 ### Onde solicito o Cartão USP ou BUSP?
 
-A primeira via do cartão físico e do Bilhete USP pode ser solicitada no Júpiter. O cartão digital está disponível pelo aplicativo e-Card USP. Veja [Cartão USP e BUSP](../../etapa-06/textos/V03_CARTAO_USP_E_BUSP.md) para segunda via, retirada e outras orientações.
+A primeira via do cartão físico e do Bilhete USP pode ser solicitada no Júpiter. O cartão digital está disponível pelo aplicativo e-Card USP. A segunda via do BUSP por perda, roubo ou furto é pedida no GRADIP. Se o cartão não funciona, leve-o ao Serviço de Graduação. Veja [Cartão USP e BUSP](../../etapa-06/textos/V03_CARTAO_USP_E_BUSP.md).
 
 ### Como encontro bolsas, estágios ou apoio à permanência?
 
-O PUB, a monitoria e a iniciação científica são exemplos de bolsas de formação. Estágios podem ser obrigatórios ou opcionais; os auxílios à permanência têm critérios próprios.
+As inscrições e prazos ficam em [Editais e avisos](S05_EDITAIS_E_AVISOS.md). O PUB oferece bolsas, e a monitoria e a iniciação científica podem ser remuneradas ou voluntárias. Estágios podem ser obrigatórios ou opcionais; os auxílios como PAPFE têm critérios socioeconômicos próprios.
 
 - [Bolsas de formação](../../etapa-06/textos/O07_BOLSAS_DE_FORMACAO.md)
 - [Estágios curriculares](../../etapa-06/textos/O01_ESTAGIOS_CURRICULARES.md)
-- [Estágios não obrigatórios](../../etapa-06/textos/O02_ESTAGIOS_NAO_OBRIGATORIOS.md)
+- [Estágios não obrigatórios](https://www.ip.usp.br/site/apoio_aluno_gradip/estagios/)
 - [Apoio à permanência e acessibilidade](../../etapa-06/textos/V01_APOIO_A_PERMANENCIA_E_ACESSIBILIDADE.md)
 
 ## Conclusão e documentos
@@ -69,4 +69,4 @@ Verifique primeiro os documentos disponíveis no Júpiter. Se o documento não e
 
 ## Outras dúvidas
 
-Fale com o [Serviço de Graduação](../../etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md). Acompanhe também [Editais e avisos](S05_EDITAIS_E_AVISOS.md) e [Comunicados e deliberações da CG](../../etapa-05/textos/S07_COMUNICADOS_E_DELIBERACOES_DA_CG.md).
+Fale com o [Serviço de Graduação](../../etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md). Acompanhe também [Editais e avisos](S05_EDITAIS_E_AVISOS.md).

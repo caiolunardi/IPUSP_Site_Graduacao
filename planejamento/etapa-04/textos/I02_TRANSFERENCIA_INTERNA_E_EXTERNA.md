@@ -19,7 +19,7 @@ A inscrição exige foto e histórico escolar autenticável, emitido no prazo pr
 
 A transferência externa pode admitir estudantes regularmente matriculados em cursos de graduação de outras instituições de ensino superior e, nas situações previstas pelo processo, da própria USP.
 
-A seleção segue as normas divulgadas pela Universidade e o edital da unidade que oferece o curso. O IPUSP não oferece necessariamente vagas em todas as edições.
+A transferência externa não é permitida para o primeiro nem para os dois últimos períodos do currículo, conforme o art. 77 do Regimento Geral da USP. A seleção segue as normas da Universidade e o edital da unidade. O IPUSP não oferece necessariamente vagas em todas as edições.
 
 - [Consultar Transferência Externa USP — Pró-Reitoria de Graduação](https://prg.usp.br/transferencia-externa-usp/)
 - [Acompanhar os processos de transferência — FUVEST](https://www.fuvest.br/transferencia/)

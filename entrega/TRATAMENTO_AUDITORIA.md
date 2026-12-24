@@ -110,3 +110,36 @@ A proposta corrigida é documental; não houve acesso ao Júpiter autenticado, t
 ## Lote complementar: mídias e destinos (24/12/2026)
 
 O [inventário de mídias e documentos](INVENTARIO_MIDIAS_E_DOCUMENTOS.md) registra a seleção inicial de vídeos e imagens, a exclusão de mídia desatualizada e a autorização ainda necessária (AUD-15 e AUD-22). A [conferência atual de links](CONFERENCIA_LINKS.md) registra as respostas diretamente obtidas e a pesquisa das seis exceções, além dos novos links de diplomas (SUSP-02). O verificador MEC ainda não abriu; os serviços autenticados não foram homologados. Não se alteram as decisões acadêmicas nem o estado de aceite institucional dos achados anteriores.
+
+## Tratamento complementar após AUD-02 (24/12/2026)
+
+O responsável autorizou incorporar as melhorias editoriais seguras, mantendo a página existente de estágios. A auditoria independente foi entregue privadamente; não se republica seu relatório ou seus anexos. Parecer de produção permanece negativo até homologação do GRADIP. Abaixo, o tratamento por identificador, não uma reprodução do parecer.
+
+| Achado | Disposição na candidata | Condição restante |
+| --- | --- | --- |
+| NOV-01 | A04 distingue exclusão oficial e complementar da retificação. | Corrigir e testar texto/declaração no portal; operação em janela local. |
+| NOV-02 | A06 e C01 preservam distinção por habilitação e matriz. | Portal não deve generalizar duração nem fornecer links de currículo incorreto. |
+| NOV-03 | Acesso direto preservado, escopo da ferramenta explícito, publicação condicionada. | Corrigir contagem por matriz, publicar grade real, configurar formulários, autenticação, protocolos e eliminar marcações de teste somente após homologação. |
+| NOV-04 | A01 traz primeiras interações e demais datas da USP; A05/FAQ remetem à data. | Datas locais candidatas 14/06 e 22/11 aguardam confirmação; aviso de 2027/1 deve ser retirado quando perder utilidade. |
+| NOV-05 | A06 separa canais, remove promessa genérica de formulário e inclui link direto das habilitações. | Validar requisitos e janelas; ATPA/PCC pela CoC. |
+| NOV-06 | A05 orienta contato explícito antes de formalizar cancelamento e retorno, sem prometer formulário inexistente. | Canal formal de cancelamento/retorno pendente. |
+| NOV-07 | D01 orienta documentação, pedido único e contato para certificado; S01 remete ao procedimento. | Confirmar documentos, entrega de certificado, procuração/antecipada e funcionalidade no portal. |
+| NOV-08 | V03/S04 distinguem defeito de perda/roubo/furto, QR e pagamento não fixados. | Validar forma de isenção, formulário e canais de exceção. |
+| NOV-09 | S05 tem links diretos dos processos; O05 remete ao edital e à lista de projetos, sem inventar formulário. | Atualizar edições e links no dia de publicar. |
+| NOV-10 | Retidas O02/S07; 35 páginas ativas sem links a minutas retidas, O02 remete à página atual. | Área aprova nova proposta; CG autoriza primeiro comunicado. |
+| NOV-11 | A07 esclarece recuperação e exceção prevista no programa, A01 traz datas gerais. | Confirmar datas locais e regras por disciplina. |
+| NOV-12 | AEX: passo a passo Júpiter e roteiro IPUSP incluídos. | CCEx reconfirma vigência. |
+| NOV-13 | Horário ENEM-USP confirmado pela fonte indexada da FUVEST; etapas de docentes/unidades retiradas. | Arquivar linhas vencidas e conferir retificações. |
+| NOV-14 | A08 explica e-mail USP, acesso Google e Meus pedidos conforme implementação documentada. | Validar tela real, cadastro e atendimento a ingressantes. |
+| NOV-15 | Separação de 35 textos candidatos, registro de revisão, menu, guia e mapa; pacote limpo preparado separadamente após aceite, não copiar este repositório como entrega. | Aceite final de cada página e conversão de base/rotas pela Informática. |
+| NOV-16 | Alternativas em tabela, instruções por procedimento. | Manter exceções ao mínimo de créditos, não declarar registro irreversível até confirmação. |
+| NOV-17 | C03 remete à CoC e não aponta título de matriz 47013-100 divergente como válido. | PRG/Serviço corrige a rota ou fornece referência oficial. |
+| NOV-18 | Carga mínima com exceções em A03. | Efeito local do processamento de menos de 12 créditos na pauta da CG. |
+| NOV-19 | Norma da Licenciatura incluída na pauta, não anunciar nova modalidade antes de confirmar adesão/tabela anexa. | Decisão da CG. |
+| NOV-20 | FAQ fornece respostas sobre AAC, habilitação, BUSP, bolsas e calendário. | Revalidar situação dos serviços antes de produção. |
+| NOV-21 | I03 curta sem promessa de oferta; retirada de datas de estudante especial de A01. | Localizar deliberação CG. |
+| NOV-22 | S01/A07 não orientam envio de atestados pelo WhatsApp. | Fluxo seguro para documentos de saúde a confirmar. |
+| NOV-23 | Revisão de linguagem e remissões em textos afetados. | Leitura final pelo responsável. |
+| NOV-24 | Fichas, mapa, registro e inventário coerentes com lote inicial; histórico conservado como tal. | Atualizar registros após aceite e produção. |
+
+**Nota normativa:** atualizada a confirmação dos arts. 254–258 e 263 no texto consolidado, não apenas em transcrição de 2023. Fonte da transferência externa: RG art. 77, parágrafo único. O prazo de recurso geral segue na pauta até canal local aprovado. PAPFE permanece com link ao edital atual e sem cristalizar data ambígua; ausência de reprodução da data anterior não comprova retificação. O lote não contém imagens ou vídeos não autorizados. As 37 minutas foram mantidas, mas somente 35 são candidatas ao pacote inicial.

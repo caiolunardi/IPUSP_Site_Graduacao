@@ -25,9 +25,10 @@ Resolução 3761 consolidada, art. 1 §§1–4 e art. 2 §§1–2,5–8; art. 3.
 
 | Rótulo no texto | Destino |
 | --- | --- |
-| Cancelamento, reativação e retorno | A05 |
 | Calendário acadêmico | A01 |
+| Editais e avisos | S05 |
 | Comissão de Graduação | S06 |
+| Cancelamento, reativação e retorno | A05 |
 | Serviço de Graduação | S01 |
 
 ## Pendências antes de aprovar
@@ -45,3 +46,5 @@ Usar o título como título nativo WordPress, subtítulos hierárquicos, listas 
 Res. 4811/2000 mantém até dois anos sem justificativa e mais um mediante justificativa e decisão da CG. Confirmar lançamento T definitivo e canal por procedimento (exclusão oficial no Júpiter e complementar pelo GRADIP; trancamentos no novo portal) em produção.
 
 **Validação operacional de 24/12/2026:** formulário de trancamento total aberto o ano inteiro, confirmado pelo Serviço de Graduação; a regra tem suporte no art. 2º, §1º, da Res. 3761 consolidada (alterada em 2025). Requisitos, autorização e prorrogação não foram alterados. Ver [pauta normativa e conferência do Regimento](../../../entrega/PAUTA_VALIDACAO_CG_E_REGIMENTO.md).
+
+**Revisão editorial AUD-02 (24/12/2026):** Organiza alternativas em vez de passos; preserva exceções aos 12 créditos. Não afirma irreversibilidade do registro sem validação da CG. Texto dependente de funcionamento de formulários e janela local. A página permanece em revisão; nenhuma liberação de produção ocorreu.

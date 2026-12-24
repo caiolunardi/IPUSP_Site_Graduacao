@@ -27,7 +27,6 @@ STI e-Card identifica vínculo na USP, cartão físico continua válido; não ga
 | Rótulo no texto | Destino |
 | --- | --- |
 | Serviço de Graduação | S01 |
-| Apoio à permanência e acessibilidade | V01 |
 
 ## Pendências antes de aprovar
 
@@ -42,3 +41,5 @@ Usar o título como título nativo WordPress, subseções hierárquicas, listas 
 ### Condição específica desta revisão
 
 Cartão USP: hipóteses de isenção antigas (2014) aguardam confirmação; BUSP segunda via pelo GRADIP confirmado; verificar funcionamento antes de publicar. Passe escolar: conferir transição anunciada para 2027.
+
+**Revisão editorial AUD-02 (24/12/2026):** BUSP: formulário para perda/roubo/furto; defeito encaminhado à Unidade conforme código do portal e página oficial da Prefeitura (sem custo). Não fixar isenção de BO sem ratificação da regra local. Confirmar rótulo e serviço em produção. A página permanece em revisão; nenhuma liberação de produção ocorreu.

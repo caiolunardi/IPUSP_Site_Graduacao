@@ -27,3 +27,5 @@ Confirmar as publicações da edição em curso à data da implantação, result
 ### Condição específica desta revisão
 
 Edital IP/ATAC 43/2026 §§2–5, 10 (5 vagas, elegibilidade, prova). As datas ficam em S05; arquivar a edição quando encerrada. Distinguir número do edital de ano de ingresso.
+
+**Revisão editorial AUD-02 (24/12/2026):** Restrição de transferência externa para primeiro e dois últimos períodos conforme RG art. 77, parágrafo único, não art. 78. Conferir edital vigente. A página permanece em revisão; nenhuma liberação de produção ocorreu.

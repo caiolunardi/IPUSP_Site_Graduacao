@@ -40,3 +40,5 @@ Usar o título como título nativo WordPress, subseções hierárquicas, listas 
 ### Condição específica desta revisão
 
 Matriz 47013-0 inclui Trabalho de Pesquisa I e II; confirmar a posição no currículo e separar de IC opcional.
+
+**Revisão editorial AUD-02 (24/12/2026):** Removida frase redundante sobre participação e financiamento. A página permanece em revisão; nenhuma liberação de produção ocorreu.

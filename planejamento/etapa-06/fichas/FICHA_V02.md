@@ -28,8 +28,6 @@ P21 inventário contém páginas institucionais de entidades, coletivos e ligas,
 | --- | --- |
 | Iniciação científica | O03 |
 | Extensão universitária | O04 |
-| Biblioteca e recursos de estudo | V04 |
-| Primeiros passos dos ingressantes | I04 |
 | Apoio à permanência e acessibilidade | V01 |
 
 ## Pendências antes de aprovar
@@ -52,3 +50,5 @@ P21 lista vinte iniciativas; preservar registro de origem e confirmar vigência,
 Link institucional A vida estudantil no IPUSP selecionado e inserido. Quatro imagens de entidades já listadas são candidatas condicionais; não acrescentar entidades antigas sem confirmação dos responsáveis.
 
 [Inventário de mídias e documentos](../../../entrega/INVENTARIO_MIDIAS_E_DOCUMENTOS.md) · [Conferência de links](../../../entrega/CONFERENCIA_LINKS.md).
+
+**Revisão editorial AUD-02 (24/12/2026):** Vídeo e imagens ficam no inventário até autorização e conferência; texto simplificado sem excluir entidades existentes. A página permanece em revisão; nenhuma liberação de produção ocorreu.

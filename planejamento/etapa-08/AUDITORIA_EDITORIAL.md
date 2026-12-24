@@ -56,3 +56,7 @@ A revisão acrescenta os acessos diretos à grade visual (G00, A02 e A08) e cont
 ## Revisão pós-auditoria independente
 
 A revisão de 24/12/2026 foi registrada em [Tratamento da auditoria](../../entrega/TRATAMENTO_AUDITORIA.md), que substitui as contagens anteriores para fins de conferência da proposta atual. As versões e resultados acima permanecem como histórico de cada etapa. O parecer externo apontou 36 achados: todos foram tratados documentalmente, sem declarar resolvidas as dependências externas. As páginas ainda aguardam ratificação.
+
+## Atualização após a AUD-02 (24/12/2026)
+
+A contagem dos atalhos nesta versão é sete (oito na versão anterior com S07). S07 permanece retida e não recebe links públicos; O02 aguarda a área e o menu remete ao endereço atual sem redirecionamento. São 35 textos no lote candidato, sem vídeos/imagens pendentes de autorização. A contagem das revisões anteriores é histórica. Ver as decisões de tratamento no documento de trabalho de auditoria.

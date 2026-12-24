@@ -27,7 +27,7 @@ O menu utiliza a mesma hierarquia do [mapa de navegação](../planejamento/MAPA_
   - [Portal GRADIP e sistemas USP](../planejamento/etapa-05/textos/A08_PORTAL_GRADIP_E_SISTEMAS_USP.md)
 - **Formação e oportunidades**
   - [Estágios curriculares](../planejamento/etapa-06/textos/O01_ESTAGIOS_CURRICULARES.md)
-  - [Estágios não obrigatórios](../planejamento/etapa-06/textos/O02_ESTAGIOS_NAO_OBRIGATORIOS.md)
+  - [Estágios não obrigatórios — página institucional existente](https://www.ip.usp.br/site/apoio_aluno_gradip/estagios/)
   - [Iniciação científica](../planejamento/etapa-06/textos/O03_INICIACAO_CIENTIFICA.md)
   - [Extensão universitária](../planejamento/etapa-06/textos/O04_EXTENSAO_UNIVERSITARIA.md)
   - [Monitoria e tutoria](../planejamento/etapa-06/textos/O05_MONITORIA_E_TUTORIA.md)
@@ -44,7 +44,6 @@ O menu utiliza a mesma hierarquia do [mapa de navegação](../planejamento/MAPA_
   - [Egressos](../planejamento/etapa-07/textos/D03_EGRESSOS.md)
 - **Comissão de Graduação**
   - [Sobre a Comissão de Graduação](../planejamento/etapa-05/textos/S06_SOBRE_A_COMISSAO_DE_GRADUACAO.md)
-  - [Comunicados e deliberações da CG](../planejamento/etapa-05/textos/S07_COMUNICADOS_E_DELIBERACOES_DA_CG.md)
 - **Informações e atendimento**
   - [Serviço de Graduação e documentos](../planejamento/etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md)
   - [Normas e documentos de referência](../planejamento/etapa-05/textos/S02_NORMAS_E_DOCUMENTOS_DE_REFERENCIA.md)
@@ -77,4 +76,4 @@ Informações e atendimento
 
 A disposição acima identifica as áreas de conteúdo, sem definir dimensões, estilos ou comportamento dos componentes. No celular, o mesmo conteúdo utiliza a apresentação responsiva já prevista no tema WordPress. Não é necessário criar um novo menu, alterar a interface, escrever código adicional ou estabelecer critérios de homologação do tema para esta entrega.
 
-Preencher somente itens com página aprovada. O conteúdo de Estágios não obrigatórios (O02) aguarda a Área de Estágios; Comunicados e deliberações da CG (S07) deve ser publicado quando houver material autorizado. Até lá, omitir os respectivos vínculos públicos. A árvore de revisão conserva os dois destinos para planejamento.
+Preencher somente itens com página aprovada. O02 não integra o lote inicial: o item de menu aponta à página institucional existente, que deve permanecer no ar sem redirecionamento. S07 fica fora do menu e de todos os textos ativos até haver comunicado autorizado. As minutas O02 e S07 permanecem no repositório de trabalho para futuras revisões.

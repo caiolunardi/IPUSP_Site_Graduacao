@@ -27,7 +27,6 @@ A página atual de colação informa convocação dos aptos, organização da Di
 | --- | --- |
 | Créditos e acompanhamento curricular | A07 |
 | Serviço de Graduação | S01 |
-| Serviço de Graduação e documentos | S01 |
 | Diplomas | D02 |
 
 ## Pendências antes de aprovar
@@ -43,3 +42,5 @@ Usar título nativo do WordPress, subtítulos hierárquicos, listas e links desc
 ### Condição específica desta revisão
 
 Regularidade Enade e gratuidade/segunda oportunidade de colação na Portaria GR 8737/2025. Confirmar procedimento de procuração, canal de colação (ensaio restrito em 24/12), prazo e acesso real.
+
+**Revisão editorial AUD-02 (24/12/2026):** Pedido único mantido; documentos conforme instruções do formulário, sem exigir modalidades adicionais não confirmadas. Certificado: orientação de contato por e-mail sem afirmar entrega automática na cerimônia. Procuração e antecipada dependem de fluxo local. A página permanece em revisão; nenhuma liberação de produção ocorreu.

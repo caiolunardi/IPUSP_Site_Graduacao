@@ -44,3 +44,5 @@ Usar o título como título nativo WordPress, subtítulos hierárquicos, listas 
 ### Condição específica desta revisão
 
 MA e responsabilidade pelo registro aparecem no FAQ de produção; uma interação consta do calendário USP 2027. Confirmar regra local de notas e fluxo IPUSP por fase. Canal de retificação definido: Júpiter. Eventual sistema de chamados futuro só será anunciado após implantação.
+
+**Revisão editorial AUD-02 (24/12/2026):** Matrícula mínima: art. 73, incluindo exceções; retificação continua Júpiter. Consequência específica do processamento de menos de 12 créditos e procedimento local ainda aguardam confirmação. A página permanece em revisão; nenhuma liberação de produção ocorreu.

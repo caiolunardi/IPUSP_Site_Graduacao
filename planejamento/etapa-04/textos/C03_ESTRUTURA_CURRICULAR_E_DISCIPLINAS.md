@@ -16,7 +16,7 @@ O código registrado no seu histórico é o que prevalece, pois pode haver adapt
 
 | Currículo | Formação de Psicólogo | Bacharelado em Psicologia | Licenciatura em Psicologia |
 | --- | --- | --- | --- |
-| 47013 | [Matriz 47013-0](https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=47&codcur=47013&codhab=0&tipo=V) | [Matriz 47013-100](https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=47&codcur=47013&codhab=100&tipo=V) | [Matriz 47013-200](https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=47&codcur=47013&codhab=200&tipo=V) |
+| 47013 | [Matriz 47013-0](https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=47&codcur=47013&codhab=0&tipo=V) | [Confirme a matriz 47013-100 com o Serviço de Graduação](../../etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) | [Matriz 47013-200](https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=47&codcur=47013&codhab=200&tipo=V) |
 | 47012 | [Matriz 47012-0](https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=47&codcur=47012&codhab=0&tipo=V) | [Matriz 47012-100](https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=47&codcur=47012&codhab=100&tipo=V) | [Matriz 47012-200](https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=47&codcur=47012&codhab=200&tipo=V) |
 | 47011 | [Matriz 47011-0](https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=47&codcur=47011&codhab=0&tipo=V) | [Matriz 47011-100](https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=47&codcur=47011&codhab=100&tipo=V) | [Matriz 47011-300](https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=47&codcur=47011&codhab=300&tipo=V) |
 
@@ -26,7 +26,7 @@ Os Projetos Político-Pedagógicos (PPPs) apresentam os fundamentos da formaçã
 
 - **Obrigatórias:** integram a formação exigida pelo currículo.
 - **Optativas eletivas:** são escolhidas dentre os conjuntos de disciplinas previstos para a habilitação, respeitando os requisitos da matriz.
-- **Optativas livres:** permitem ampliar a formação conforme os interesses do estudante, observadas as normas acadêmicas e as condições de reconhecimento.
+- **Optativas livres:** permitem ampliar a formação em áreas de interesse, de acordo com as exigências do currículo.
 
 Além do catálogo de disciplinas, a matriz permite identificar o período ideal, os pré-requisitos e a natureza de cada componente para o seu currículo.
 
@@ -41,7 +41,7 @@ Além das disciplinas, as matrizes podem exigir:
 - Atividades Extensionistas Curriculares (AEX): horas de extensão previstas na matriz.
 - Prática como Componente Curricular (PCC), conforme a matriz da Licenciatura.
 
-Para orientações sobre Atividades Teórico-Práticas de Aprofundamento (ATPA) da Licenciatura, fale com a CoC-Licenciatura.
+Para orientações sobre Atividades Teórico-Práticas de Aprofundamento (ATPA) da Licenciatura, fale com a [CoC-Licenciatura](../../etapa-05/textos/S03_GESTAO_DO_CURSO_E_DEMAIS_COLEGIADOS.md).
 
 Não é possível aproveitar automaticamente uma mesma atividade em duas categorias. O procedimento de registro está em [Requerimentos acadêmicos](../../etapa-05/textos/A06_REQUERIMENTOS_ACADEMICOS.md).
 

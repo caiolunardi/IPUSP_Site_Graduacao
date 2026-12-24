@@ -27,7 +27,6 @@ Res. 8711/2024 distingue AEX de AAC; 8899/2025 reforça distinção; PRCEU ofere
 | Rótulo no texto | Destino |
 | --- | --- |
 | Estrutura curricular e disciplinas | C03 |
-| Requerimentos acadêmicos | A06 |
 | Bolsas de formação | O07 |
 
 ## Pendências antes de aprovar
@@ -43,3 +42,5 @@ Usar o título como título nativo WordPress, subseções hierárquicas, listas 
 ### Condição específica desta revisão
 
 Em 24/12/2026 o responsável apontou Janus como sistema administrativo da CCEx; acredita que a inscrição discente ocorre pelo Júpiter, mas não confirmou a etapa. Aguardar validação do fluxo pela CCEx; não direcionar estudante de graduação ao Janus nem anunciar menu do Júpiter sem confirmação. Mantida indicação da oferta sem supor canal universal; não repetir percentual de carga de extensão sem matriz aplicável.
+
+**Revisão editorial AUD-02 (24/12/2026):** Roteiro oficial do IPUSP, nove páginas, publicado em 2025, confirma inscrição/aceite pelo Júpiter. O catálogo menciona Janus para consulta e o PDF confirma fluxo discente no Júpiter. Revalidar instrução e requisitos com CCEx; não fixar total curricular. A página permanece em revisão; nenhuma liberação de produção ocorreu.

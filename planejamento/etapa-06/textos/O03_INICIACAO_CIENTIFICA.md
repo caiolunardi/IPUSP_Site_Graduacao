@@ -20,8 +20,6 @@ Na iniciação científica (IC), o estudante desenvolve uma pesquisa sob orienta
 
 [Consultar os programas de iniciação científica e tecnológica da USP](https://prpi.usp.br/programas/iniciacao-cientifica-e-tecnologica/).
 
-A participação e o financiamento dependem das condições dos editais e da aprovação pertinente. Para atividades de iniciação e apresentação de resultados, siga as orientações da Comissão de Pesquisa e Inovação.
-
 ## Trabalho de pesquisa no currículo
 
 A matriz 47013 da Formação de Psicólogo inclui as disciplinas obrigatórias Trabalho de Pesquisa I e II. Elas fazem parte do curso, enquanto a iniciação científica é uma atividade opcional. Veja a [estrutura curricular](../../etapa-04/textos/C03_ESTRUTURA_CURRICULAR_E_DISCIPLINAS.md).

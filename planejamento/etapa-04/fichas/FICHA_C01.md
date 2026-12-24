@@ -44,3 +44,5 @@ Cinco links institucionais selecionados e inseridos no texto. A referência prin
 [Inventário de mídias e documentos](../../../entrega/INVENTARIO_MIDIAS_E_DOCUMENTOS.md) · [Conferência de links](../../../entrega/CONFERENCIA_LINKS.md).
 
 **Validação do Serviço de Graduação em 24/12/2026:** para a Formação de Psicólogo, duração ideal de dez semestres e máxima de quinze, conforme a matriz Júpiter. Não estender esse limite a outras habilitações automaticamente. A compatibilização formal do art. 32 do Regimento do IPUSP com a Res. 8855/2025 e as matrizes oficiais permanece na pauta N01 da CG.
+
+**Revisão editorial AUD-02 (24/12/2026):** Vídeos não publicados no lote inicial sem conferência integral, legendas e autorização; referências preservadas no inventário interno. Duração da Formação de Psicólogo confirmada pelo responsável. A página permanece em revisão; nenhuma liberação de produção ocorreu.
