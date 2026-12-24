@@ -59,7 +59,7 @@ ENSINO
         └── Editais e avisos [S05]
 ```
 
-**Atalhos destacados em G00:** [Portal de Serviços dos Alunos (GRADIP)](https://gradip-plataforma-beta.gradip-usp.workers.dev/) (acesso oficial direto; A08 é a página-guia), calendário A01, grade A02, atendimento S01, editais S05 e comunicados da CG S07. Não inserir novos itens de primeiro nível para funcionalidades que já tenham uma página principal. Os links contextuais devem apontar a ela.
+**Atalhos destacados em G00:** [Portal de Serviços dos Alunos (GRADIP)](https://gradip-plataforma-beta.gradip-usp.workers.dev/) (acesso oficial direto; A08 é a página-guia), [Grade horária visual](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/grade-aluno) (guia A02), [Contagem de créditos](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/contagem-creditos) (guia A07), calendário A01, atendimento S01, editais S05 e comunicados da CG S07. Não inserir novos itens de primeiro nível para funcionalidades que já tenham uma página principal. Os links contextuais devem apontar a ela.
 
 ## 3. Contrato de conteúdo por página
 
@@ -76,12 +76,12 @@ Os caminhos abaixo são identificadores propostos para a equipe de informática,
 | I03 | `ingresso/estudante-especial/` | Matrícula em disciplina isolada, distinção do ingresso regular e ouvinte, critérios, vagas, situação datada e procedimento. | CG, editais e normas; S05, C03 |
 | I04 | `ingresso/primeiros-passos/` | Pré/efetivação de matrícula inicial, conta USP, identificação curricular, acolhimento, recepção de ingressantes e onde pedir ajuda. | I01, A03, A08, V01, V03, V04, S01 |
 | A01 | `vida-academica/calendario/` | Calendário oficial PRG e datas locais IPUSP com edição/ano, atualização e acesso às anteriores. | PRG, Serviço de Graduação; demais páginas apenas remetem aos prazos |
-| A02 | `vida-academica/grade-horaria/` | Grade de oferta coletiva, semestre, versão, atualização, histórico; orientação para consulta da situação individual no Júpiter. | Serviço de Graduação, Júpiter, A03 |
+| A02 | `vida-academica/grade-horaria/` | Acesso direto à grade visual do GRADIP; oferta coletiva, semestre, versão, atualização, histórico; orientação para consulta da situação individual no Júpiter. | Serviço de Graduação, Júpiter, A03 |
 | A03 | `vida-academica/matricula-e-retificacao/` | Interações, consolidação, requerimentos de matrícula, retificação, regularização, confirmação, orientações por público/fase. | A01, A02, A04, A08; PRG/Júpiter/Serviço; classificação de avaliação e frequência quando necessário, com normas oficiais |
 | A04 | `vida-academica/exclusao-e-trancamentos/` | Diferenciar exclusão, trancamento parcial e total, condições, prazos, efeitos e solicitação; não explicar novamente a reativação. | A01, A03, A05, A08; Normas USP e Serviço |
 | A05 | `vida-academica/cancelamento-e-retorno/` | Cancelamento do vínculo, desligamento, hipóteses de retorno e reativação após trancamento; via de solicitação e condições. | A04, A01, S01; Regimento e normas CoG |
 | A06 | `vida-academica/requerimentos/` | Solicitações diversas: aproveitamento, abertura de habilitação, equivalências, AAC/AEX/ATPA/PCC quando pertinentes e outros requerimentos com fluxo validado. As regras de integralização permanecem em C03. | A08, C03, S01; CG/CoC e Serviço |
-| A07 | `vida-academica/creditos-e-acompanhamento/` | Entender créditos e horas, interpretar histórico, verificar requisitos, usar calculadora homologada quando disponível; não duplicar totais de C03. | C03, A08, D01; Júpiter e GRADIP |
+| A07 | `vida-academica/creditos-e-acompanhamento/` | Entender créditos e horas, interpretar histórico, verificar requisitos, acessar a ferramenta de contagem de créditos do GRADIP, com validação de disponibilidade e regras; não duplicar totais de C03. | C03, A08, D01; Júpiter e GRADIP |
 | A08 | `vida-academica/portal-e-sistemas/` | Lista simples de serviços efetivamente disponíveis: Portal GRADIP, Júpiter, conta e sistemas USP. Indicar público, tarefa e link; o Portal dos Servidores só em acesso apropriado ao público interno. | Serviço/TI; páginas específicas; URL discente confirmada em 24/12/2026; validar implantação e módulos |
 | O01 | `oportunidades/estagios-curriculares/` | Estágios supervisionados que integram a formação, como identificá-los e como proceder, com remissão aos requisitos da matriz. | C03, A02, Serviço/CG e responsáveis por estágio |
 | O02 | `oportunidades/estagios-nao-obrigatorios/` | Passos completos para estudante, parceiro concedente e orientador; planos, TCE, assinaturas, alterações, relatórios, encerramento, normas e contatos confirmados. | O01, A06, S01; Área de Estágio e normas oficiais |

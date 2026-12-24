@@ -20,6 +20,14 @@ Regimento Geral art.65 §§2–3 e Res.3895/1991 art.1: créditos 15/30h; art.84
 - [Duração e carga horária, Res.8855/2025](https://leginf.usp.br/resolucoes/resolucao-cog-no-8855-de-17-de-setembro-de-2025/)
 - [PRG período ideal](https://prg.usp.br/alunos-2/jupiter-web-em-videos/como-consultar-seu-periodo-ideal-pm/)
 
+### Ferramenta de contagem de créditos
+
+- [Contagem de créditos — GRADIP](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/contagem-creditos)
+
+Em 24/12/2026, os endereços específicos foram indicados pelo Serviço de Graduação. As rotas de aluno são coerentes com o [catálogo de módulos do GRADIP](https://github.com/caiolunardi/GRADIP_Plataforma/blob/a22d536116571743d51ebff84fbb50b2895fdcae/src/modules/catalog.js) e as [seções do portal discente](https://github.com/caiolunardi/GRADIP_Plataforma/blob/a22d536116571743d51ebff84fbb50b2895fdcae/src/modules/aluno-secoes.js) (revisão documental, não teste da versão implantada). O fragmento `#/aluno/…` é necessário à navegação no cliente. Os links públicos usam a mesma rota indicada, sem o parâmetro de rastreamento `utm_source=chatgpt.com`, que não integra o identificador da ferramenta. Confirmar as páginas renderizadas e funcionalidades no ambiente de produção.
+
+A ferramenta permite visualizar o progresso por currículo e habilitação; a contagem não substitui a conferência dos registros pelo Serviço de Graduação.
+
 ## Links internos a resolver na entrega
 
 | Rótulo no texto | Destino |
@@ -33,7 +41,7 @@ Resolver no índice final; não criar hiperlinks fictícios ou publicar conteúd
 
 ## Pendências antes de aprovar
 
-Validar ferramenta atual de acompanhamento e equivalência com matrizes, tratamento das atividades e histórico e regras específicas de recuperação; inserir link somente após homologação de serviço público. Não repetir totais ou distribuir planilha desatualizada.
+Validar ferramenta atual de acompanhamento e equivalência com matrizes, tratamento das atividades e histórico e regras específicas de recuperação; a URL direta foi indicada pelo Serviço de Graduação e consta do texto; confirmar o serviço publicado e a exatidão da contagem antes da implantação. Não repetir totais ou distribuir planilha desatualizada.
 
 ## Inserção e manutenção
 

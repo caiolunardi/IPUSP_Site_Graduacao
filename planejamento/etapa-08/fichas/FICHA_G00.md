@@ -13,9 +13,14 @@
 
 ## Fontes e verificação
 
-O [mapa de navegação](../../MAPA_DE_NAVEGACAO.md) organiza grupos e seis atalhos principais. G00 é entrada por tarefa: usa seleção reduzida de atalhos além do menu completo, sem reproduzir as instruções das páginas de destino. A URL /site/graduacao/ atualmente serve a CCInt: preservar esse conteúdo e decidir com TI uma base sem colisão. [Site institucional](https://www.ip.usp.br/site/).
+O [mapa de navegação](../../MAPA_DE_NAVEGACAO.md) organiza grupos e sete atalhos principais. G00 é entrada por tarefa: usa seleção reduzida de atalhos além do menu completo, sem reproduzir as instruções das páginas de destino. A URL /site/graduacao/ atualmente serve a CCInt: preservar esse conteúdo e decidir com TI uma base sem colisão. [Site institucional](https://www.ip.usp.br/site/).
 
-Em 24/12/2026, o Serviço de Graduação confirmou [o endereço oficial do Portal de Serviços dos Alunos](https://gradip-plataforma-beta.gradip-usp.workers.dev/), com entrada em produção prevista para o início de 2027. A tentativa HTTP direta retornou 200 com título GRADIP — Plataforma Beta; não houve autenticação nem homologação de funcionalidades. O primeiro atalho é direto ao portal; A08 continua o guia de sistemas.
+Em 24/12/2026, o Serviço de Graduação confirmou [o endereço oficial do Portal de Serviços dos Alunos](https://gradip-plataforma-beta.gradip-usp.workers.dev/), com entrada em produção prevista para o início de 2027. A tentativa HTTP direta retornou 200 com título GRADIP — Plataforma Beta; não houve autenticação nem homologação de funcionalidades. Os três primeiros atalhos são diretos ao portal, à grade visual e à contagem de créditos; A02, A07 e A08 continuam as páginas editoriais de orientação.
+
+Em 24/12/2026, os endereços específicos foram indicados pelo Serviço de Graduação. As rotas de aluno são coerentes com o [catálogo de módulos do GRADIP](https://github.com/caiolunardi/GRADIP_Plataforma/blob/a22d536116571743d51ebff84fbb50b2895fdcae/src/modules/catalog.js) e as [seções do portal discente](https://github.com/caiolunardi/GRADIP_Plataforma/blob/a22d536116571743d51ebff84fbb50b2895fdcae/src/modules/aluno-secoes.js) (revisão documental, não teste da versão implantada). O fragmento `#/aluno/…` é necessário à navegação no cliente. Os links públicos usam a mesma rota indicada, sem o parâmetro de rastreamento `utm_source=chatgpt.com`, que não integra o identificador da ferramenta. Confirmar as páginas renderizadas e funcionalidades no ambiente de produção.
+
+- [Grade horária visual](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/grade-aluno)
+- [Contagem de créditos](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/contagem-creditos)
 
 ## Links internos a resolver na entrega
 
@@ -49,7 +54,7 @@ Em 24/12/2026, o Serviço de Graduação confirmou [o endereço oficial do Porta
 
 ## Pendências antes de aprovar
 
-Confirmar base de rotas e acesso aos seis atalhos prioritários no template; Preservar o endereço oficial indicado do Portal de Serviços dos Alunos no primeiro atalho e reconfirmar disponibilidade na implantação do novo site; A08 permanece o guia de sistemas. Verificar navegação por teclado e celular. Não usar banners ou imagens que ocultem os atalhos principais.
+Confirmar base de rotas e acesso aos sete atalhos prioritários no template; preservar os três endereços operacionais oficiais e reconfirmar disponibilidade na implantação do novo site; A08 permanece o guia de sistemas. Verificar navegação por teclado e celular. Não usar banners ou imagens que ocultem os atalhos principais.
 
 ## Inserção e manutenção
 

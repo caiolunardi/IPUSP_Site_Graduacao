@@ -2,6 +2,12 @@
 
 Acompanhe o que já foi cumprido e o que falta para concluir sua formação. O total de créditos, por si só, não garante a integralização curricular: é preciso cumprir as exigências da sua matriz e habilitação.
 
+## Ferramenta de contagem de créditos do GRADIP
+
+**[Acessar a contagem de créditos](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/contagem-creditos)**
+
+Selecione o currículo e a habilitação, informe os créditos e as horas já cumpridos e acompanhe visualmente seu progresso e os requisitos que faltam para concluir o curso. Utilize seus registros acadêmicos como referência. O resultado auxilia o planejamento, mas não substitui a conferência de integralização pelo Serviço de Graduação.
+
 ## Entenda os créditos
 
 Na USP, um crédito-aula corresponde a 15 horas e um crédito-trabalho corresponde a 30 horas no período letivo. Há também outros componentes curriculares, de acordo com o projeto pedagógico do curso.
