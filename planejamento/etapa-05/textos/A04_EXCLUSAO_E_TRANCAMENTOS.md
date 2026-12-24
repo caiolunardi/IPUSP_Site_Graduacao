@@ -14,7 +14,7 @@ Para deixar de cursar uma disciplina ou interromper o semestre, há três proced
 
 No período oficial da USP, exclua a disciplina você mesmo, no [JúpiterWeb](https://uspdigital.usp.br/jupiterweb/). As datas estão no [Calendário acadêmico](A01_CALENDARIO_ACADEMICO.md).
 
-Depois do prazo inicial, no período complementar, em que o pedido é feito pelo formulário de exclusão do GRADIP e analisado pelo Serviço de Graduação. As datas são divulgadas a cada semestre em [Editais e avisos](../../etapa-08/textos/S05_EDITAIS_E_AVISOS.md).
+Depois desse prazo, há um período complementar. Nele, o pedido deve ser feito pelo formulário de exclusão do GRADIP e será analisado pelo Serviço de Graduação. As datas são divulgadas a cada semestre em [Editais e avisos](../../etapa-08/textos/S05_EDITAIS_E_AVISOS.md).
 
 ## Trancamento parcial
 

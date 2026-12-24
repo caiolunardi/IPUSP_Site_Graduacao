@@ -48,3 +48,5 @@ Res. 4811/2000 mantém até dois anos sem justificativa e mais um mediante justi
 **Validação operacional de 24/12/2026:** formulário de trancamento total aberto o ano inteiro, confirmado pelo Serviço de Graduação; a regra tem suporte no art. 2º, §1º, da Res. 3761 consolidada (alterada em 2025). Requisitos, autorização e prorrogação não foram alterados. Ver [pauta normativa e conferência do Regimento](../../../entrega/PAUTA_VALIDACAO_CG_E_REGIMENTO.md).
 
 **Revisão editorial AUD-02 (24/12/2026):** Organiza alternativas em vez de passos; preserva exceções aos 12 créditos. Não afirma irreversibilidade do registro sem validação da CG. Texto dependente de funcionamento de formulários e janela local. A página permanece em revisão; nenhuma liberação de produção ocorreu.
+
+**Conferência complementar de 24/12/2026:** Revisão de sintaxe da orientação do período complementar. Sem alteração de prazo, canal, condições ou exceções.

@@ -54,3 +54,5 @@ API pública /api/catalogo/regras retornou exclusivamente PSI-47012-0-V1, BAC-47
 - Fonte adicional: [Resolução CoG nº 3583/1989, recuperação](https://leginf.usp.br/resolucoes/resolucao-cog-no-3583-de-29-de-setembro-de1989/).
 
 **Revisão editorial AUD-02 (24/12/2026):** Recuperação com 3,0 e frequência mínima; programa deve justificar ausência de recuperação. Revisão de avaliação, regime domiciliar e guarda religiosa com fontes oficiais atuais; fluxo local de saúde ainda não definido. Sem atestados pelo WhatsApp. Ferramenta de contagem depende da homologação por matriz. A página permanece em revisão; nenhuma liberação de produção ocorreu.
+
+**Conferência complementar de 24/12/2026:** Instruções de uso e conferência: separar créditos-aula de disciplinas e horas de estágio, AAC e AEX, conforme campos e exigências da habilitação. Preservada a definição de crédito-trabalho e a referência à matriz do Júpiter. A ferramenta GRADIP tem critérios internos cadastrados pelo Serviço; a revisão não altera seu cálculo nem comprova homologação. Conferir os campos e matrizes disponíveis na publicação.

@@ -37,8 +37,8 @@ Além do catálogo de disciplinas, a matriz permite identificar o período ideal
 Além das disciplinas, as matrizes podem exigir:
 
 - [Estágios curriculares](../../etapa-06/textos/O01_ESTAGIOS_CURRICULARES.md), com supervisão.
-- Atividades Acadêmicas Complementares (AAC): o currículo 47012 exige 60 horas na Formação de Psicólogo e no Bacharelado; o 47013 não prevê AAC.
-- Atividades Extensionistas Curriculares (AEX): horas de extensão previstas na matriz.
+- Atividades Acadêmicas Complementares (AAC): o currículo 47012 exige 60 horas na Formação de Psicólogo e no Bacharelado; os currículos 47011 e 47013 não exigem AAC. A Licenciatura também não.
+- Atividades Extensionistas Curriculares (AEX): horas de extensão previstas na matriz. O currículo 47011 não exige AEX.
 - Prática como Componente Curricular (PCC), conforme a matriz da Licenciatura.
 
 Para orientações sobre Atividades Teórico-Práticas de Aprofundamento (ATPA) da Licenciatura, fale com a [CoC-Licenciatura](../../etapa-05/textos/S03_GESTAO_DO_CURSO_E_DEMAIS_COLEGIADOS.md).

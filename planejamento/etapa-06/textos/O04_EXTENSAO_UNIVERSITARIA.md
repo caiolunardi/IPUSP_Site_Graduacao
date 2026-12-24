@@ -6,7 +6,7 @@ Na extensão, você trabalha com pessoas e instituições de fora da Universidad
 
 As AEX são as atividades de extensão que valem como carga horária do curso. Veja as exigências e as horas na sua matriz, em [Estrutura curricular e disciplinas](../../etapa-04/textos/C03_ESTRUTURA_CURRICULAR_E_DISCIPLINAS.md).
 
-AEX não é o mesmo que AAC (Atividades Acadêmicas Complementares), São registros distintos; siga as exigências de reconhecimento de sua matriz.
+AEX e AAC (Atividades Acadêmicas Complementares) têm registros distintos.
 
 ## Como se inscrever
 
