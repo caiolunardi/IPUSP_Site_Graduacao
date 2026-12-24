@@ -13,7 +13,7 @@ Para esclarecer dúvidas e receber orientações, dê preferência ao WhatsApp d
 
 Ao enviar a primeira mensagem, informe seu nome completo, número USP (se tiver) e o assunto. As mensagens são atendidas por ordem de chegada. Se escrever fora do horário de atendimento, aguarde o retorno a partir do próximo dia útil. Não é necessário repetir a mensagem.
 
-O atendimento pelo WhatsApp é feito por mensagens, não por chamadas. Não envie senhas e encaminhe documentos somente quando solicitados pela equipe. Os pedidos formais devem seguir o procedimento indicado em [Requerimentos acadêmicos](A06_REQUERIMENTOS_ACADEMICOS.md).
+O atendimento pelo WhatsApp é feito por mensagens, não por chamadas. Não envie senhas e encaminhe documentos somente quando solicitados pela equipe. Para pedidos de documentos, siga as orientações abaixo. Os demais pedidos formais devem seguir o procedimento indicado em [Requerimentos acadêmicos](A06_REQUERIMENTOS_ACADEMICOS.md).
 
 ## Outros canais de atendimento
 
@@ -23,7 +23,7 @@ O atendimento pelo WhatsApp é feito por mensagens, não por chamadas. Não envi
 
 ## Documentos acadêmicos
 
-Antes de fazer um pedido, confira se o documento de que precisa está disponível no [JúpiterWeb](https://uspdigital.usp.br/jupiterweb/). Caso não esteja, entre em contato com o Serviço de Graduação e informe qual documento precisa, a finalidade e os dados necessários à identificação acadêmica.
+Antes de fazer um pedido, confira se o documento de que precisa está disponível no [JúpiterWeb](https://uspdigital.usp.br/jupiterweb/). Caso não esteja, solicite a emissão pelo e-mail [gradip@usp.br](mailto:gradip@usp.br). Informe qual documento precisa, a finalidade e os dados necessários à identificação acadêmica.
 
 ### Prazo de emissão
 
