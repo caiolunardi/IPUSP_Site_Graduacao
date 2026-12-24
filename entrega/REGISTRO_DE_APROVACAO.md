@@ -10,7 +10,7 @@ Este registro começa **sem aprovações**. O merge integra a proposta de trabal
 | C03 | [Estrutura curricular e disciplinas](../planejamento/etapa-04/textos/C03_ESTRUTURA_CURRICULAR_E_DISCIPLINAS.md) | A revisar | Serviço de Graduação |  |
 | I01 | [Formas de ingresso](../planejamento/etapa-04/textos/I01_FORMAS_DE_INGRESSO.md) | A revisar | Serviço de Graduação |  |
 | I02 | [Transferência interna e externa](../planejamento/etapa-04/textos/I02_TRANSFERENCIA_INTERNA_E_EXTERNA.md) | A revisar | Serviço de Graduação |  |
-| I03 | [Estudante especial](../planejamento/etapa-04/textos/I03_ESTUDANTE_ESPECIAL.md) | A revisar | Serviço de Graduação |  |
+| I03 | [Estudante especial](../planejamento/etapa-04/textos/I03_ESTUDANTE_ESPECIAL.md) | A revisar (oferta atual confirmada) | Serviço de Graduação / CG | 24/12/2026: sem oferta atual, conforme confirmação do responsável; localizar registro da CG, sem presumir extinção definitiva. |
 | I04 | [Primeiros passos dos ingressantes](../planejamento/etapa-04/textos/I04_PRIMEIROS_PASSOS_DOS_INGRESSANTES.md) | A revisar | Serviço de Graduação |  |
 | A01 | [Calendário acadêmico](../planejamento/etapa-05/textos/A01_CALENDARIO_ACADEMICO.md) | A revisar | Serviço de Graduação / PRG |  |
 | A02 | [Grade horária](../planejamento/etapa-05/textos/A02_GRADE_HORARIA.md) | A revisar | Serviço de Graduação / CG |  |

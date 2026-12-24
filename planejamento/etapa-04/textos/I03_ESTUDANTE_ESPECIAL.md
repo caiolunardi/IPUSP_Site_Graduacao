@@ -1,5 +1,7 @@
 # Estudante especial
 
+**Atualmente, o Instituto de Psicologia não oferece vagas para estudantes especiais na graduação.** Não há processo de inscrição aberto para essa modalidade.
+
 Estudantes especiais podem cursar disciplinas isoladas da graduação, quando há vagas e aprovação no processo seletivo. A matrícula é formal e permite obter certificado após aprovação, mas não dá direito ao diploma de graduação.
 
 ## Quem pode participar
@@ -8,11 +10,9 @@ Em regra, a modalidade é destinada a pessoas que tenham concluído o Ensino Mé
 
 A Comissão de Graduação define os critérios de seleção do Instituto. O IPUSP pode não abrir o processo em determinado semestre.
 
-## Como solicitar
+## Eventuais novas ofertas
 
-1. Verifique se o IPUSP publicou processo de seleção para estudante especial e se existem disciplinas com vagas para essa modalidade.
-2. Consulte as condições, os prazos e a documentação exigida na publicação daquela edição.
-3. Apresente a solicitação no canal indicado pelo Instituto e acompanhe o resultado.
+Se houver retomada da oferta, o Instituto divulgará as disciplinas disponíveis, os critérios de seleção, a documentação, os prazos e o canal de inscrição.
 
 [Consultar o catálogo de disciplinas do JúpiterWeb](https://uspdigital.usp.br/jupiterweb/jupDisciplinaBusca?tipo=D)
 

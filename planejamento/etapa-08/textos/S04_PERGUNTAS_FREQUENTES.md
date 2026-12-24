@@ -8,7 +8,7 @@ O ingresso regular é pela Formação de Psicólogo, por meio da FUVEST, ENEM-US
 
 ### Posso cursar uma disciplina sem ser estudante regular da USP?
 
-Sim, como estudante especial, quando há vagas e aprovação na seleção. Não é ingresso no curso. O IPUSP não prevê matrícula como aluno ouvinte: a matrícula formal é necessária para registrar notas e frequência. Veja [Estudante especial](../../etapa-04/textos/I03_ESTUDANTE_ESPECIAL.md).
+A modalidade de estudante especial existe na USP, mas o IPUSP não oferece vagas atualmente. O IPUSP não prevê matrícula como aluno ouvinte: a matrícula formal é necessária para registrar notas e frequência. Veja [Estudante especial](../../etapa-04/textos/I03_ESTUDANTE_ESPECIAL.md).
 
 ### Como faço minha matrícula ou solicito uma disciplina?
 
