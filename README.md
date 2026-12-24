@@ -9,6 +9,7 @@ Proposta de reorganização e atualização do conteúdo da seção de Graduaç�
 - Organizar a navegação a partir das necessidades de candidatos, estudantes e egressos.
 - Oferecer informações claras, didáticas e atualizadas, com referências a fontes oficiais.
 - Manter uma única página principal para cada assunto. Outras páginas podem encaminhar o leitor por meio de links.
+- Dar visibilidade à Comissão de Graduação, com área própria para informações institucionais e comunicados públicos.
 - Integrar os acessos ao Portal GRADIP e aos sistemas institucionais, conforme a disponibilidade efetiva de cada serviço.
 - Entregar os conteúdos em português brasileiro, em arquivos Markdown, para inserção no WordPress.
 
@@ -20,7 +21,7 @@ Proposta de reorganização e atualização do conteúdo da seção de Graduaç�
 | 2 | [Mapa de navegação e destinos de migração](planejamento/MAPA_DE_NAVEGACAO.md) | Proposta concluída; em revisão |
 | 3 | Padrão editorial e página-modelo | A iniciar |
 | 4 | Textos sobre o curso e ingresso | A iniciar |
-| 5 | Textos sobre vida acadêmica e serviços | A iniciar |
+| 5 | Textos sobre vida acadêmica, serviços e área institucional da Comissão de Graduação | A iniciar |
 | 6 | Textos sobre formação e oportunidades | A iniciar |
 | 7 | Textos sobre conclusão de curso e egressos | A iniciar |
 | 8 | Revisão das fontes, coerência, links e perguntas frequentes | A iniciar |
@@ -47,4 +48,4 @@ As referências de trabalho e as observações que não constituem conteúdo par
 
 ## Próximo passo
 
-Validar as etapas 1 e 2, especialmente o mapa de navegação e as decisões da seção 6, antes de iniciar a etapa 3. Nenhum texto foi aprovado para publicação ainda.
+Validar o complemento do mapa de navegação relativo à Comissão de Graduação (incluindo os critérios de divulgação de comunicados), antes de iniciar a etapa 3. Nenhum texto foi aprovado para publicação ainda.
