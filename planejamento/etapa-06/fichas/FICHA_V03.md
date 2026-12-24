@@ -27,12 +27,11 @@ STI e-Card identifica vínculo na USP, cartão físico continua válido; não ga
 | Rótulo no texto | Destino |
 | --- | --- |
 | Serviço de Graduação | S01 |
-| Portal GRADIP e sistemas USP | A08 |
 | Apoio à permanência e acessibilidade | V01 |
 
 ## Pendências antes de aprovar
 
-Confirmar procedimentos locais de retirada/ativação, 2ª via e nome social, cobrança/isenção e canal GRADIP se implantado. Confirmar funcionamento da migração de passe escolar do processo anterior ao Portal de Serviços após 18/01/2027. Não repetir preços de 2014, bancários e referências SAS.
+Confirmar procedimentos locais de retirada/ativação, 2ª via e nome social, cobrança/isenção. Segunda via do BUSP pelo formulário do GRADIP confirmada pelo responsável em 24/12/2026; homologar no portal em produção. Confirmar funcionamento da migração de passe escolar do processo anterior ao Portal de Serviços após 18/01/2027. Não repetir preços de 2014, bancários e referências SAS.
 
 ## Inserção e manutenção
 
@@ -42,4 +41,4 @@ Usar o título como título nativo WordPress, subseções hierárquicas, listas 
 
 ### Condição específica desta revisão
 
-Cartão USP: hipóteses de isenção antigas (2014) aguardam confirmação; BUSP segunda via deve funcionar pelo GRADIP antes de publicar. Passe escolar: conferir transição anunciada para 2027.
+Cartão USP: hipóteses de isenção antigas (2014) aguardam confirmação; BUSP segunda via pelo GRADIP confirmado; verificar funcionamento antes de publicar. Passe escolar: conferir transição anunciada para 2027.

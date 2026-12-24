@@ -146,3 +146,7 @@ A página S01 e a página inicial G00 passam a oferecer o [WhatsApp instituciona
 ## Acréscimo normativo após conferência de 24/12/2026
 
 A07 e S02 incluem os links oficiais das Resoluções CoG 3583/1989 (recuperação) e 4076/1994 (alteração sobre requisitos). As duas fontes foram abertas na pesquisa de normas primárias e conferidas quanto a título e dispositivo; acrescentam dois destinos HTTPS distintos à versão com o WhatsApp (115 no total). Revalidar antes da publicação.
+
+## Confirmação do canal de segunda via BUSP (24/12/2026)
+
+V03 passa a ligar diretamente ao [Portal GRADIP](https://gradip-plataforma-beta.gradip-usp.workers.dev/), que já constava entre os destinos externos: substitui uma remissão interna de navegação por um acesso direto a destino existente. O responsável confirmou o formulário; teste funcional em produção ainda necessário. Não houve mudança na quantidade de URLs HTTPS distintas.
