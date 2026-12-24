@@ -22,7 +22,7 @@ Proposta de reorganização e atualização do conteúdo da seção de Graduaç�
 | 3 | [Padrão editorial](planejamento/PADRAO_EDITORIAL.md) e [página-modelo](planejamento/modelo/A01_CALENDARIO_ACADEMICO.md) | Integrada ao planejamento |
 | 4 | [Textos e fichas sobre o curso e ingresso (C01–C03, I01–I04)](planejamento/etapa-04/README.md) | Proposta concluída; em revisão |
 | 5 | [Textos e fichas de vida acadêmica, atendimento, normas, gestão e CG (A01–A08, S01–S03, S06–S07)](planejamento/etapa-05/README.md) | Proposta concluída; em revisão |
-| 6 | Formação e oportunidades, vida universitária e permanência (O01–O07, V01–V04) | A iniciar |
+| 6 | [Textos e fichas de formação, oportunidades, vida universitária e permanência (O01–O07, V01–V04)](planejamento/etapa-06/README.md) | Proposta concluída; em revisão |
 | 7 | Conclusão de curso e egressos (D01–D03) | A iniciar |
 | 8 | Página inicial, perguntas frequentes, editais e avisos (G00, S04, S05) e auditoria editorial das 37 páginas | A iniciar |
 | 9 | Entrega organizada para a equipe de informática | A iniciar |
@@ -48,4 +48,4 @@ As referências de trabalho e as observações que não constituem conteúdo par
 
 ## Próximo passo
 
-Validar os lotes das etapas 4 e 5, incluindo os procedimentos locais e as pendências registradas nas fichas. O próximo lote é a etapa 6 (formação, oportunidades, vida universitária e permanência). Nenhum texto foi homologado para publicação ainda.
+Validar os lotes das etapas 4 a 6, incluindo os procedimentos locais e as pendências registradas nas fichas. O próximo lote é a etapa 7 (conclusão e egressos). Nenhum texto foi homologado para publicação ainda.
