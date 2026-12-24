@@ -10,7 +10,7 @@ O reconhecimento depende de avaliação acadêmica e não é automático. Para d
 
 ## Abertura de habilitação
 
-O Bacharelado e a Licenciatura têm requisitos distintos. De acordo com as orientações curriculares do Júpiter, a abertura do Bacharelado é possível a partir do 7º semestre e a da Licenciatura a partir do 2º, até o fim do semestre de conclusão do Psicólogo ou do Bacharelado. Veja [Formação e habilitações](../../etapa-04/textos/C02_FORMACAO_E_HABILITACOES.md) e encaminhe o pedido pelo GRADIP no período previsto.
+O Bacharelado e a Licenciatura têm requisitos distintos. De acordo com as orientações curriculares do Júpiter, a abertura do Bacharelado é possível a partir do 7º semestre e a da Licenciatura a partir do 2º, até o fim do semestre de conclusão do Psicólogo ou do Bacharelado. Veja [Formação e habilitações](../../etapa-04/textos/C02_FORMACAO_E_HABILITACOES.md) e encaminhe o pedido pelo formulário de abertura de habilitações do GRADIP, no período previsto.
 
 ## Registro de atividades formativas
 

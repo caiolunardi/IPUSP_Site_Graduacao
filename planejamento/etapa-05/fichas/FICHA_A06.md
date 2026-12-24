@@ -33,7 +33,7 @@ Regimento Geral art.79: dispensa homologada pela CG após manifestação acadêm
 
 ## Pendências antes de aprovar
 
-Validar janela e elegibilidade B/L por currículo, documentos e fluxo de aproveitamento/dispensa (primeiro contato por e-mail gradip@usp.br confirmado em 24/12/2026; formulário ou chamado futuro ainda não implantado), equivalências, AAC/AEX/ATPA/PCC (categorias, regras, provas, limites e canais; pedido discente de AAC pelo Júpiter confirmado em 24/12/2026), demais serviços operacionais e prazos. Não impor formulário antigo nem anunciar módulo GRADIP não confirmado.
+Formulário GRADIP para abertura de Bacharelado e Licenciatura confirmado pelo responsável em 24/12/2026. Validar janela e elegibilidade B/L por currículo, documentos e fluxo de aproveitamento/dispensa (primeiro contato por e-mail gradip@usp.br confirmado em 24/12/2026; formulário ou chamado futuro ainda não implantado), equivalências, AAC/AEX/ATPA/PCC (categorias, regras, provas, limites e canais; pedido discente de AAC pelo Júpiter confirmado em 24/12/2026), demais serviços operacionais e prazos. Não impor formulário antigo nem anunciar módulo GRADIP não confirmado.
 
 ## Inserção e manutenção
 
