@@ -8,7 +8,7 @@
 | Origem | P11 (orientação aprovada em 09/08/2021) |
 | Público | Estudantes regulares, concedentes e docentes orientadores |
 | Responsável editorial sugerido | Área de Estágios não obrigatórios / Serviço de Graduação / CG |
-| Situação | Proposta para validação institucional |
+| Situação | Proposta preliminar; a Área de Estágios está elaborando sua própria reformulação. |
 | Conferência | 23/12/2026, horário de São Paulo |
 
 ## Fontes e verificação
@@ -41,7 +41,7 @@ Resolver no índice final; não criar hiperlinks fictícios nem resolver links d
 
 ## Pendências antes de aprovar
 
-Revisão específica pela Área de Estágios e CG antes de publicação: confirmar recomendação de quatro semestres, tramitação de exceções, 44h combinadas, prazo inicial/aditivo e documentos exigidos, cobertura, períodos de avaliação, duração e exceção legal para deficiência, assinaturas em cada etapa, versões compatíveis com norma vigente, fluxo de encerramento/termo de realização, reconhecimento AAC e contato/horários. Não publicar os seis links dos modelos legados até sanar divergências; após aprovação, inserir links de download individual, formato e versão na seção Modelos. Confirmar canal vigente estagiosip@usp.br, fluxo de estágio interno à USP e eventual GRADIP. Não publicar modelos editados sem autorização.
+Incorporar a proposta em elaboração pela Área de Estágios, reconciliar divergências e validar com a CG antes de publicar. A presente versão é uma base de trabalho, não determina o procedimento final nem impede a continuidade das demais páginas. Revisão específica pela Área de Estágios e CG antes de publicação: confirmar recomendação de quatro semestres, tramitação de exceções, 44h combinadas, prazo inicial/aditivo e documentos exigidos, cobertura, períodos de avaliação, duração e exceção legal para deficiência, assinaturas em cada etapa, versões compatíveis com norma vigente, fluxo de encerramento/termo de realização, reconhecimento AAC e contato/horários. Não publicar os seis links dos modelos legados até sanar divergências; após aprovação, inserir links de download individual, formato e versão na seção Modelos. Confirmar canal vigente estagiosip@usp.br, fluxo de estágio interno à USP e eventual GRADIP. Não publicar modelos editados sem autorização.
 
 ## Inserção e manutenção
 
