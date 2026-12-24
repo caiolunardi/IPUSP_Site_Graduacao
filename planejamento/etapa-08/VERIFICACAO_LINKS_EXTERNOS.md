@@ -118,3 +118,12 @@ Antes da publicação, a informática deve reconferir os destinos externos no am
 | G00, A08 | [Portal de Serviços dos Alunos (GRADIP)](https://gradip-plataforma-beta.gradip-usp.workers.dev/) | 200 | Endereço oficial indicado pelo Serviço de Graduação; título GRADIP — Plataforma Beta. Sem login ou teste funcional. |
 
 Total atualizado: 98 destinos HTTPS distintos, 92 respostas 200/206 e seis 503. Reconfirmar implantação em produção prevista para início de 2027 antes da publicação institucional.
+
+## Complemento — rotas de ferramentas (24/12/2026)
+
+| Páginas | Destino operacional | Verificação |
+| --- | --- | --- |
+| G00, A02, A08 | [Grade horária visual](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/grade-aluno) | Rota discente confirmada no catálogo do produto; base HTTP 200 anteriormente, execução no navegador a validar. |
+| G00, A07, A08 | [Contagem de créditos](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/contagem-creditos) | Rota discente confirmada no catálogo e nas seções do aluno; base HTTP 200 anteriormente, execução no navegador a validar. |
+
+Total atualizado: 100 URLs HTTPS distintas, 98 já consultadas por HTTP nas rodadas anteriores (92 resultados 200/206, seis 503). As duas novas URLs com fragmento não são recursos HTTP distintos da base; não atribuir status de funcionamento apenas pela resposta do servidor. Confirmar ambas após implantação do portal em produção.

@@ -20,6 +20,14 @@ A página pública antiga rotula um PDF de março de 2026 como grade 2026/1, mas
 - [Júpiter](https://uspdigital.usp.br/jupiterweb/)
 - [Salas IP](https://salas.sistemas.ip.usp.br/)
 
+### Acesso ao GRADIP
+
+- [Grade horária visual](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/grade-aluno)
+
+Em 24/12/2026, os endereços específicos foram indicados pelo Serviço de Graduação. As rotas de aluno são coerentes com o [catálogo de módulos do GRADIP](https://github.com/caiolunardi/GRADIP_Plataforma/blob/a22d536116571743d51ebff84fbb50b2895fdcae/src/modules/catalog.js) e as [seções do portal discente](https://github.com/caiolunardi/GRADIP_Plataforma/blob/a22d536116571743d51ebff84fbb50b2895fdcae/src/modules/aluno-secoes.js) (revisão documental, não teste da versão implantada). O fragmento `#/aluno/…` é necessário à navegação no cliente. Os links públicos usam a mesma rota indicada, sem o parâmetro de rastreamento `utm_source=chatgpt.com`, que não integra o identificador da ferramenta. Confirmar as páginas renderizadas e funcionalidades no ambiente de produção.
+
+A página deve distinguir grade publicada, prévia e oferta do Júpiter; não considerar prévia ou dados fictícios como grade oficial.
+
 ## Links internos a resolver na entrega
 
 | Rótulo no texto | Destino |
@@ -33,7 +41,7 @@ Resolver no índice final; não criar hiperlinks fictícios ou publicar conteúd
 
 ## Pendências antes de aprovar
 
-Obter a grade acadêmica vigente ratificada, com semestre, publicação, versão e URL estável; inserir em destaque antes da consulta Júpiter. Confirmar consulta de salas, atividades práticas e arquivo de versões; não chamar o PDF de reservas de grade completa.
+O acesso direto à grade visual foi indicado e inserido em destaque. Confirmar a grade acadêmica vigente ratificada, semestre, publicação, versão e apresentação no GRADIP, além da disponibilidade do endereço na implantação. Confirmar consulta de salas, atividades práticas e arquivo de versões; não chamar o PDF de reservas de grade completa.
 
 ## Inserção e manutenção
 

@@ -1,8 +1,18 @@
 # Mapa de links internos para implantação
 
-**Destinos provisórios por ID, não URLs ativas.** A TI deve resolver os endereços conforme o [índice](INDICE_PARA_REVISAO.md). Os textos já usam links relativos para os arquivos correspondentes, e os rótulos e IDs são mantidos nesta tabela como conferência. Na transposição ao WordPress, substituir cada caminho relativo de arquivo pelo endereço definitivo de seu destino; os links nesta tabela e nos textos não devem ser copiados como URL do site oficial.
+**Destinos editoriais internos provisórios por ID; os acessos operacionais HTTPS ao GRADIP são diretos.** A TI deve resolver os endereços conforme o [índice](INDICE_PARA_REVISAO.md). Os textos já usam links relativos para os arquivos correspondentes, e os rótulos e IDs são mantidos nesta tabela como conferência. Na transposição ao WordPress, substituir cada caminho relativo de arquivo pelo endereço definitivo de seu destino; não copiar os caminhos relativos de arquivos como URL do site oficial. Links HTTPS operacionais externos, como os apresentados abaixo, devem ser preservados.
 
 Ao implantar: preservar a posição e o rótulo dos links já inseridos, privilegiando as referências mais descritivas; atualizar somente os destinos. FAQ, atalhos e linhas distintas de editais podem repetir um destino quando isso facilita tarefas independentes. Para JúpiterWeb, usar o link direto oficial quando já existente ou a orientação de acesso A08 conforme o contexto avaliado. Não criar links para páginas que não tenham sido homologadas e publicadas.
+
+## Acessos operacionais diretos ao GRADIP (não converter em páginas WordPress)
+
+| Serviço | Endereço oficial proposto | Páginas onde aparece |
+| --- | --- | --- |
+| Portal de Serviços dos Alunos | [Acessar](https://gradip-plataforma-beta.gradip-usp.workers.dev/) | G00 e A08 |
+| Grade horária visual | [Acessar](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/grade-aluno) | G00, A02 e A08 |
+| Contagem de créditos | [Acessar](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/contagem-creditos) | G00, A07 e A08 |
+
+Esses links externos levam diretamente às ferramentas; os links abaixo com ID A02, A07 e A08 levam às páginas editoriais de orientação. Preservar os fragmentos de rota na implantação.
 
 ## G00 — [Graduação](../planejamento/etapa-08/textos/G00_GRADUACAO.md)
 
@@ -176,6 +186,8 @@ Ao implantar: preservar a posição e o rótulo dos links já inseridos, privile
 
 | Rótulo no texto | Destino editorial |
 | --- | --- |
+| Grade horária | [A02 — Grade horária](../planejamento/etapa-05/textos/A02_GRADE_HORARIA.md) |
+| Créditos e acompanhamento curricular | [A07 — Créditos e acompanhamento curricular](../planejamento/etapa-05/textos/A07_CREDITOS_E_ACOMPANHAMENTO_CURRICULAR.md) |
 | Requerimentos acadêmicos | [A06 — Requerimentos acadêmicos](../planejamento/etapa-05/textos/A06_REQUERIMENTOS_ACADEMICOS.md) |
 | Serviço de Graduação e documentos | [S01 — Serviço de Graduação e documentos](../planejamento/etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) |
 | Serviço de Graduação | [S01 — Serviço de Graduação e documentos](../planejamento/etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) |

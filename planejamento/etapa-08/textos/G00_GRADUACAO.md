@@ -5,13 +5,14 @@ Conheça a graduação em Psicologia do Instituto de Psicologia da Universidade 
 ## Acesse os serviços mais utilizados
 
 - **[Portal de Serviços dos Alunos (GRADIP)](https://gradip-plataforma-beta.gradip-usp.workers.dev/)**
+- **[Grade horária visual](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/grade-aluno)**
+- **[Contagem de créditos](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/contagem-creditos)**
 - [Calendário acadêmico](../../etapa-05/textos/A01_CALENDARIO_ACADEMICO.md)
-- [Grade horária](../../etapa-05/textos/A02_GRADE_HORARIA.md)
 - [Serviço de Graduação e documentos](../../etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md)
 - [Editais e avisos](S05_EDITAIS_E_AVISOS.md)
 - [Comunicados e deliberações da CG](../../etapa-05/textos/S07_COMUNICADOS_E_DELIBERACOES_DA_CG.md)
 
-Para outros sistemas e orientações de acesso, consulte [Portal GRADIP e sistemas USP](../../etapa-05/textos/A08_PORTAL_GRADIP_E_SISTEMAS_USP.md).
+Para orientações sobre a [Grade horária](../../etapa-05/textos/A02_GRADE_HORARIA.md) e outros sistemas, consulte também [Portal GRADIP e sistemas USP](../../etapa-05/textos/A08_PORTAL_GRADIP_E_SISTEMAS_USP.md).
 
 ## Encontre o que você precisa
 
