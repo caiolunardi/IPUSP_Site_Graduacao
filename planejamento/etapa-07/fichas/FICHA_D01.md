@@ -32,7 +32,7 @@ A página atual de colação informa convocação dos aptos, organização da Di
 
 ## Pendências antes de aprovar
 
-Confirmar fluxo hoje vigente de conferência e solicitação por habilitação, procedimento e canal de GRADIP efetivamente publicado, regras de encerramento e colação, exigências documentais e verificação de ENADE, eventual participação por procuração, formato de assinatura, casos especiais, calendário e emissão/disponibilidade do certificado. Não anunciar fluxos automáticos nem links de formulário temporário. Validar com Assistência Acadêmica e Direção; manter apenas datas aprovadas no calendário ou aviso pertinente.
+Pedido único com todas as habilitações concluídas simultaneamente confirmado pelo responsável em 24/12/2026. Confirmar fluxo de conferência por habilitação e verificar essa possibilidade no GRADIP efetivamente publicado, regras de encerramento e colação, exigências documentais e verificação de ENADE, eventual participação por procuração, formato de assinatura, casos especiais, calendário e emissão/disponibilidade do certificado. Não anunciar fluxos automáticos nem links de formulário temporário. Validar com Assistência Acadêmica e Direção; manter apenas datas aprovadas no calendário ou aviso pertinente.
 
 ## Inserção e manutenção
 

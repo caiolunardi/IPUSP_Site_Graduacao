@@ -38,7 +38,7 @@
 | AUD-20 | Pendente | Tutoria Científico-Acadêmica dos ingressantes: confirmar vigência com CG; não confundir com PAP. I04 e O05 preservam espaço para a referência. |
 | AUD-21 | Pendente | C03/A06 remetem à CoC-Licenciatura quanto à ATPA, sem inventar horas. Confirmar manual, formulário e aplicabilidade por currículo ou arquivar. |
 | AUD-22 | Pendente | V02 refinada sem anunciar como ativas as iniciativas ainda não confirmadas. Curar a relação de P21 com as entidades e indicar destino ou motivo de arquivamento. |
-| AUD-23 | Condicionado | D01 afirma regularidade Enade, gratuidade e outra oportunidade conforme norma. Validar procuração, situações específicas e fluxo no GRADIP. |
+| AUD-23 | Condicionado | D01 afirma regularidade Enade, gratuidade e outra oportunidade conforme norma. Pedido único com as habilitações simultâneas confirmado pelo responsável; validar procuração, situações específicas e suporte desse fluxo no GRADIP. |
 | AUD-24 | Condicionado | S06 descreve composição institucional; CG valida membros e mandatos. S07 permanece minuta: retirar vínculos públicos se não houver comunicado autorizado na estreia. |
 | AUD-25 | Condicionado | S05 usa prazos/etapas datados, sem dizer “em andamento”; PUB detalhado. ENEM-USP: data 08/01 confirmada, horário de 12h ainda precisa de confirmação oficial. Na implantação arquivar vencidos e manter responsáveis/substitutos. |
 | AUD-26 | Corrigido | S02 incorpora normas de estudante especial, estágio, colação, segunda via e duração do trancamento. Conferir todos os links antes da entrega. |
@@ -46,7 +46,7 @@
 | AUD-28 | Condicionado | A02 esclarece grade de horário fixo e práticas variáveis. Mapa incorpora rota histórica 2016/2; decidir arquivo e verificar escopo da grade antes de publicar. |
 | AUD-29 | Fora do escopo editorial | Em 24/12/2026, definiu-se que a entrega apenas alimenta o tema institucional já estabelecido. Mantêm-se as orientações de acessibilidade do conteúdo; eventuais verificações técnicas do tema são de competência da Informática e não fazem parte deste pacote. A interface não foi homologada nesta revisão. |
 | AUD-30 | Corrigido documentalmente | O05 informa dedicação e público pertinentes à edição 2027/1 (Monitoria/PAP). Valores ficam nos editais; datas em S05. Revalidar ao encerrar edição. |
-| AUD-31 | Pendente | O04 referencia a página AEX; CCEx confirma se Janus é consulta e Júpiter é inscrição. Não generalizar orientação enquanto houver divergência. |
+| AUD-31 | Pendente | O04 referencia a página AEX; Responsável informou em 24/12/2026 que Janus é usado administrativamente pela CCEx e indicou Júpiter como hipótese para inscrição discente. CCEx confirma o fluxo e canal. Não generalizar orientação enquanto houver divergência. |
 | AUD-32 | Condicionado | O02 separa jornada local e regras gerais e simplifica a redação. Área de Estágios valida contato, documentos, assinaturas, prazos, AAC e versão definitiva. |
 | AUD-33 | Condicionado | S01 recupera bloco e andar das fontes de origem; confirmar endereço/prazos. V03 não lista isenções de 2014 como vigentes. Validar hipóteses e formulário BUSP. |
 | AUD-34 | Corrigido | Links com rótulo JúpiterWeb nas páginas afetadas levam ao sistema, não à página-guia A08. |
@@ -64,7 +64,7 @@
 | PEND-05 | Rota 47013-100 com título 47012-100 no Júpiter: solicitar correção pela área competente, não criar nova matriz por inferência. |
 | PEND-06 | Disponibilizar PPPs em versões públicas oficialmente autorizadas. Não anexar cópias de trabalho. |
 | PEND-07 | Transferência externa: não tratar edição antiga como processo aberto. |
-| PEND-08 | Segunda via de diploma: validar taxa e instrução antes do pagamento. |
+| PEND-08 | Segunda via de diploma: contato inicial por e-mail confirmado em 24/12/2026; validar taxa e instrução antes do pagamento. |
 | PEND-09 | Atendimento: conferir endereço, horários, prazos, equipe e contatos. |
 | PEND-10 | Acervo de egressos: tratar guarda e publicação autorizada sem reproduzir dados nominais. |
 | SUSP-01 | Não concluído: revisar em navegador o conteúdo efetivamente apresentado na grade, com dados autorizados. |

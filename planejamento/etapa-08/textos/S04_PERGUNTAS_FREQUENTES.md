@@ -38,7 +38,7 @@ Após trancamento total, peça a reativação por e-mail com pelo menos uma sema
 
 ### Como solicito aproveitamento de estudos, abertura de habilitação ou registro de atividades?
 
-Reúna os comprovantes e procure o requerimento correspondente no Portal GRADIP. A avaliação não é automática. Em [Requerimentos acadêmicos](../../etapa-05/textos/A06_REQUERIMENTOS_ACADEMICOS.md) estão as orientações por tipo de pedido.
+Para aproveitamento de estudos, encaminhe o pedido por e-mail ao Serviço de Graduação. Para AAC, cadastre o pedido no Júpiter. Para os demais requerimentos, siga o procedimento indicado para cada tipo de solicitação. A avaliação não é automática. Em [Requerimentos acadêmicos](../../etapa-05/textos/A06_REQUERIMENTOS_ACADEMICOS.md) estão as orientações por tipo de pedido.
 
 ### Onde solicito o Cartão USP ou BUSP?
 
@@ -57,11 +57,11 @@ O PUB, a monitoria e a iniciação científica são exemplos de bolsas de forma�
 
 ### Como faço a colação de grau?
 
-Conclua os requisitos da habilitação, confira sua regularidade acadêmica e solicite a colação de grau pelo GRADIP. Aguarde a confirmação do Serviço de Graduação. A cerimônia oficial é gratuita. Veja [Conclusão e colação de grau](../../etapa-07/textos/D01_CONCLUSAO_E_COLACAO_DE_GRAU.md).
+Conclua os requisitos da habilitação, confira sua regularidade acadêmica e solicite a colação de grau pelo GRADIP, em um único pedido mesmo que conclua várias habilitações simultaneamente. Aguarde a confirmação do Serviço de Graduação. A cerimônia oficial é gratuita. Veja [Conclusão e colação de grau](../../etapa-07/textos/D01_CONCLUSAO_E_COLACAO_DE_GRAU.md).
 
 ### Como consigo meu diploma ou uma segunda via?
 
-A primeira via é emitida após a colação, sem novo requerimento. O diploma digital pode ser acessado pelo Alumni USP quando disponibilizado. Para diplomas antigos e segunda via, veja [Diplomas](../../etapa-07/textos/D02_DIPLOMAS.md).
+A primeira via é emitida após a colação, sem novo requerimento. O diploma digital pode ser acessado pelo Alumni USP quando disponibilizado. Para solicitar segunda via, escreva ao Serviço de Graduação por e-mail. Para diplomas antigos e orientações detalhadas, veja [Diplomas](../../etapa-07/textos/D02_DIPLOMAS.md).
 
 ### Como peço histórico, declaração ou outro documento acadêmico?
 

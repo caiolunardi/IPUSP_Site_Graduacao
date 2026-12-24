@@ -10,7 +10,7 @@ As AEX integram a formação curricular conforme o projeto pedagógico aplicáve
 
 1. Consulte a [relação de atividades extensionistas do IPUSP](https://www.ip.usp.br/site/aex/) e identifique as que interessam à sua formação.
 2. Verifique a oferta, o período de inscrição, os critérios e a orientação do docente responsável. A existência de uma atividade cadastrada não garante vagas abertas.
-3. Faça a inscrição no período informado pela atividade. A página de AEX do Instituto indica os sistemas de consulta e inscrição; siga o canal indicado pela CCEx para a oferta.
+3. Faça a inscrição no período informado pela atividade. Siga as instruções de inscrição divulgadas pela CCEx para a oferta escolhida.
 4. Desenvolva as atividades previstas e confira a validação das horas no registro acadêmico.
 
 Para orientações sobre reconhecimento, consulte [Requerimentos acadêmicos](../../etapa-05/textos/A06_REQUERIMENTOS_ACADEMICOS.md).
