@@ -20,7 +20,15 @@ O código registrado no seu histórico é o que prevalece, pois pode haver adapt
 | 47012 | [Matriz 47012-0](https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=47&codcur=47012&codhab=0&tipo=V) | [Matriz 47012-100](https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=47&codcur=47012&codhab=100&tipo=V) | [Matriz 47012-200](https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=47&codcur=47012&codhab=200&tipo=V) |
 | 47011 | [Matriz 47011-0](https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=47&codcur=47011&codhab=0&tipo=V) | [Matriz 47011-100](https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=47&codcur=47011&codhab=100&tipo=V) | [Matriz 47011-300](https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=47&codcur=47011&codhab=300&tipo=V) |
 
-Os Projetos Político-Pedagógicos (PPPs) apresentam os fundamentos da formação, a organização dos currículos e os requisitos de cada habilitação. Para obter o projeto correspondente à sua matriz e esclarecer situações de transição curricular, consulte o Serviço de Graduação.
+## Projetos Político-Pedagógicos (PPPs)
+
+O projeto de cada currículo reúne os fundamentos da formação e a organização das três habilitações.
+
+- [PPP do currículo 47011 (PDF)](../../../documentos/ppp/PPP-47011.pdf).
+- [PPP do currículo 47012 (PDF)](../../../documentos/ppp/PPP-47012.pdf).
+- PPP do currículo 47013: no [JúpiterWeb, em Cursos de ingresso](https://uspdigital.usp.br/jupiterweb/jupCarreira.jsp?codmnu=8275), selecione Instituto de Psicologia, Psicologia (Psicólogo) e a aba Projeto pedagógico.
+
+Para conferir os requisitos de integralização, utilize a matriz curricular correspondente ao seu vínculo. Se houver dúvida ou divergência entre o projeto e a matriz, fale com o Serviço de Graduação.
 
 ## Tipos de disciplinas
 
@@ -39,9 +47,9 @@ Além das disciplinas, as matrizes podem exigir:
 - [Estágios curriculares](../../etapa-06/textos/O01_ESTAGIOS_CURRICULARES.md), com supervisão.
 - Atividades Acadêmicas Complementares (AAC): o currículo 47012 exige 60 horas na Formação de Psicólogo e no Bacharelado; os currículos 47011 e 47013 não exigem AAC. A Licenciatura também não.
 - Atividades Extensionistas Curriculares (AEX): horas de extensão previstas na matriz. O currículo 47011 não exige AEX.
-- Prática como Componente Curricular (PCC), conforme a matriz da Licenciatura.
+- Prática como Componente Curricular (PCC), conforme a matriz da Licenciatura. São atividades de reflexão e prática pedagógica integradas à formação docente, distintas do estágio supervisionado.
 
-Para orientações sobre Atividades Teórico-Práticas de Aprofundamento (ATPA) da Licenciatura, fale com a [CoC-Licenciatura](../../etapa-05/textos/S03_GESTAO_DO_CURSO_E_DEMAIS_COLEGIADOS.md).
+O PPP da Licenciatura do currículo 47011 também descreve as Atividades Teórico-Práticas de Aprofundamento (ATPA), com categorias e limites próprios. Para confirmar as exigências aplicáveis à sua matrícula, fale com a [CoC-Licenciatura](../../etapa-05/textos/S03_GESTAO_DO_CURSO_E_DEMAIS_COLEGIADOS.md).
 
 Não é possível aproveitar automaticamente uma mesma atividade em duas categorias. O procedimento de registro está em [Requerimentos acadêmicos](../../etapa-05/textos/A06_REQUERIMENTOS_ACADEMICOS.md).
 

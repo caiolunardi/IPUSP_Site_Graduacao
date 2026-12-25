@@ -160,3 +160,7 @@ Os demais textos foram confrontados com os pontos deste lote; orientações de A
 ## Compatibilização operacional complementar (24/12/2026)
 
 O responsável autorizou a distinção entre horário de balcão (14h–18h) e WhatsApp (horário comercial), o contato inicial por e-mail para cancelamento voluntário, encerramento de habilitação por e-mail e a inclusão/exclusão de disciplinas para intercambistas pelo GRADIP. Atualizados S01, V03, A05, A06, A08, O06 e FAQ. Mantidos os requisitos de homologação, a definição da janela de abertura de habilitações e o aceite final das páginas. Antes da publicação, verificar no portal o regime contínuo do trancamento total, a janela aprovada de abertura de habilitação, o formulário de intercambistas e a publicação da grade. Não houve alteração do sistema ou comprovação de produção nesta revisão.
+
+## Conferência complementar de 25/12/2026 — PPPs
+
+[Conferência dos PPPs](CONFERENCIA_PPPS.md) cruzou as versões fornecidas do Júpiter com as páginas propostas. C03, A06, O01, O03 e O04 receberam complementos qualitativos; versões 47011 e 47012 anexadas; consulta oficial para 47013 mantida no Júpiter, pois o original tem anexos incompletos e não foi possível transferir a cópia integral nesta rodada. Não se alteram as regras numéricas em disputa nem o portal; a validação curricular e aprovação integral do texto continuam pendentes.

@@ -4,7 +4,7 @@ Na extensão, você trabalha com pessoas e instituições de fora da Universidad
 
 ## Atividades Extensionistas Curriculares (AEX)
 
-As AEX são as atividades de extensão que valem como carga horária do curso. Veja as exigências e as horas na sua matriz, em [Estrutura curricular e disciplinas](../../etapa-04/textos/C03_ESTRUTURA_CURRICULAR_E_DISCIPLINAS.md).
+A extensão curricular pode ser cumprida em disciplinas que tenham carga horária de extensão e em atividades extensionistas reconhecidas no currículo. Veja as exigências e as horas na sua matriz, em [Estrutura curricular e disciplinas](../../etapa-04/textos/C03_ESTRUTURA_CURRICULAR_E_DISCIPLINAS.md).
 
 AEX e AAC (Atividades Acadêmicas Complementares) têm registros distintos.
 

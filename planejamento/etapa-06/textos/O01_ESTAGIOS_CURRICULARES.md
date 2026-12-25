@@ -1,6 +1,6 @@
 # Estágios curriculares
 
-Os estágios curriculares são obrigatórios, supervisionados e realizados dentro das disciplinas previstas na matriz de cada habilitação.
+As três habilitações exigem estágios curriculares supervisionados. As horas podem estar em disciplinas obrigatórias e optativas, conforme a matriz e os requisitos de cada habilitação.
 
 ## Como identificar os estágios da sua formação
 

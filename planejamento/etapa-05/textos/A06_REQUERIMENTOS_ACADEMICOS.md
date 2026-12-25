@@ -41,9 +41,9 @@ O que se estuda em cada uma está em [Formação e habilitações](../../etapa-0
 
 Veja primeiro em [Estrutura curricular e disciplinas](../../etapa-04/textos/C03_ESTRUTURA_CURRICULAR_E_DISCIPLINAS.md) quais destas atividades o seu currículo exige.
 
-- **Atividades Acadêmicas Complementares (AAC):** cadastre o pedido no JúpiterWeb, com os comprovantes.
+- **Atividades Acadêmicas Complementares (AAC):** cadastre o pedido no JúpiterWeb, com os comprovantes. O PPP do currículo 47012 reúne os tipos de atividade e os critérios de atribuição de horas; a aprovação depende da análise da comissão competente.
 - **Atividades Extensionistas Curriculares (AEX):** a inscrição é feita no JúpiterWeb, antes de a atividade começar. Veja o passo a passo em [Extensão universitária](../../etapa-06/textos/O04_EXTENSAO_UNIVERSITARIA.md).
-- **Atividades Teórico-Práticas de Aprofundamento (ATPA), da Licenciatura:** antes de juntar comprovantes, pergunte à [CoC-Licenciatura](S03_GESTAO_DO_CURSO_E_DEMAIS_COLEGIADOS.md) se elas valem para o seu currículo.
+- **Atividades Teórico-Práticas de Aprofundamento (ATPA), da Licenciatura:** o PPP do 47011 inclui atividades ligadas à educação e à formação docente, com comprovantes, limites por categoria e reflexão sobre a relação com a docência. Consulte a [CoC-Licenciatura](S03_GESTAO_DO_CURSO_E_DEMAIS_COLEGIADOS.md) para confirmar o procedimento e as exigências aplicáveis ao seu currículo.
 
 Para questões sobre a Prática como Componente Curricular (PCC), consulte a matriz da Licenciatura e a CoC-Licenciatura.
 

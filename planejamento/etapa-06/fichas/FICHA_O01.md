@@ -41,3 +41,5 @@ Usar o título como título nativo WordPress, subseções hierárquicas, listas 
 **Revisão editorial de 24/12/2026:** as alterações e condições de aceite estão na [matriz de tratamento da auditoria](../../../entrega/TRATAMENTO_AUDITORIA.md). A página continua sendo proposta, sujeita à validação institucional.
 
 **Revisão editorial AUD-02 (24/12/2026):** Link de estágios não obrigatórios aponta à página institucional atual, preservada até proposta da área. A página permanece em revisão; nenhuma liberação de produção ocorreu.
+
+**Conferência dos PPPs em 25/12/2026:** Explicitadas horas de estágio em disciplinas obrigatórias e optativas; valores por matriz seguem a fonte curricular e as pendências da CG. [Registro](../../../entrega/CONFERENCIA_PPPS.md).

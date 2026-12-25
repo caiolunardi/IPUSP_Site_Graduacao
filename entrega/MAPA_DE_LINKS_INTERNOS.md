@@ -391,3 +391,10 @@ Os três primeiros dependem da homologação funcional. A URL WordPress definiti
 | --- | --- |
 | Portal GRADIP e sistemas USP | [A08 — Portal GRADIP e sistemas USP](../planejamento/etapa-05/textos/A08_PORTAL_GRADIP_E_SISTEMAS_USP.md) |
 
+## Projetos pedagógicos em C03
+
+| Rótulo | Destino na revisão | Implantação |
+| --- | --- | --- |
+| PPP do currículo 47011 (PDF) | [PPP-47011.pdf](../documentos/ppp/PPP-47011.pdf) | Biblioteca de mídia do WordPress, URL oficial do PDF. |
+| PPP do currículo 47012 (PDF) | [PPP-47012.pdf](../documentos/ppp/PPP-47012.pdf) | Biblioteca de mídia do WordPress, URL oficial do PDF. |
+| JúpiterWeb, em Cursos de ingresso (PPP 47013) | [Cursos de ingresso](https://uspdigital.usp.br/jupiterweb/jupCarreira.jsp?codmnu=8275) | URL oficial; não usar o endereço temporário do visualizador. |
