@@ -46,3 +46,5 @@ Em 24/12/2026 o responsável apontou Janus como sistema administrativo da CCEx; 
 **Revisão editorial AUD-02 (24/12/2026):** Roteiro oficial do IPUSP, nove páginas, publicado em 2025, confirma inscrição/aceite pelo Júpiter. O catálogo menciona Janus para consulta e o PDF confirma fluxo discente no Júpiter. Revalidar instrução e requisitos com CCEx; não fixar total curricular. A página permanece em revisão; nenhuma liberação de produção ocorreu.
 
 **Conferência complementar de 24/12/2026:** Correção de pontuação e distinção de registros AAC/AEX; sem mudança de canal, requisitos, ou carga horária.
+
+**Conferência dos PPPs em 25/12/2026:** Explicitada possibilidade de integralizar extensão em disciplinas e atividades extensionistas reconhecidas, sem duplicar horas controvertidas. [Registro](../../../entrega/CONFERENCIA_PPPS.md).

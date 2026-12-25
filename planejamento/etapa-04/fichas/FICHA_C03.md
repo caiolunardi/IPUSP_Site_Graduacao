@@ -28,7 +28,7 @@
 
 ## Pendências de aprovação
 
-- Confirmar a versão definitiva dos PPPs e disponibilizar URLs oficiais dos documentos autorizados para publicação; não inserir as cópias de trabalho no repositório público.
+- PDFs provenientes do Júpiter recebidos em 25/12/2026; usar as versões oficiais identificadas no [registro](../../../documentos/ppp/README.md), nunca as cópias de trabalho. O original do 47013 aguarda versão corrigida/transferência, com acesso pelo Júpiter.
 - Reconciliar totais de estágio, créditos-trabalho, extensão e requisitos por habilitação que divergem entre versões dos PPPs e Júpiter. Confirmar regras de transição e tratamento de estudantes de matrizes ainda anteriores, quando aplicável. O texto não crava os números em disputa nem declara a matriz individual de um aluno.
 - Validar a tabela como instrumento de navegação. As informações específicas de AAC/AEX/ATPA/PCC devem usar C03 como referência; procedimentos em A06. O conteúdo de cálculo será tratado em A07 sem criar outra tabela curricular independente.
 
@@ -41,3 +41,5 @@ PPP 47013, item 7: extinção de AAC no 47013 e 60 h no 47012, Formação de Psi
 **Revisão editorial AUD-02 (24/12/2026):** Link 47013-100 retirado da tabela até correção/revalidação do título divergente no Júpiter; encaminhamento explícito ao Serviço de Graduação. CoC-Licenciatura tem link. Não recalcular regras por inferência. A página permanece em revisão; nenhuma liberação de produção ocorreu.
 
 **Conferência complementar de 24/12/2026:** AAC: 47011 não exige; 47012 Psicólogo/Bacharelado 60 h; Licenciatura sem AAC nas matrizes 47011/47012. AEX: as três matrizes 47011 mostram exigência zero. Fontes: [47011-0](https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=47&codcur=47011&codhab=0&tipo=V), [47011-100](https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=47&codcur=47011&codhab=100&tipo=V), [47011-300](https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=47&codcur=47011&codhab=300&tipo=V); [47012-0](https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=47&codcur=47012&codhab=0&tipo=V), [47012-100](https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=47&codcur=47012&codhab=100&tipo=V), [47012-200](https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=47&codcur=47012&codhab=200&tipo=V). A ausência de AAC no 47013 já consta da revisão do PPP; revalidar as três matrizes 47013 antes da implantação (URLs indisponíveis nesta nova consulta). O site espelha o Júpiter; dados internos da ferramenta GRADIP são tratados à parte. Mantida pendência de autorização dos PPPs e indicação da matriz 47013-100.
+
+**Conferência de 25/12/2026:** [comparação dos PPPs](../../../entrega/CONFERENCIA_PPPS.md). C03 inclui links às cópias oficiais 47011 e 47012 e orienta a consulta de 47013 no Júpiter. Os achados quantitativos permanecem para validação pela CG/CoC; não replicar as divergências na página.

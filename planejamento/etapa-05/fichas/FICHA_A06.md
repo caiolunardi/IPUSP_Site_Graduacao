@@ -52,3 +52,5 @@ Confirmação das janelas de abertura de habilitação por currículo na CG/CoC;
 **Revisão editorial AUD-02 (24/12/2026):** Canais confirmados na tabela e no texto; sem sugerir formulário inexistente. AEX instrução oficial Júpiter; não inferir que PCC não exige pedido. Elegibilidade e janelas Bach/Lic ainda aguardam confirmação por matriz; não prometer prazo de resposta. A página permanece em revisão; nenhuma liberação de produção ocorreu.
 
 **Complemento de 24/12/2026:** encerramento de habilitação por e-mail autorizado pelo responsável. A definição da janela de abertura de habilitação segue pendente; ajustar a configuração do portal ao calendário aprovado.
+
+**Conferência dos PPPs em 25/12/2026:** Acrescentados critérios qualitativos de AAC do PPP 47012 e ATPA do PPP 47011; confirmar procedimento e exigências com a CoC. [Registro](../../../entrega/CONFERENCIA_PPPS.md).

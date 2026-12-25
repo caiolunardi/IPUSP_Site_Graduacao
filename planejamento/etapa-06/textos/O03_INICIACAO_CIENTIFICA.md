@@ -22,7 +22,7 @@ Na iniciação científica (IC), o estudante desenvolve uma pesquisa sob orienta
 
 ## Trabalho de pesquisa no currículo
 
-Na Formação de Psicólogo do currículo 47013, Trabalho de Pesquisa I e II são disciplinas obrigatórias. Nos currículos 47011 e 47012, essas disciplinas são obrigatórias no Bacharelado e optativas eletivas na Formação de Psicólogo. A iniciação científica, por sua vez, é uma atividade opcional. Veja a [estrutura curricular](../../etapa-04/textos/C03_ESTRUTURA_CURRICULAR_E_DISCIPLINAS.md).
+Na Formação de Psicólogo do currículo 47013, Trabalho de Pesquisa em Psicologia I e II são disciplinas obrigatórias: nelas o estudante planeja e desenvolve o trabalho de conclusão de curso, respectivamente, conforme o projeto pedagógico. Nos currículos 47011 e 47012, essas disciplinas são obrigatórias no Bacharelado e optativas eletivas na Formação de Psicólogo. A iniciação científica, por sua vez, é uma atividade opcional. Veja a [estrutura curricular](../../etapa-04/textos/C03_ESTRUTURA_CURRICULAR_E_DISCIPLINAS.md).
 
 ## Pré-iniciação científica
 

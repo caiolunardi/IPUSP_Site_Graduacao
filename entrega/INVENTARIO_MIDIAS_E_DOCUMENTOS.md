@@ -89,7 +89,7 @@ O [inventário comparativo](../planejamento/INVENTARIO_COMPARATIVO.md) e o [regi
 
 ### Documentos a obter das áreas responsáveis
 
-- **C03 — PPPs:** inserir links dos PPPs oficialmente aprovados para as matrizes, incluindo identificação de versão e habilitação. Não publicar anexos de trabalho recebidos para estudo. As nove matrizes no Júpiter já estão vinculadas; divergências de título ou dados permanecem pendências acadêmicas.
+- **C03 — PPPs:** cópias de 47011 e 47012 fornecidas pelo Serviço de Graduação, extraídas do Júpiter em 25/12/2026, estão em [documentos/ppp](../documentos/ppp/README.md). Para 47013, orientar consulta pelo Júpiter até disponibilizar versão completa/corrigida. Não publicar versões de trabalho. Ver [conferência dos PPPs](CONFERENCIA_PPPS.md).
 - **O02 — modelos:** conferir com a Área de Estágios as seis versões abaixo identificadas na prévia; usar apenas a versão validada pela área. Não transportar o fluxo de 2021/2023 automaticamente.
 
 
