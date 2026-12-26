@@ -2,7 +2,7 @@
 
 Para deixar de cursar uma disciplina ou interromper o semestre, há três procedimentos. Se você apenas parar de ir às aulas, continuará matriculado e poderá ser reprovado por faltas.
 
-| | O que acontece | Quando pedir | Onde pedir |
+| Procedimento | O que acontece | Quando pedir | Onde pedir |
 | --- | --- | --- | --- |
 | **Exclusão de disciplina** | A disciplina sai da sua matrícula no semestre. | Período do Júpiter e, depois, período complementar do IPUSP. | Júpiter e, no período complementar, GRADIP. |
 | **Trancamento parcial** | Você interrompe uma ou mais disciplinas e continua nas outras. | Até a data máxima do [Calendário acadêmico](A01_CALENDARIO_ACADEMICO.md). | GRADIP |

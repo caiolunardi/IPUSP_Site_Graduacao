@@ -19,7 +19,7 @@ Quem pode concorrer em cada processo está em [Formas de ingresso](../../etapa-0
 | Programa | Prazo | Edital e inscrição |
 | --- | --- | --- |
 | Auxílio permanência (PAPFE) | As duas janelas constam do [edital PAPFE 2027 (PDF)](https://prip.usp.br/wp-content/uploads/sites/1632/2026/12/Edital-PAPFE-2027.pdf), item 10. | [PAPFE na PRIP](https://prip.usp.br/papfe/). A inscrição é feita pelo Júpiter. |
-| Monitoria do IPUSP, 1º semestre de 2027 | 5 a 20 de janeiro de 2027. | [Edital IP/CG/09/2026 (PDF)](https://www.ip.usp.br/site/wp-content/uploads/2026/11/Edital-Monitoria-IP-2027-1.pdf). O link do formulário sai com a lista de projetos. |
+| Monitoria do IPUSP, 1º semestre de 2027 | 5 a 20 de janeiro de 2027. | [Edital IP/CG/09/2026 (PDF)](https://www.ip.usp.br/site/wp-content/uploads/2026/11/Edital-Monitoria-IP-2027-1.pdf). O link do formulário será divulgado com a lista de projetos. |
 | Tutoria (PAP) | 18 de janeiro a 19 de fevereiro de 2027. | [PAP-Tutoria na PRG](https://prg.usp.br/programa-de-apoio-pedagogico-pap-tutoria-2/) |
 | Monitoria da PRG (PEEG) | Conforme o cronograma do edital. | [PEEG na PRG](https://prg.usp.br/alunos-2/programas-especiais-2/programa-de-estimulo-ao-ensino-de-graduacao-peeg/) |
 | Bolsas PUB 2026-2027 | 17 a 22 de fevereiro de 2027. Ingressantes: 1º a 16 de abril. | [PUB na PRIP](https://prip.usp.br/pub/) |
@@ -28,4 +28,4 @@ As diferenças entre os programas estão em [Monitoria e tutoria](../../etapa-06
 
 ## Datas do semestre
 
-Matrícula, exclusão, trancamento e recuperação estão no [Calendário acadêmico](../../etapa-05/textos/A01_CALENDARIO_ACADEMICO.md).
+As datas de matrícula, exclusão, trancamento e recuperação estão no [Calendário acadêmico](../../etapa-05/textos/A01_CALENDARIO_ACADEMICO.md).

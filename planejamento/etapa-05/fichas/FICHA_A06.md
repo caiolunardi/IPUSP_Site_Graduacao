@@ -25,7 +25,7 @@ Regimento Geral art.79: dispensa homologada pela CG após manifestação acadêm
 
 | Rótulo no texto | Destino |
 | --- | --- |
-| veja o roteiro de inscrição | O04 |
+| roteiro de inscrição em AEX | O04 |
 | Matrícula e retificação | A03 |
 | Exclusão e trancamentos | A04 |
 | Serviço de Graduação e documentos | S01 |

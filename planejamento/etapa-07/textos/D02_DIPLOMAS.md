@@ -27,7 +27,7 @@ O diploma virtual certificado, oferecido pela USP antes da adoção do documento
 
 ## Como confirmar a autenticidade
 
-- Para diplomas digitais, utilize o código ou QR Code apresentado no documento ou consulte o [serviço de autenticação de diplomas digitais da USP](https://portalservicos.usp.br/iddigital?codmnu=11255). O verificador do MEC confere a estrutura do XML; para confirmar a autenticidade do diploma, use o código ou QR Code do documento.
+- Para diplomas digitais, utilize o código ou QR Code apresentado no documento ou consulte o [serviço de autenticação de diplomas digitais da USP](https://portalservicos.usp.br/iddigital?codmnu=11255). O verificador do MEC confere a estrutura do XML.
 - Para diplomas tradicionais, consulte as [orientações de confirmação de autenticidade da Secretaria Geral](https://sites.usp.br/secretariageral/registro-de-diplomas/confirmacao-de-autenticidade-de-diploma/), ou acesse diretamente a [consulta pública de registro do diploma no NetunoWeb](https://uspdigital.usp.br/netunoweb/ntwPublicoRlConfirmaDiploma.jsp?codmnu=7071).
 
 Não envie documentos ou dados acadêmicos a serviços de verificação não oficiais.

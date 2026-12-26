@@ -22,7 +22,7 @@ Calendário PRG 2027 confirmado novamente na fonte oficial; conservar as duas ed
 
 | Rótulo no texto | Destino |
 | --- | --- |
-| como pedir | A05 |
+| como pedir a reativação | A05 |
 | Editais e avisos | S05 |
 | Exclusão e trancamentos | A04 |
 | Formas de ingresso | I01 |

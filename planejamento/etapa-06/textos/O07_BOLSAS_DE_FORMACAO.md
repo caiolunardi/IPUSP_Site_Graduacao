@@ -22,4 +22,4 @@ Os prazos das seleções divulgadas estão em [Editais e avisos](../../etapa-08/
 
 ## Apoio à permanência
 
-Auxílios destinados a condições socioeconômicas de permanência estudantil não se confundem com a participação em projetos acadêmicos. Consulte [Apoio à permanência e acessibilidade](V01_APOIO_A_PERMANENCIA_E_ACESSIBILIDADE.md).
+Os auxílios de permanência estudantil oferecem apoio socioeconômico e são diferentes das bolsas vinculadas a projetos acadêmicos. Consulte [Apoio à permanência e acessibilidade](V01_APOIO_A_PERMANENCIA_E_ACESSIBILIDADE.md).

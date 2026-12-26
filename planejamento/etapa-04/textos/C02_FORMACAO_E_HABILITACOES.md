@@ -20,7 +20,7 @@ A conclusão dessa formação confere o grau de Psicólogo. O exercício profiss
 
 O Bacharelado aprofunda a formação teórica e metodológica, com ênfase na investigação científica. É uma possibilidade para quem pretende seguir carreira acadêmica e fazer pós-graduação.
 
-O diploma exclusivamente de Bacharel em Psicologia não habilita ao exercício da profissão de psicólogo. A obtenção do título exige o cumprimento dos requisitos próprios dessa habilitação.
+O diploma de Bacharel em Psicologia, por si só, não habilita ao exercício da profissão de psicólogo. A obtenção do título exige o cumprimento dos requisitos próprios dessa habilitação.
 
 ## Licenciatura em Psicologia
 
@@ -30,4 +30,4 @@ A Licenciatura prepara para a docência, conforme a legislação educacional, e 
 
 ## Como abrir outra habilitação
 
-O pedido de abertura é feito conforme as orientações de [Requerimentos acadêmicos](../../etapa-05/textos/A06_REQUERIMENTOS_ACADEMICOS.md). Para comparar as disciplinas e exigências das três habilitações, veja [Estrutura curricular e disciplinas](C03_ESTRUTURA_CURRICULAR_E_DISCIPLINAS.md).
+Para solicitar a abertura de outra habilitação, siga as orientações de [Requerimentos acadêmicos](../../etapa-05/textos/A06_REQUERIMENTOS_ACADEMICOS.md). Para comparar as disciplinas e exigências das três habilitações, veja [Estrutura curricular e disciplinas](C03_ESTRUTURA_CURRICULAR_E_DISCIPLINAS.md).

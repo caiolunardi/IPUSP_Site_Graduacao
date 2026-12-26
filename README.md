@@ -53,3 +53,7 @@ As referências de trabalho e as observações que não constituem conteúdo par
 ## Próximo passo
 
 Revisar o lote de 35 páginas pelo índice e registrar aceite da versão editorial, comunicando as dependências de publicação. A entrega inicial à Informática está prevista para o começo de janeiro e a validação normativa com a CG para o fim do mês. Não confundir entrega em rascunho com autorização de produção. Manter a página existente de Estágios não obrigatórios no ar; S07 aguarda o primeiro comunicado autorizado. O pacote institucional terá somente o conteúdo aceito e o guia de implantação, sem o histórico deste repositório.
+
+## Revisão editorial independente — 26/12/2026
+
+O mandato IPUSP-SITE-REV-EDITORIAL-01 foi executado sobre a referência `b6e38fc2e8bbf7d1ccb4e91d31e5bc31a0f7d1ca`. Consulte o [relatório editorial](entrega/revisao-editorial-01/RELATORIO.md), a [cobertura das 37 páginas](entrega/revisao-editorial-01/MATRIZ_COBERTURA.md), as [pendências humanas](entrega/revisao-editorial-01/PENDENCIAS_HUMANAS.md) e as [verificações](entrega/revisao-editorial-01/VERIFICACOES.md). A revisão não modifica os estados de aprovação institucional nem libera O02/S07 ou publicação.

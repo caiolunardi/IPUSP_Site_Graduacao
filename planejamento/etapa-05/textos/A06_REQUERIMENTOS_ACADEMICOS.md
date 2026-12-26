@@ -8,7 +8,7 @@ Cada pedido tem um canal. Encontre o seu na tabela e veja abaixo o que preparar.
 | Abrir Bacharelado ou Licenciatura | [Portal GRADIP](https://gradip-plataforma-beta.gradip-usp.workers.dev/) |
 | Encerrar uma habilitação | E-mail [gradip@usp.br](mailto:gradip@usp.br) |
 | Registrar atividades complementares (AAC) | [JúpiterWeb](https://uspdigital.usp.br/jupiterweb/) |
-| Participar de extensão (AEX) | JúpiterWeb; [veja o roteiro de inscrição](../../etapa-06/textos/O04_EXTENSAO_UNIVERSITARIA.md) |
+| Participar de extensão (AEX) | JúpiterWeb; [roteiro de inscrição em AEX](../../etapa-06/textos/O04_EXTENSAO_UNIVERSITARIA.md) |
 | Incluir disciplinas ou retificar matrícula | [Matrícula e retificação](A03_MATRICULA_E_RETIFICACAO.md) |
 | Excluir disciplinas | [Exclusão e trancamentos](A04_EXCLUSAO_E_TRANCAMENTOS.md) |
 | Trancar | [Exclusão e trancamentos](A04_EXCLUSAO_E_TRANCAMENTOS.md) |
@@ -28,14 +28,14 @@ Escreva para [gradip@usp.br](mailto:gradip@usp.br) para receber instruções sob
 
 ## Abertura de habilitação
 
-Conforme as orientações curriculares do Júpiter, observe os seguintes momentos de abertura, de acordo com a matriz em que está matriculado:
+Para solicitar outra habilitação, observe os semestres indicados nas orientações curriculares do Júpiter, conforme a matriz em que está matriculado:
 
 - **Bacharelado:** a partir do 7º semestre.
 - **Licenciatura:** a partir do 2º semestre e, no máximo, até o fim do semestre em que você conclui a Formação de Psicólogo ou o Bacharelado.
 
 Preencha o formulário de abertura de habilitação no [Portal GRADIP](https://gradip-plataforma-beta.gradip-usp.workers.dev/). O formulário fica disponível no período divulgado pelo Serviço de Graduação. Observe as condições do seu currículo.
 
-O que se estuda em cada uma está em [Formação e habilitações](../../etapa-04/textos/C02_FORMACAO_E_HABILITACOES.md).
+Para conhecer cada habilitação, veja [Formação e habilitações](../../etapa-04/textos/C02_FORMACAO_E_HABILITACOES.md).
 
 ## Registro de atividades
 

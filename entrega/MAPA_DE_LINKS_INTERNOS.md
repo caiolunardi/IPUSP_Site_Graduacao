@@ -55,7 +55,7 @@ Os três primeiros dependem da homologação funcional. A URL WordPress definiti
 
 | Rótulo no texto | Destino editorial |
 | --- | --- |
-| como pedir | [A05 — Cancelamento, reativação e retorno](../planejamento/etapa-05/textos/A05_CANCELAMENTO_REATIVACAO_E_RETORNO.md) |
+| como pedir a reativação | [A05 — Cancelamento, reativação e retorno](../planejamento/etapa-05/textos/A05_CANCELAMENTO_REATIVACAO_E_RETORNO.md) |
 | Editais e avisos | [S05 — Editais e avisos](../planejamento/etapa-08/textos/S05_EDITAIS_E_AVISOS.md) |
 | Exclusão e trancamentos | [A04 — Exclusão e trancamentos](../planejamento/etapa-05/textos/A04_EXCLUSAO_E_TRANCAMENTOS.md) |
 | Formas de ingresso | [I01 — Formas de ingresso](../planejamento/etapa-04/textos/I01_FORMAS_DE_INGRESSO.md) |
@@ -105,7 +105,7 @@ Os três primeiros dependem da homologação funcional. A URL WordPress definiti
 
 | Rótulo no texto | Destino editorial |
 | --- | --- |
-| veja o roteiro de inscrição | [O04 — Extensão universitária](../planejamento/etapa-06/textos/O04_EXTENSAO_UNIVERSITARIA.md) |
+| roteiro de inscrição em AEX | [O04 — Extensão universitária](../planejamento/etapa-06/textos/O04_EXTENSAO_UNIVERSITARIA.md) |
 | Matrícula e retificação | [A03 — Matrícula e retificação](../planejamento/etapa-05/textos/A03_MATRICULA_E_RETIFICACAO.md) |
 | Exclusão e trancamentos | [A04 — Exclusão e trancamentos](../planejamento/etapa-05/textos/A04_EXCLUSAO_E_TRANCAMENTOS.md) |
 | Serviço de Graduação e documentos | [S01 — Serviço de Graduação e documentos](../planejamento/etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) |
@@ -134,8 +134,8 @@ Os três primeiros dependem da homologação funcional. A URL WordPress definiti
 | Requerimentos acadêmicos | [A06 — Requerimentos acadêmicos](../planejamento/etapa-05/textos/A06_REQUERIMENTOS_ACADEMICOS.md) |
 | Conclusão e colação de grau | [D01 — Conclusão e colação de grau](../planejamento/etapa-07/textos/D01_CONCLUSAO_E_COLACAO_DE_GRAU.md) |
 | Cartão USP e BUSP | [V03 — Cartão USP e BUSP](../planejamento/etapa-06/textos/V03_CARTAO_USP_E_BUSP.md) |
-| como usar | [A02 — Grade horária](../planejamento/etapa-05/textos/A02_GRADE_HORARIA.md) |
-| como usar | [A07 — Créditos e acompanhamento curricular](../planejamento/etapa-05/textos/A07_CREDITOS_E_ACOMPANHAMENTO_CURRICULAR.md) |
+| como consultar a grade | [A02 — Grade horária](../planejamento/etapa-05/textos/A02_GRADE_HORARIA.md) |
+| como fazer a contagem | [A07 — Créditos e acompanhamento curricular](../planejamento/etapa-05/textos/A07_CREDITOS_E_ACOMPANHAMENTO_CURRICULAR.md) |
 
 ### C01 — [Apresentação](../planejamento/etapa-04/textos/C01_APRESENTACAO.md)
 
