@@ -17,6 +17,7 @@ Relação datada, não declaração de que toda inscrição está aberta. FUVEST
 
 - [Vestibular FUVEST 2027](https://www.fuvest.br/vestibular-da-usp/)
 - [ENEM-USP 2027](https://www.fuvest.br/enem-usp/)
+- [Competições do Conhecimento 2027 (Edital PRG/DIVACAD nº 1/2026, PDF)](https://www.fuvest.br/wp-content/uploads/olimpiadas2027-resolucao.pdf) — publicado em 16/12/2026; itens 2.1–2.2 e anexo III: inscrição das 8h de 04/01 às 12h de 15/01/2027; taxa de R$ 50,00 com pagamento até 18/01, ressalvadas as isenções do item 2.3. Conferido em 26/12/2026; atualizar na publicação.
 - [FUVEST — transferência IPUSP](https://www.fuvest.br/transferencia-ipusp/)
 - [Edital de transferência (PDF)](https://www.fuvest.br/wp-content/uploads/transf2027-ipusp-edital.pdf)
 - [Monitoria IPUSP — página de origem](https://www.ip.usp.br/site/apoio_aluno_gradip/auxilios-e-bolsas/)
