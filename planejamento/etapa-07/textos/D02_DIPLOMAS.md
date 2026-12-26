@@ -36,7 +36,7 @@ Não envie documentos ou dados acadêmicos a serviços de verificação não ofi
 
 Se o problema é apenas o acesso ao arquivo, tente primeiro recuperá-lo no Alumni. A segunda via pode ser solicitada em situações de perda, dano, destruição ou alteração de dados do documento original.
 
-Consulte a [Resolução USP nº 8766/2025](https://leginf.usp.br/resolucoes/resolucao-no-8766-de-19-de-marco-de-2025-2/) e as [orientações atualizadas para segunda via da Secretaria Geral](https://sites.usp.br/secretariageral/registro-de-diplomas/2%C2%AA-via-de-diploma/). Solicite orientações ao Serviço de Graduação pelo e-mail [gradip@usp.br](mailto:gradip@usp.br) antes de realizar qualquer pagamento. A equipe informará a documentação, o encaminhamento do requerimento e a taxa aplicável ao seu caso.
+Consulte a [Resolução USP nº 8766/2025](https://leginf.usp.br/resolucoes/resolucao-no-8766-de-19-de-marco-de-2025-2/) e as [orientações atualizadas para segunda via da Secretaria Geral](https://sites.usp.br/secretariageral/registro-de-diplomas/2%C2%AA-via-de-diploma/). Antes de realizar qualquer pagamento, registre uma solicitação diversa no [Portal GRADIP](https://gradip-plataforma-beta.gradip-usp.workers.dev/) para receber orientações do Serviço de Graduação. A equipe informará a documentação, o encaminhamento do requerimento e a taxa aplicável ao seu caso.
 
 ## Diploma expedido no exterior
 
