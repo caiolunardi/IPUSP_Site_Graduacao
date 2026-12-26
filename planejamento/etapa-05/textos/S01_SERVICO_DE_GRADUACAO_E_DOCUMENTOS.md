@@ -17,7 +17,7 @@ O atendimento pelo WhatsApp é feito por mensagens, não por chamadas. Não envi
 
 ## Solicitações diversas
 
-Para pedir documentos ou tratar de assuntos que não tenham formulário próprio, acesse o [Portal GRADIP](https://gradip-plataforma-beta.gradip-usp.workers.dev/) e utilize a opção de solicitações diversas. Se não conseguir registrar o pedido pelo portal, escreva ao e-mail institucional indicado abaixo.
+Para pedir documentos ou tratar de assuntos que não tenham canal específico, acesse o [Portal GRADIP](https://gradip-plataforma-beta.gradip-usp.workers.dev/) e utilize a opção de solicitações diversas. Se não conseguir registrar o pedido pelo portal, escreva ao e-mail institucional indicado abaixo.
 
 ## Outros canais de atendimento
 
