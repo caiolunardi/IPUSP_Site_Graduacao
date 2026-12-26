@@ -31,6 +31,6 @@ A cerimônia oficial é gratuita, conforme a [Portaria GR 8737/2025](https://leg
 
 ## Certificado e diploma
 
-O **certificado de conclusão** comprova que você já colou grau e pode ser usado enquanto o diploma não fica pronto. Para receber ou solicitar o certificado, escreva para [gradip@usp.br](mailto:gradip@usp.br).
+O **certificado de conclusão** comprova que você já colou grau e pode ser usado enquanto o diploma não fica pronto. Se precisar solicitar o certificado, registre o pedido no [Portal GRADIP](https://gradip-plataforma-beta.gradip-usp.workers.dev/), na opção de solicitações diversas.
 
 A primeira via do **diploma** é emitida em formato digital sem novo pedido. Veja prazo e acesso em [Diplomas](D02_DIPLOMAS.md).
