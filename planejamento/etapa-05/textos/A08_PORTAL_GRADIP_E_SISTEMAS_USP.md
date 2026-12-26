@@ -6,7 +6,7 @@ O GRADIP recebe os pedidos feitos ao Serviço de Graduação do IPUSP. A matríc
 
 **[Abrir o GRADIP](https://gradip-plataforma-beta.gradip-usp.workers.dev/)**
 
-Para fazer um pedido, entre com o seu **e-mail USP**, pelo botão do Google. Se o portal não reconhecer o seu cadastro, fale com o [Serviço de Graduação](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).
+Os formulários destinados aos estudantes de graduação exigem identificação com o **e-mail USP**, pelo botão do Google. Para documentos e outros assuntos sem canal específico, utilize a opção de solicitações diversas e siga as instruções de identificação. Se o serviço não estiver disponível para o seu perfil ou você tiver dificuldade de acesso, fale com o [Serviço de Graduação](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).
 
 | Pedido | Orientações |
 | --- | --- |
@@ -16,8 +16,9 @@ Para fazer um pedido, entre com o seu **e-mail USP**, pelo botão do Google. Se 
 | Abertura de Bacharelado ou Licenciatura | [Requerimentos acadêmicos](A06_REQUERIMENTOS_ACADEMICOS.md) |
 | Colação de grau | [Conclusão e colação de grau](../../etapa-07/textos/D01_CONCLUSAO_E_COLACAO_DE_GRAU.md) |
 | Segunda via do BUSP por perda, roubo ou furto | [Cartão USP e BUSP](../../etapa-06/textos/V03_CARTAO_USP_E_BUSP.md) |
+| Solicitações diversas | [Serviço de Graduação e documentos](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) |
 
-Depois de enviar, acompanhe em "Meus pedidos", no próprio portal. Se você tem um protocolo anterior ao novo portal, entre em contato com o Serviço de Graduação para consultar o pedido.
+Depois de enviar, guarde o protocolo. Os pedidos feitos pelos formulários de graduação aparecem em "Meus pedidos", no próprio portal. Para solicitações diversas, siga as orientações de acompanhamento apresentadas no serviço. Se você tem um protocolo anterior ao novo portal, entre em contato com o Serviço de Graduação para consultar o pedido.
 
 Ferramentas de consulta:
 

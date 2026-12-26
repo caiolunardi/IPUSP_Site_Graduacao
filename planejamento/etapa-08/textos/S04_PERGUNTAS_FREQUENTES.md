@@ -34,11 +34,11 @@ O trancamento parcial permite deixar algumas disciplinas mantendo outras na matr
 
 ### Como volto ao curso depois de trancar ou cancelar a matrícula?
 
-Após trancamento total, peça a reativação por e-mail com pelo menos uma semana de antecedência da primeira interação de matrícula do semestre de retorno. As primeiras interações estão no [Calendário acadêmico](../../etapa-05/textos/A01_CALENDARIO_ACADEMICO.md). Já o cancelamento encerra o vínculo: o retorno depende das hipóteses previstas no Regimento Geral e da decisão da CG. Veja [Cancelamento, reativação e retorno](../../etapa-05/textos/A05_CANCELAMENTO_REATIVACAO_E_RETORNO.md).
+Após trancamento total, peça a reativação pelo GRADIP, na opção de solicitações diversas, com pelo menos uma semana de antecedência da primeira interação de matrícula do semestre de retorno. As primeiras interações estão no [Calendário acadêmico](../../etapa-05/textos/A01_CALENDARIO_ACADEMICO.md). Já o cancelamento encerra o vínculo: o retorno depende das hipóteses previstas no Regimento Geral e da decisão da CG. Veja [Cancelamento, reativação e retorno](../../etapa-05/textos/A05_CANCELAMENTO_REATIVACAO_E_RETORNO.md).
 
 ### Como solicito aproveitamento de estudos, abertura ou encerramento de habilitação e registro de atividades?
 
-Para aproveitamento de estudos, encaminhe o pedido por e-mail ao Serviço de Graduação. Para registrar Atividades Acadêmicas Complementares (AAC), cadastre o pedido no Júpiter. A abertura de Bacharelado ou Licenciatura é pedida pelo formulário do GRADIP; o encerramento de habilitação, por e-mail ao Serviço de Graduação. A inscrição em Atividades Extensionistas Curriculares (AEX) é feita pelo Júpiter. A avaliação dos pedidos não é automática. Em [Requerimentos acadêmicos](../../etapa-05/textos/A06_REQUERIMENTOS_ACADEMICOS.md) estão as orientações por tipo de pedido.
+Para aproveitamento de estudos, encaminhe o pedido por e-mail ao Serviço de Graduação. Para registrar Atividades Acadêmicas Complementares (AAC), cadastre o pedido no Júpiter. A abertura de Bacharelado ou Licenciatura é pedida pelo formulário do GRADIP; o encerramento de habilitação, pela opção de solicitações diversas no mesmo portal. A inscrição em Atividades Extensionistas Curriculares (AEX) é feita pelo Júpiter. A avaliação dos pedidos não é automática. Em [Requerimentos acadêmicos](../../etapa-05/textos/A06_REQUERIMENTOS_ACADEMICOS.md) estão as orientações por tipo de pedido.
 
 ### Onde solicito o Cartão USP ou BUSP?
 
@@ -61,11 +61,11 @@ Conclua os requisitos da habilitação, confira sua regularidade acadêmica e so
 
 ### Como consigo meu diploma ou uma segunda via?
 
-A primeira via é emitida após a colação, sem novo requerimento. O diploma digital pode ser acessado pelo Alumni USP quando disponibilizado. Para solicitar segunda via, escreva ao Serviço de Graduação por e-mail. Para diplomas antigos e orientações detalhadas, veja [Diplomas](../../etapa-07/textos/D02_DIPLOMAS.md).
+A primeira via é emitida após a colação, sem novo requerimento. O diploma digital pode ser acessado pelo Alumni USP quando disponibilizado. Para solicitar segunda via, registre uma solicitação diversa no GRADIP. Para diplomas antigos e orientações detalhadas, veja [Diplomas](../../etapa-07/textos/D02_DIPLOMAS.md).
 
 ### Como peço histórico, declaração ou outro documento acadêmico?
 
-Verifique primeiro os documentos disponíveis no Júpiter. Se o documento não estiver lá, solicite por e-mail ao Serviço de Graduação. Veja o endereço e os prazos em [Serviço de Graduação e documentos](../../etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).
+Verifique primeiro os documentos disponíveis no Júpiter. Se o documento não estiver lá, utilize a opção de solicitações diversas no GRADIP. Veja o acesso e os prazos em [Serviço de Graduação e documentos](../../etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).
 
 ## Outras dúvidas
 

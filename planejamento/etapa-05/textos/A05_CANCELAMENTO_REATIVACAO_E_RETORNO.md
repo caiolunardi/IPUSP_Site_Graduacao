@@ -4,7 +4,7 @@ Após um trancamento total, é preciso pedir a **reativação** da matrícula. S
 
 ## Quero voltar depois de um trancamento total
 
-Escreva para [gradip@usp.br](mailto:gradip@usp.br) até uma semana antes da primeira interação de matrícula do semestre em que pretende voltar. As datas estão no [Calendário acadêmico](A01_CALENDARIO_ACADEMICO.md).
+Registre a solicitação de reativação no [Portal GRADIP](https://gradip-plataforma-beta.gradip-usp.workers.dev/), na opção de solicitações diversas, até uma semana antes da primeira interação de matrícula do semestre em que pretende voltar. As datas estão no [Calendário acadêmico](A01_CALENDARIO_ACADEMICO.md). Se não conseguir registrar o pedido, fale com o Serviço de Graduação antes do término do prazo.
 
 O Serviço de Graduação confere por quanto tempo a matrícula ficou trancada e se o seu currículo precisa de adaptação.
 
@@ -14,7 +14,7 @@ Para o primeiro semestre de 2027, esse prazo já passou. Se você precisa voltar
 
 O cancelamento encerra seu vínculo com a USP e não dá direito automático de voltar. Se a ideia é parar por um tempo, veja antes o trancamento total em [Exclusão e trancamentos](A04_EXCLUSAO_E_TRANCAMENTOS.md).
 
-Se decidiu cancelar, escreva para [gradip@usp.br](mailto:gradip@usp.br) com seu nome completo e número USP. O Serviço de Graduação orientará a formalização do pedido. O envio do e-mail não cancela a matrícula automaticamente.
+Se decidiu cancelar, registre uma solicitação diversa no [Portal GRADIP](https://gradip-plataforma-beta.gradip-usp.workers.dev/), com seu nome completo e número USP. O Serviço de Graduação orientará a formalização do pedido. O registro da solicitação não cancela a matrícula automaticamente.
 
 ## Quando a USP cancela a matrícula
 

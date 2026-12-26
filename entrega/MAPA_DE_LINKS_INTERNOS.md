@@ -6,7 +6,7 @@ Mapa da versão editorial candidata após AUD-02. Os textos permanecem arquivos 
 
 | Serviço | Endereço | Páginas do lote ativo |
 | --- | --- | --- |
-| Portal GRADIP | [Acessar](https://gradip-plataforma-beta.gradip-usp.workers.dev/) | A04, A06, A08, O06, V03, D01, G00 |
+| Portal GRADIP | [Acessar](https://gradip-plataforma-beta.gradip-usp.workers.dev/) | A04, A05, A06, A08, O06, V03, D01, D02, S01, G00 |
 | Grade horária visual | [Acessar](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/grade-aluno) | A02, A08, G00 |
 | Contagem de créditos | [Acessar](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/contagem-creditos) | A07, A08, G00 |
 | WhatsApp | [Acessar](https://wa.me/551130914177) | S01, G00 |
@@ -134,6 +134,7 @@ Os três primeiros dependem da homologação funcional. A URL WordPress definiti
 | Requerimentos acadêmicos | [A06 — Requerimentos acadêmicos](../planejamento/etapa-05/textos/A06_REQUERIMENTOS_ACADEMICOS.md) |
 | Conclusão e colação de grau | [D01 — Conclusão e colação de grau](../planejamento/etapa-07/textos/D01_CONCLUSAO_E_COLACAO_DE_GRAU.md) |
 | Cartão USP e BUSP | [V03 — Cartão USP e BUSP](../planejamento/etapa-06/textos/V03_CARTAO_USP_E_BUSP.md) |
+| Serviço de Graduação e documentos | [S01 — Serviço de Graduação e documentos](../planejamento/etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) |
 | como consultar a grade | [A02 — Grade horária](../planejamento/etapa-05/textos/A02_GRADE_HORARIA.md) |
 | como fazer a contagem | [A07 — Créditos e acompanhamento curricular](../planejamento/etapa-05/textos/A07_CREDITOS_E_ACOMPANHAMENTO_CURRICULAR.md) |
 

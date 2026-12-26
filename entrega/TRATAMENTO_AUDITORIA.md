@@ -164,3 +164,7 @@ O responsável autorizou a distinção entre horário de balcão (14h–18h) e W
 ## Conferência complementar de 25/12/2026 — PPPs
 
 [Conferência dos PPPs](CONFERENCIA_PPPS.md) cruzou as versões fornecidas do Júpiter com as páginas propostas. C03, A06, O01, O03 e O04 receberam complementos qualitativos; versões 47011 e 47012 anexadas; consulta oficial para 47013 mantida no Júpiter, pois o original tem anexos incompletos e não foi possível transferir a cópia integral nesta rodada. Não se alteram as regras numéricas em disputa nem o portal; a validação curricular e aprovação integral do texto continuam pendentes.
+
+## Complemento de 26/12/2026 — solicitações diversas
+
+O responsável aprovou a substituição planejada da entrada por e-mail para solicitações diversas e documentos pelo Portal GRADIP. O lote altera a redação de sete páginas, mantém os requisitos e prazos já definidos, e registra o canal alternativo. Aproveitamento de estudos fica expressamente fora da migração: permanece por e-mail até estudo da tramitação departamental e dos pareceres. A aprovação é da direção editorial, não da funcionalidade. As condições de AUD-04, AUD-11, AUD-12, NOV-07 e NOV-14 relativas à produção continuam abertas. Ver os critérios de transição em [Pendências de validação](PENDENCIAS_DE_VALIDACAO.md). Não houve implementação nem homologação do sistema de chamados nesta rodada.

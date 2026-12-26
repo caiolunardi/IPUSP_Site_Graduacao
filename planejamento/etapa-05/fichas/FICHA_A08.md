@@ -37,6 +37,7 @@ Em 24/12/2026, os endereços específicos foram indicados pelo Serviço de Gradu
 | Requerimentos acadêmicos | A06 |
 | Conclusão e colação de grau | D01 |
 | Cartão USP e BUSP | V03 |
+| Serviço de Graduação e documentos | S01 |
 | como consultar a grade | A02 |
 | como fazer a contagem | A07 |
 
@@ -57,3 +58,5 @@ Caio confirmou que a estreia do novo site deve ocorrer com o novo Portal GRADIP 
 **Revisão editorial AUD-02 (24/12/2026):** Orientação de acesso com e-mail USP via Google e acompanhamento em Meus pedidos, conforme código analisado na AUD-02; confirmar em produção, incluindo ingressantes, antes de publicar. Tabela deve conter somente serviços efetivamente disponíveis conforme janelas. A página permanece em revisão; nenhuma liberação de produção ocorreu.
 
 **Complemento de 24/12/2026:** inclusão e exclusão de disciplinas para intercambistas consta na relação de pedidos autorizada pelo responsável; validar o formulário, perfil, acesso e janela na versão publicada antes de divulgar.
+
+**Complemento de 26/12/2026 — transição de atendimento:** o responsável definiu o Portal GRADIP como destino das solicitações diversas, inclusive pedidos de documentos sem canal específico. A redação desta página antecipa a implantação do módulo de chamados; o endereço usado é a página de entrada já indicada pelo responsável, não uma rota específica verificada. As orientações anteriores por e-mail registram o canal vigente antes da transição. A substituição fica condicionada à homologação do serviço e do público correspondente; preservar o e-mail institucional como alternativa de atendimento quando o portal não puder receber o pedido. Não alterar regras, documentos, prazos ou decisões acadêmicas. Conferir autenticação e acesso de egressos e pessoas sem vínculo ativo antes de anunciar o novo canal a esses públicos; validar protocolo, retorno e entrega de documentos quando aplicável.

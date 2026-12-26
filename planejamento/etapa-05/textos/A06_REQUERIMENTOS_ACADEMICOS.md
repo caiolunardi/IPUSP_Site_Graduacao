@@ -6,7 +6,7 @@ Cada pedido tem um canal. Encontre o seu na tabela e veja abaixo o que preparar.
 | --- | --- |
 | Aproveitar disciplinas já cursadas | E-mail [gradip@usp.br](mailto:gradip@usp.br) |
 | Abrir Bacharelado ou Licenciatura | [Portal GRADIP](https://gradip-plataforma-beta.gradip-usp.workers.dev/) |
-| Encerrar uma habilitação | E-mail [gradip@usp.br](mailto:gradip@usp.br) |
+| Encerrar uma habilitação | [Portal GRADIP](https://gradip-plataforma-beta.gradip-usp.workers.dev/) — solicitações diversas |
 | Registrar atividades complementares (AAC) | [JúpiterWeb](https://uspdigital.usp.br/jupiterweb/) |
 | Participar de extensão (AEX) | JúpiterWeb; [roteiro de inscrição em AEX](../../etapa-06/textos/O04_EXTENSAO_UNIVERSITARIA.md) |
 | Incluir disciplinas ou retificar matrícula | [Matrícula e retificação](A03_MATRICULA_E_RETIFICACAO.md) |
@@ -49,4 +49,4 @@ Para questões sobre a Prática como Componente Curricular (PCC), consulte a mat
 
 ## Acompanhe a resposta
 
-Guarde o protocolo ou o e-mail enviado. Os pedidos feitos no GRADIP aparecem em "Meus pedidos". Se o seu caso não está nesta página, fale com o [Serviço de Graduação](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).
+Guarde o protocolo e acompanhe o pedido no GRADIP. Se o seu caso não tem canal específico, use a opção de solicitações diversas. Em caso de dificuldade de acesso, fale com o [Serviço de Graduação](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).
