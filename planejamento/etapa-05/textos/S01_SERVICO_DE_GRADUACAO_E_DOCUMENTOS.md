@@ -21,6 +21,23 @@ O atendimento pelo WhatsApp é feito por mensagens, não por chamadas. Não envi
 - Telefone: (11) 3091-4177.
 - Atendimento presencial: Av. Prof. Mello Moraes, 1721, Bloco G, 1º andar, sala 14, Cidade Universitária, São Paulo – SP, CEP 05508-030. De segunda a sexta-feira, das 14h às 18h, exceto feriados e recessos da USP.
 
+## Equipe do Serviço de Graduação
+
+- Caio Lunardi
+- Claudio Watanabe
+- Vinicius Baruel Santiago
+
+Para falar com a equipe, utilize os canais do Serviço de Graduação indicados acima.
+
+### Estágios não obrigatórios
+
+Rosiani Pereira da Silva integra a equipe do Serviço de Graduação e atende às demandas de estágios não obrigatórios.
+
+- Telefone: (11) 2648-1168.
+- E-mail: [estagiosip@usp.br](mailto:estagiosip@usp.br)
+
+Para orientações sobre a formalização, veja [Estágios não obrigatórios](https://www.ip.usp.br/site/apoio_aluno_gradip/estagios/).
+
 ## Documentos acadêmicos
 
 Antes de fazer um pedido, confira se o documento de que precisa está disponível no [JúpiterWeb](https://uspdigital.usp.br/jupiterweb/). Caso não esteja, solicite a emissão pelo e-mail [gradip@usp.br](mailto:gradip@usp.br). Informe o documento de que precisa, a finalidade e os dados necessários à identificação acadêmica.
@@ -39,7 +56,3 @@ Os prazos abaixo são contados em dias úteis a partir do primeiro dia útil pos
 Para orientações sobre o certificado de conclusão após a colação, escreva ao e-mail do Serviço de Graduação. Veja [Conclusão e colação de grau](../../etapa-07/textos/D01_CONCLUSAO_E_COLACAO_DE_GRAU.md).
 
 Outros serviços: [Diplomas](../../etapa-07/textos/D02_DIPLOMAS.md) e [Matrícula e retificação](A03_MATRICULA_E_RETIFICACAO.md).
-
-## Estágios não obrigatórios
-
-Para contato com a Área de Estágios e orientações sobre formalização, veja [Estágios não obrigatórios](https://www.ip.usp.br/site/apoio_aluno_gradip/estagios/).
