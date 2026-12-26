@@ -6,7 +6,7 @@ O GRADIP recebe os pedidos feitos ao Serviço de Graduação do IPUSP. A matríc
 
 **[Abrir o GRADIP](https://gradip-plataforma-beta.gradip-usp.workers.dev/)**
 
-Os formulários destinados aos estudantes de graduação exigem identificação com o **e-mail USP**, pelo botão do Google. Para documentos e outros assuntos sem formulário próprio, utilize a opção de solicitações diversas e siga as instruções de identificação. Se o serviço não estiver disponível para o seu perfil ou você tiver dificuldade de acesso, fale com o [Serviço de Graduação](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).
+Os formulários destinados aos estudantes de graduação exigem identificação com o **e-mail USP**, pelo botão do Google. Para documentos e outros assuntos sem canal específico, utilize a opção de solicitações diversas e siga as instruções de identificação. Se o serviço não estiver disponível para o seu perfil ou você tiver dificuldade de acesso, fale com o [Serviço de Graduação](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).
 
 | Pedido | Orientações |
 | --- | --- |
