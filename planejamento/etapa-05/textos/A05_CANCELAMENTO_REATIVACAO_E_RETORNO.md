@@ -1,6 +1,6 @@
 # Cancelamento, reativação e retorno
 
-O caminho depende da sua situação. Quem trancou a matrícula pede **reativação**. Quem teve a matrícula cancelada pela USP pode, em alguns casos, pedir **retorno**.
+Após um trancamento total, é preciso pedir a **reativação** da matrícula. Se a USP cancelou sua matrícula, o **retorno** só é possível em alguns casos.
 
 ## Quero voltar depois de um trancamento total
 

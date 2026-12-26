@@ -38,7 +38,7 @@ Após trancamento total, peça a reativação por e-mail com pelo menos uma sema
 
 ### Como solicito aproveitamento de estudos, abertura ou encerramento de habilitação e registro de atividades?
 
-Para aproveitamento de estudos, encaminhe o pedido por e-mail ao Serviço de Graduação. Para AAC, cadastre o pedido no Júpiter. A abertura de Bacharelado ou Licenciatura é pedida pelo formulário do GRADIP; o encerramento de habilitação, por e-mail ao Serviço de Graduação. A inscrição em AEX é feita pelo Júpiter. A avaliação dos pedidos não é automática. Em [Requerimentos acadêmicos](../../etapa-05/textos/A06_REQUERIMENTOS_ACADEMICOS.md) estão as orientações por tipo de pedido.
+Para aproveitamento de estudos, encaminhe o pedido por e-mail ao Serviço de Graduação. Para registrar Atividades Acadêmicas Complementares (AAC), cadastre o pedido no Júpiter. A abertura de Bacharelado ou Licenciatura é pedida pelo formulário do GRADIP; o encerramento de habilitação, por e-mail ao Serviço de Graduação. A inscrição em Atividades Extensionistas Curriculares (AEX) é feita pelo Júpiter. A avaliação dos pedidos não é automática. Em [Requerimentos acadêmicos](../../etapa-05/textos/A06_REQUERIMENTOS_ACADEMICOS.md) estão as orientações por tipo de pedido.
 
 ### Onde solicito o Cartão USP ou BUSP?
 

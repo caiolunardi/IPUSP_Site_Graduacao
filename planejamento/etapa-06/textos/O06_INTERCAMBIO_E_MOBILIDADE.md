@@ -35,4 +35,4 @@ Se você já está no IPUSP como intercambista, solicite a inclusão ou a exclus
 
 ## Atendimento
 
-[Comissão de Cooperação Internacional do IPUSP](https://www.ip.usp.br/site/ccint/). Para assuntos de matrícula e aproveitamento após mobilidade, consulte [Requerimentos acadêmicos](../../etapa-05/textos/A06_REQUERIMENTOS_ACADEMICOS.md) e o [Serviço de Graduação](../../etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).
+Para orientações sobre intercâmbio, consulte a [Comissão de Cooperação Internacional do IPUSP](https://www.ip.usp.br/site/ccint/). Para assuntos de matrícula e aproveitamento após mobilidade, consulte [Requerimentos acadêmicos](../../etapa-05/textos/A06_REQUERIMENTOS_ACADEMICOS.md) e o [Serviço de Graduação](../../etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).

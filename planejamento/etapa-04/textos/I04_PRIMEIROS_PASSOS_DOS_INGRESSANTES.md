@@ -4,7 +4,7 @@ Boas-vindas ao Instituto de Psicologia da USP! Depois da convocação, você pre
 
 ## 1. Conclua a matrícula de ingresso
 
-Para as modalidades regulares abrangidas pelas orientações de matrícula da Pró-Reitoria de Graduação (PRG), o processo de 2027 tem duas etapas virtuais obrigatórias: pré-matrícula e efetivação de matrícula.
+Nas modalidades regulares abrangidas pelo roteiro da Pró-Reitoria de Graduação (PRG), a matrícula de ingresso em 2027 tem duas etapas virtuais obrigatórias: pré-matrícula e efetivação de matrícula.
 
 - Separe os documentos exigidos para a sua modalidade de vaga.
 - Acompanhe a convocação, envie a documentação e verifique as mensagens recebidas.

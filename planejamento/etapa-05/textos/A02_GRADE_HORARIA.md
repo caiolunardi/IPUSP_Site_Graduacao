@@ -6,7 +6,7 @@ A grade horária reúne as disciplinas e turmas oferecidas pelo Instituto em cad
 
 **[Acessar a grade horária visual](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/grade-aluno)**
 
-A grade visual organiza as disciplinas com horário fixo por dia e horário. Use a grade publicada para o semestre que pretende cursar. Se não houver oferta publicada, consulte o Júpiter. As turmas de estágio e de atividades práticas com horário variável são consultadas no Júpiter e com seus responsáveis.
+A grade visual organiza as disciplinas com horário fixo por dia e horário. Use a grade publicada para o semestre que pretende cursar. Se não houver oferta publicada, consulte o Júpiter. Confira as turmas de estágio e de atividades práticas com horário variável no Júpiter e com seus responsáveis.
 
 ## Consulte as turmas no JúpiterWeb
 

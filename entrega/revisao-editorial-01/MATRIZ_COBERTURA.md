@@ -1,0 +1,47 @@
+# Matriz de cobertura — IPUSP-SITE-REV-EDITORIAL-01
+
+**Data:** 26/12/2026. **Base:** `b6e38fc2e8bbf7d1ccb4e91d31e5bc31a0f7d1ca`.
+
+37 páginas lidas integralmente: 35 candidatas avaliadas editorialmente (20 alteradas e 15 mantidas) e duas retidas, lidas sem intervenção. “Revisada” descreve a atividade editorial; não significa aprovação institucional ou liberação para publicação. As pendências são relacionadas no [registro separado](PENDENCIAS_HUMANAS.md).
+
+| ID | Página | Leitura integral | Avaliação editorial | Intervenção | Registro individual |
+| --- | --- | --- | --- | --- | --- |
+| C01 | [Apresentação](../../planejamento/etapa-04/textos/C01_APRESENTACAO.md) | Sim | Revisada | Mantida | A apresentação já distingue regime, duração, formação e oportunidades; não exigiu intervenção. |
+| C02 | [Formação e habilitações](../../planejamento/etapa-04/textos/C02_FORMACAO_E_HABILITACOES.md) | Sim | Revisada | Alterada | Construção sobre o diploma de Bacharel e orientação de abertura tornadas mais naturais; tabela de duração preservada. |
+| C03 | [Estrutura curricular e disciplinas](../../planejamento/etapa-04/textos/C03_ESTRUTURA_CURRICULAR_E_DISCIPLINAS.md) | Sim | Revisada | Mantida | Mantida a página de referência curricular, inclusive ressalvas, links de PPPs e encaminhamento da matriz 47013-100; pendências H01–H02. |
+| I01 | [Formas de ingresso](../../planejamento/etapa-04/textos/I01_FORMAS_DE_INGRESSO.md) | Sim | Revisada | Mantida | Seleções e públicos bem diferenciados, com remissões úteis; sem alteração. |
+| I02 | [Transferência interna e externa](../../planejamento/etapa-04/textos/I02_TRANSFERENCIA_INTERNA_E_EXTERNA.md) | Sim | Revisada | Mantida | Condições do edital de 2027 e limites da transferência externa já claros; sem alteração. |
+| I03 | [Estudante especial](../../planejamento/etapa-04/textos/I03_ESTUDANTE_ESPECIAL.md) | Sim | Revisada | Mantida | Resposta curta e suficiente sobre especial e ouvinte; sem alteração. |
+| I04 | [Primeiros passos dos ingressantes](../../planejamento/etapa-04/textos/I04_PRIMEIROS_PASSOS_DOS_INGRESSANTES.md) | Sim | Revisada | Alterada | Abertura do roteiro de matrícula simplificada, preservando as modalidades abrangidas e as duas etapas obrigatórias. |
+| A01 | [Calendário acadêmico](../../planejamento/etapa-05/textos/A01_CALENDARIO_ACADEMICO.md) | Sim | Revisada | Alterada | Rótulo de reativação mais descritivo, formulação de divulgação e subtítulo dos calendários ajustados; datas preservadas. |
+| A02 | [Grade horária](../../planejamento/etapa-05/textos/A02_GRADE_HORARIA.md) | Sim | Revisada | Alterada | Orientação de consulta às turmas de horário variável tornada direta; fontes e ressalvas de oferta preservadas. |
+| A03 | [Matrícula e retificação](../../planejamento/etapa-05/textos/A03_MATRICULA_E_RETIFICACAO.md) | Sim | Revisada | Mantida | Sequência de matrícula, requerimento, retificação e confirmação já didática; sem alteração. |
+| A04 | [Exclusão e trancamentos](../../planejamento/etapa-05/textos/A04_EXCLUSAO_E_TRANCAMENTOS.md) | Sim | Revisada | Alterada | Preenchido apenas o cabeçalho da primeira coluna; regras, exceções e canais mantidos. |
+| A05 | [Cancelamento, reativação e retorno](../../planejamento/etapa-05/textos/A05_CANCELAMENTO_REATIVACAO_E_RETORNO.md) | Sim | Revisada | Alterada | Abertura passa diretamente à distinção entre reativação e retorno; requisitos e exceções mantidos. |
+| A06 | [Requerimentos acadêmicos](../../planejamento/etapa-05/textos/A06_REQUERIMENTOS_ACADEMICOS.md) | Sim | Revisada | Alterada | Precisados os semestres de abertura e o rótulo de AEX; remissão às habilitações mais natural; requisitos mantidos. |
+| A07 | [Créditos e acompanhamento curricular](../../planejamento/etapa-05/textos/A07_CREDITOS_E_ACOMPANHAMENTO_CURRICULAR.md) | Sim | Revisada | Alterada | Siglas e rótulo de período ideal esclarecidos; redação de aprovação/recuperação ajustada, preservando notas, frequência, unidades e demais regras. |
+| A08 | [Portal GRADIP e sistemas USP](../../planejamento/etapa-05/textos/A08_PORTAL_GRADIP_E_SISTEMAS_USP.md) | Sim | Revisada | Alterada | Consulta a protocolos anteriores explicitada; dois links de orientação passam a distinguir grade e contagem. |
+| O01 | [Estágios curriculares](../../planejamento/etapa-06/textos/O01_ESTAGIOS_CURRICULARES.md) | Sim | Revisada | Alterada | Relação entre carga horária de estágio e disciplinas expressa com mais precisão; sem acrescentar horas. |
+| O02 | [Estágios não obrigatórios](../../planejamento/etapa-06/textos/O02_ESTAGIOS_NAO_OBRIGATORIOS.md) | Sim | Retida; leitura de contexto | Retida e intacta | Lida integralmente para contexto. Minuta retida, sem edição ou liberação; H09. |
+| O03 | [Iniciação científica](../../planejamento/etapa-06/textos/O03_INICIACAO_CIENTIFICA.md) | Sim | Revisada | Mantida | Distinção entre IC opcional e disciplinas de pesquisa por currículo já adequada; sem alteração. |
+| O04 | [Extensão universitária](../../planejamento/etapa-06/textos/O04_EXTENSAO_UNIVERSITARIA.md) | Sim | Revisada | Mantida | Roteiro de AEX e distinção de AAC preservados; vigência operacional continua em H06. |
+| O05 | [Monitoria e tutoria](../../planejamento/etapa-06/textos/O05_MONITORIA_E_TUTORIA.md) | Sim | Revisada | Alterada | Frase do PEEG completada e atividade do PAP expressa como apoio pedagógico; público e dedicação mantidos. |
+| O06 | [Intercâmbio e mobilidade](../../planejamento/etapa-06/textos/O06_INTERCAMBIO_E_MOBILIDADE.md) | Sim | Revisada | Alterada | Link da CCInt integrado à frase de atendimento; escopos de mobilidade e matrícula preservados. |
+| O07 | [Bolsas de formação](../../planejamento/etapa-06/textos/O07_BOLSAS_DE_FORMACAO.md) | Sim | Revisada | Alterada | Distinção entre auxílio socioeconômico e bolsa de projeto tornada mais direta. |
+| V01 | [Apoio à permanência e acessibilidade](../../planejamento/etapa-06/textos/V01_APOIO_A_PERMANENCIA_E_ACESSIBILIDADE.md) | Sim | Revisada | Mantida | Encaminhamentos de permanência, acessibilidade e acolhimento já claros e respeitosos; sem alteração. |
+| V02 | [Vida universitária e participação estudantil](../../planejamento/etapa-06/textos/V02_VIDA_UNIVERSITARIA_E_PARTICIPACAO_ESTUDANTIL.md) | Sim | Revisada | Mantida | Apresentação concisa das iniciativas, sem generalizações adicionais; sem alteração. |
+| V03 | [Cartão USP e BUSP](../../planejamento/etapa-06/textos/V03_CARTAO_USP_E_BUSP.md) | Sim | Revisada | Alterada | Retirada repetição de 'cartão'; avaliação, recolhimento, pedido, horário e custos mantidos. |
+| V04 | [Biblioteca e recursos de estudo](../../planejamento/etapa-06/textos/V04_BIBLIOTECA_E_RECURSOS_DE_ESTUDO.md) | Sim | Revisada | Mantida | Roteiro de senha específica da Pró-Aluno e fontes já compreensíveis; sem alteração. |
+| D01 | [Conclusão e colação de grau](../../planejamento/etapa-07/textos/D01_CONCLUSAO_E_COLACAO_DE_GRAU.md) | Sim | Revisada | Alterada | Precisados conferência de requisitos e dados cadastrais; regência de comparecer corrigida. Pedido único e documentos mantidos. |
+| D02 | [Diplomas](../../planejamento/etapa-07/textos/D02_DIPLOMAS.md) | Sim | Revisada | Alterada | Retirada repetição de código/QR Code no mesmo item; distinções XML/RVD, legado, autenticidade e segunda via preservadas. |
+| D03 | [Egressos](../../planejamento/etapa-07/textos/D03_EGRESSOS.md) | Sim | Revisada | Mantida | Encaminha egressos aos serviços sem copiar procedimentos; sem alteração. |
+| S01 | [Serviço de Graduação e documentos](../../planejamento/etapa-05/textos/S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md) | Sim | Revisada | Alterada | Regência de precisar corrigida; envio de documentos e pedido de emissão mais claramente distintos; contatos e prazos mantidos. |
+| S02 | [Normas e documentos de referência](../../planejamento/etapa-05/textos/S02_NORMAS_E_DOCUMENTOS_DE_REFERENCIA.md) | Sim | Revisada | Mantida | Índice de normas com rótulos suficientemente descritivos; sem alteração. |
+| S03 | [Gestão do curso e demais colegiados](../../planejamento/etapa-05/textos/S03_GESTAO_DO_CURSO_E_DEMAIS_COLEGIADOS.md) | Sim | Revisada | Alterada | Frase de encaminhamento à PRG completada; atribuições e demais referências preservadas. |
+| S04 | [Perguntas frequentes](../../planejamento/etapa-08/textos/S04_PERGUNTAS_FREQUENTES.md) | Sim | Revisada | Alterada | Siglas AAC e AEX explicadas na primeira ocorrência; respostas e encaminhamentos preservados. |
+| S05 | [Editais e avisos](../../planejamento/etapa-08/textos/S05_EDITAIS_E_AVISOS.md) | Sim | Revisada | Alterada | Redação de divulgação do formulário e remissão às datas ajustadas; edição, datas e marca de atualização de 24/12 preservadas. |
+| S06 | [Sobre a Comissão de Graduação](../../planejamento/etapa-05/textos/S06_SOBRE_A_COMISSAO_DE_GRADUACAO.md) | Sim | Revisada | Mantida | Apresentação institucional da CG já sóbria e suficiente; sem alteração. |
+| S07 | [Comunicados e deliberações da CG](../../planejamento/etapa-05/textos/S07_COMUNICADOS_E_DELIBERACOES_DA_CG.md) | Sim | Retida; leitura de contexto | Retida e intacta | Lida integralmente para contexto. Minuta retida, sem edição ou liberação; H09. |
+| G00 | [Graduação](../../planejamento/etapa-08/textos/G00_GRADUACAO.md) | Sim | Revisada | Mantida | Entrada e atalhos relidos transversalmente; seleção, ordem, hierarquia e destinos mantidos. |
+
+As intervenções estão descritas integralmente no [relatório](RELATORIO.md); a comparação estrutural e de preservação está em [Verificações](VERIFICACOES.md). O02/S07 conservam os mesmos bytes da referência.

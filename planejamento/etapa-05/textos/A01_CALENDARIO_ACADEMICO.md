@@ -22,13 +22,13 @@ A primeira interação para o primeiro semestre de 2028 será de 29 de novembro 
 
 ## Prazos do IPUSP
 
-- **Reativação depois de trancamento total:** até uma semana antes da primeira interação. A data exata de cada período será divulgada pelo Serviço de Graduação. Veja [como pedir](A05_CANCELAMENTO_REATIVACAO_E_RETORNO.md).
-- **Exclusão de disciplinas pelo GRADIP:** depois do período do Júpiter, o Serviço de Graduação abre um período complementar. As datas saem em [Editais e avisos](../../etapa-08/textos/S05_EDITAIS_E_AVISOS.md).
+- **Reativação depois de trancamento total:** até uma semana antes da primeira interação. A data exata de cada período será divulgada pelo Serviço de Graduação. Veja [como pedir a reativação](A05_CANCELAMENTO_REATIVACAO_E_RETORNO.md).
+- **Exclusão de disciplinas pelo GRADIP:** depois do período do Júpiter, o Serviço de Graduação abre um período complementar. As datas são divulgadas em [Editais e avisos](../../etapa-08/textos/S05_EDITAIS_E_AVISOS.md).
 - **Trancamento total:** pode ser pedido o ano todo. Veja os requisitos em [Exclusão e trancamentos](A04_EXCLUSAO_E_TRANCAMENTOS.md).
 
 Quem vai ingressar ou pedir transferência segue as datas do edital do processo. Veja [Formas de ingresso](../../etapa-04/textos/I01_FORMAS_DE_INGRESSO.md) e [Transferência interna e externa](../../etapa-04/textos/I02_TRANSFERENCIA_INTERNA_E_EXTERNA.md).
 
-## Outros anos
+## Calendários no JúpiterWeb
 
 - [Calendário de 2027 no JúpiterWeb](https://uspdigital.usp.br/jupiterweb/jupArquivosPublicos.jsp?anoprg=2027&codmnu=6863&tiparq=9)
 - [Calendário de 2026 no JúpiterWeb](https://uspdigital.usp.br/jupiterweb/jupArquivosPublicos.jsp?anoprg=2026&codmnu=7920&tiparq=8)

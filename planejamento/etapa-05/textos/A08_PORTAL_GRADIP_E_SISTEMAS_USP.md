@@ -17,12 +17,12 @@ Para fazer um pedido, entre com o seu **e-mail USP**, pelo botão do Google. Se 
 | Colação de grau | [Conclusão e colação de grau](../../etapa-07/textos/D01_CONCLUSAO_E_COLACAO_DE_GRAU.md) |
 | Segunda via do BUSP por perda, roubo ou furto | [Cartão USP e BUSP](../../etapa-06/textos/V03_CARTAO_USP_E_BUSP.md) |
 
-Depois de enviar, acompanhe em "Meus pedidos", no próprio portal. Se você tem um protocolo antigo, de antes do novo portal, pergunte por ele ao Serviço de Graduação.
+Depois de enviar, acompanhe em "Meus pedidos", no próprio portal. Se você tem um protocolo anterior ao novo portal, entre em contato com o Serviço de Graduação para consultar o pedido.
 
 Ferramentas de consulta:
 
-- [Grade horária visual](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/grade-aluno). Veja [como usar](A02_GRADE_HORARIA.md).
-- [Contagem de créditos](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/contagem-creditos), para o currículo 47012. Veja [como usar](A07_CREDITOS_E_ACOMPANHAMENTO_CURRICULAR.md).
+- [Grade horária visual](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/grade-aluno). Veja [como consultar a grade](A02_GRADE_HORARIA.md).
+- [Contagem de créditos](https://gradip-plataforma-beta.gradip-usp.workers.dev/#/aluno/contagem-creditos), para o currículo 47012. Veja [como fazer a contagem](A07_CREDITOS_E_ACOMPANHAMENTO_CURRICULAR.md).
 
 ## JúpiterWeb
 

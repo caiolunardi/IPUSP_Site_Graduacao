@@ -20,6 +20,6 @@ O Conselho Acadêmico reúne a Direção e as comissões do Instituto para trata
 
 ## Pró-Reitoria de Graduação
 
-[Acessar a Pró-Reitoria de Graduação da USP](https://prg.usp.br/) para informações e orientações gerais sobre a graduação na Universidade.
+Consulte a [Pró-Reitoria de Graduação da USP](https://prg.usp.br/) para informações e orientações gerais sobre a graduação na Universidade.
 
 Para dúvidas ou pedidos relativos à sua situação acadêmica, procure o [Serviço de Graduação](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).

@@ -1,6 +1,6 @@
 # Estágios curriculares
 
-As três habilitações exigem estágios curriculares supervisionados. As horas podem estar em disciplinas obrigatórias e optativas, conforme a matriz e os requisitos de cada habilitação.
+As três habilitações exigem estágios curriculares supervisionados. A carga horária pode ser cumprida em disciplinas obrigatórias e optativas, conforme a matriz e os requisitos de cada habilitação.
 
 ## Como identificar os estágios da sua formação
 

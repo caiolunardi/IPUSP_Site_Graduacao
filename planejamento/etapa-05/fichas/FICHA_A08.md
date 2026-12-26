@@ -37,8 +37,8 @@ Em 24/12/2026, os endereços específicos foram indicados pelo Serviço de Gradu
 | Requerimentos acadêmicos | A06 |
 | Conclusão e colação de grau | D01 |
 | Cartão USP e BUSP | V03 |
-| como usar | A02 |
-| como usar | A07 |
+| como consultar a grade | A02 |
+| como fazer a contagem | A07 |
 
 ## Pendências antes de aprovar
 

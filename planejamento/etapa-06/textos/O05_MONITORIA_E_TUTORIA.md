@@ -14,13 +14,13 @@ O edital informa os documentos, prazos e critérios de seleção. O formulário 
 
 ## Programa de Estímulo ao Ensino de Graduação (PEEG)
 
-Programa da Pró-Reitoria de Graduação (PRG) que oferece atividades supervisionadas vinculadas a disciplinas de graduação. A seleção ocorre por edital próprio, distinto da Monitoria IPUSP.
+O PEEG, da Pró-Reitoria de Graduação (PRG), oferece atividades supervisionadas vinculadas a disciplinas de graduação. A seleção ocorre por edital próprio, distinto da Monitoria IPUSP.
 
 [Consultar o PEEG na PRG](https://prg.usp.br/alunos-2/programas-especiais-2/programa-de-estimulo-ao-ensino-de-graduacao-peeg/).
 
 ## Programa de Apoio Pedagógico (PAP) — Tutoria
 
-O PAP–Tutoria oferece atividades pedagógicas junto a colegas, planejadas com o docente orientador. O edital de 2027/1 destina-se a estudantes a partir do segundo ano de graduação, com dedicação de dez horas por semana.
+O PAP–Tutoria oferece atividades de apoio pedagógico a colegas, planejadas com o docente orientador. O edital de 2027/1 destina-se a estudantes a partir do segundo ano de graduação, com dedicação de dez horas por semana.
 
 [Consultar o PAP–Tutoria na PRG](https://prg.usp.br/programa-de-apoio-pedagogico-pap-tutoria-2/).
 
