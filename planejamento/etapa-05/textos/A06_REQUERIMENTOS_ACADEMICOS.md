@@ -4,9 +4,9 @@ Cada pedido tem um canal. Encontre o seu na tabela e veja abaixo o que preparar.
 
 | O que você precisa | Onde pedir |
 | --- | --- |
-| Aproveitar disciplinas já cursadas | E-mail [gradip@usp.br](mailto:gradip@usp.br) |
+| Aproveitar disciplinas já cursadas | [Portal GRADIP](https://gradip-plataforma-beta.gradip-usp.workers.dev/) — solicitações diversas |
 | Abrir Bacharelado ou Licenciatura | [Portal GRADIP](https://gradip-plataforma-beta.gradip-usp.workers.dev/) |
-| Encerrar uma habilitação | E-mail [gradip@usp.br](mailto:gradip@usp.br) |
+| Encerrar uma habilitação | [Portal GRADIP](https://gradip-plataforma-beta.gradip-usp.workers.dev/) — solicitações diversas |
 | Registrar atividades complementares (AAC) | [JúpiterWeb](https://uspdigital.usp.br/jupiterweb/) |
 | Participar de extensão (AEX) | JúpiterWeb; [roteiro de inscrição em AEX](../../etapa-06/textos/O04_EXTENSAO_UNIVERSITARIA.md) |
 | Incluir disciplinas ou retificar matrícula | [Matrícula e retificação](A03_MATRICULA_E_RETIFICACAO.md) |
@@ -24,7 +24,7 @@ Para preparar o pedido, reúna:
 - o programa de cada disciplina cursada;
 - a indicação da disciplina do IPUSP que você quer dispensar com cada uma delas.
 
-Escreva para [gradip@usp.br](mailto:gradip@usp.br) para receber instruções sobre o envio. O órgão responsável pela disciplina manifesta-se e a Comissão de Graduação homologa o pedido. Disciplinas feitas fora da USP podem cobrir até dois terços dos créditos do currículo.
+Registre o pedido no Portal GRADIP, na opção de solicitações diversas, para receber instruções sobre o envio. O órgão responsável pela disciplina manifesta-se e a Comissão de Graduação homologa o pedido. Disciplinas feitas fora da USP podem cobrir até dois terços dos créditos do currículo.
 
 ## Abertura de habilitação
 
@@ -49,4 +49,4 @@ Para questões sobre a Prática como Componente Curricular (PCC), consulte a mat
 
 ## Acompanhe a resposta
 
-Guarde o protocolo ou o e-mail enviado. Os pedidos feitos no GRADIP aparecem em "Meus pedidos". Se o seu caso não está nesta página, fale com o [Serviço de Graduação](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).
+Guarde o protocolo e acompanhe o pedido no GRADIP. Se o seu caso não tem formulário próprio, use a opção de solicitações diversas. Em caso de dificuldade de acesso, fale com o [Serviço de Graduação](S01_SERVICO_DE_GRADUACAO_E_DOCUMENTOS.md).
