@@ -13,7 +13,7 @@
 
 ## Fontes e verificação
 
-Página de produção acessada: informa atendimento 14h–18h desde 09/02/2026, sala 14, CEP, telefone e e-mail; prazos 5/20 dias, início no primeiro dia útil seguinte. Prévia traz horário anterior (10h–12h/14h–16h). A fonte apresenta erro “22ª via” de histórico final e duplica nota de prazo; a minuta sintetiza sem replicar o erro. Confirmar distinção histórico final limpo/completo, regular ou não formado, dados solicitados e canais. Não reproduzir lista de pessoas sem validar composição atual.
+Página de produção acessada: informa atendimento 14h–18h desde 09/02/2026, sala 14, CEP, telefone e e-mail; prazos 5/20 dias, início no primeiro dia útil seguinte. Prévia traz horário anterior (10h–12h/14h–16h). A fonte apresenta erro “22ª via” de histórico final e duplica nota de prazo; a minuta sintetiza sem replicar o erro. Confirmar distinção histórico final limpo/completo, regular ou não formado, dados solicitados e canais. A composição atual foi confirmada pelo responsável em 26/12/2026; publicar somente os nomes e os contatos das áreas, sem fotografias ou endereços individuais.
 
 - [Atendimento público do IPUSP](https://www.ip.usp.br/site/secretaria-de-graduacao/)
 - [JúpiterWeb](https://uspdigital.usp.br/jupiterweb/)
@@ -30,7 +30,7 @@ Página de produção acessada: informa atendimento 14h–18h desde 09/02/2026, 
 
 ## Pendências antes de aprovar
 
-Horários (presencial das 14h às 18h; WhatsApp em horário comercial), endereço completo, telefone/e-mail e WhatsApp institucional confirmados pelo responsável em 24/12/2026. WhatsApp é o canal preferencial para dúvidas e orientações; requerimentos formais seguem o procedimento próprio. Prazos da tabela (inclusive início da contagem no primeiro dia útil seguinte) e canal de solicitação de documentos por e-mail confirmados pelo responsável em 24/12/2026. Confirmar identificação, formatos e composição da equipe; nomes completos e funções aguardam informação do responsável.
+Horários (presencial das 14h às 18h; WhatsApp em horário comercial), endereço completo, telefone/e-mail e WhatsApp institucional confirmados pelo responsável em 24/12/2026. WhatsApp é o canal preferencial para dúvidas e orientações; requerimentos formais seguem o procedimento próprio. Prazos da tabela (inclusive início da contagem no primeiro dia útil seguinte) e canal de solicitação de documentos por e-mail confirmados pelo responsável em 24/12/2026. Confirmar identificação e formatos específicos dos pedidos. Composição e contatos institucionais da equipe confirmados em 26/12/2026.
 
 ## Inserção e manutenção
 
@@ -40,6 +40,8 @@ Usar o título como título nativo WordPress, subtítulos hierárquicos, listas 
 
 ### Condição específica desta revisão
 
-Endereço Bloco G, 1º andar, sala 14 e horário presencial das 14h às 18h ratificados pelo Serviço de Graduação. O modelo de atendimento online do antigo Painel de Solicitações (arquivo PainelAtendimento.html e configuração ATENDIMENTO_ONLINE) foi usado como referência de redação e do número internacional, sem fixar o horário antigo de 9h–17h. Em 24/12/2026 o responsável confirmou atendimento pelo WhatsApp em horário comercial, distinto do balcão. Confirmada a preferência por atendimento via mensagens e o atalho da página inicial. Não há aprovação integral da página: identificação, formatos e equipe seguem pendentes. Um canal futuro de chamados só deverá substituir o e-mail após implantação e validação do novo fluxo.
+Endereço Bloco G, 1º andar, sala 14 e horário presencial das 14h às 18h ratificados pelo Serviço de Graduação. O modelo de atendimento online do antigo Painel de Solicitações (arquivo PainelAtendimento.html e configuração ATENDIMENTO_ONLINE) foi usado como referência de redação e do número internacional, sem fixar o horário antigo de 9h–17h. Em 24/12/2026 o responsável confirmou atendimento pelo WhatsApp em horário comercial, distinto do balcão. Confirmada a preferência por atendimento via mensagens e o atalho da página inicial. Não há aprovação integral da página: identificação e formatos seguem pendentes; a composição da equipe foi confirmada em 26/12/2026. Um canal futuro de chamados só deverá substituir o e-mail após implantação e validação do novo fluxo.
 
-**Revisão editorial AUD-02 (24/12/2026):** Orientação contra envio de atestado médico pelo WhatsApp; e-mail para orientações sobre certificado, sem prometer emissão imediata. O02 remete à página atual da área; equipe ainda pendente. A página permanece em revisão; nenhuma liberação de produção ocorreu.
+**Revisão editorial AUD-02 (24/12/2026):** Orientação contra envio de atestado médico pelo WhatsApp; e-mail para orientações sobre certificado, sem prometer emissão imediata. O02 remete à página atual da área; a equipe, então pendente, foi confirmada no complemento de 26/12/2026. A página permanece em revisão; nenhuma liberação de produção ocorreu.
+
+**Complemento de 26/12/2026:** Caio Lunardi, Claudio Watanabe e Vinicius Baruel Santiago utilizam os canais coletivos do Serviço de Graduação: +55 (11) 3091-4177 e [gradip@usp.br](mailto:gradip@usp.br). Rosiani Pereira da Silva integra o Serviço de Graduação e atende estágios não obrigatórios pelos canais específicos: +55 (11) 2648-1168 e [estagiosip@usp.br](mailto:estagiosip@usp.br). Os nomes foram conferidos nas referências fornecidas pelo responsável; os contatos e o vínculo atual foram informados por ele. Não reproduzir as fotografias, cargos individuais ou e-mails pessoais. Esta confirmação não libera a minuta O02 nem equivale a aceite integral de S01.

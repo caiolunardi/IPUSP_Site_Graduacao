@@ -2,7 +2,7 @@
 
 O estágio não obrigatório é uma atividade opcional de formação. Para realizá-lo fora ou dentro da USP, o estudante precisa estar regularmente matriculado e seguir o procedimento de formalização do Instituto.
 
-**Não inicie as atividades antes da formalização do estágio.** Em caso de dúvidas, contate a Área de Estágios não obrigatórios pelo e-mail [estagiosip@usp.br](mailto:estagiosip@usp.br).
+**Não inicie as atividades antes da formalização do estágio.** Em caso de dúvidas, contate a Área de Estágios não obrigatórios pelo telefone (11) 2648-1168 ou pelo e-mail [estagiosip@usp.br](mailto:estagiosip@usp.br).
 
 ## Antes de solicitar
 
