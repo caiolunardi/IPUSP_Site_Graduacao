@@ -65,7 +65,7 @@
 | PEND-06 | Disponibilizar PPPs em versões públicas oficialmente autorizadas. Não anexar cópias de trabalho. |
 | PEND-07 | Transferência externa: não tratar edição antiga como processo aberto. |
 | PEND-08 | Segunda via de diploma: contato inicial por e-mail confirmado em 24/12/2026; validar taxa e instrução antes do pagamento. |
-| PEND-09 | Atendimento: conferir endereço, horários, prazos, equipe e contatos. |
+| PEND-09 | Atendimento: endereço, horários, prazos e canais confirmados em 24/12/2026; nomes da equipe e canais específicos de Estágios confirmados em 26/12/2026. Confirmar identificação e formatos específicos; aceite integral da página ainda pendente. |
 | PEND-10 | Acervo de egressos: tratar guarda e publicação autorizada sem reproduzir dados nominais. |
 | SUSP-01 | Não concluído: revisar em navegador o conteúdo efetivamente apresentado na grade, com dados autorizados. |
 | SUSP-02 | Revalidar destinos externos na implantação, incluindo os 503 anteriores e a rota de revalidação de diplomas. |
