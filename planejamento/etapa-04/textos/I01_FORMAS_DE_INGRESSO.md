@@ -1,6 +1,6 @@
 # Formas de ingresso
 
-O curso de Psicologia do IPUSP é gratuito. O ingresso regular ocorre pela Formação de Psicólogo, por meio do Vestibular FUVEST, do ENEM-USP ou do Provão Paulista Seriado. Cada processo tem edital e calendário próprios.
+O curso de Psicologia do IPUSP é gratuito. O ingresso ocorre pela Formação de Psicólogo. As vagas regulares são oferecidas pelo Vestibular FUVEST, pelo ENEM-USP e pelo Provão Paulista Seriado. Também há processos seletivos para vagas adicionais. Cada processo tem edital e calendário próprios.
 
 ## Processos de seleção
 
@@ -22,9 +22,17 @@ Modalidade de ingresso vinculada ao Provão Paulista Seriado do Ensino Médio, s
 
 [Consultar os processos do Provão Paulista — FUVEST](https://www.fuvest.br/acervo-provao-paulista/)
 
-## Ações afirmativas e outras modalidades
+### Competições do Conhecimento (olimpíadas)
 
-As reservas de vagas e os documentos exigidos dependem do processo seletivo. Outras modalidades, como o ingresso por competições do conhecimento, dependem da oferta de vagas para Psicologia na edição.
+Essa modalidade destina-se a candidatos premiados, durante o Ensino Médio, em olimpíadas científicas e outras competições aceitas pela USP. A classificação leva em conta a pontuação das premiações comprovadas, conforme o edital. As vagas são adicionais às dos processos regulares e a oferta pode variar a cada edição.
+
+Para ingresso em 2027, o IPUSP oferece uma vaga em Psicologia, com pontuação mínima de 2 pontos. Atingir essa pontuação não garante a vaga. As inscrições são realizadas pela FUVEST, que também divulga os resultados e as convocações.
+
+[Consultar o edital de Competições do Conhecimento 2027 (PDF)](https://www.fuvest.br/wp-content/uploads/olimpiadas2027-resolucao.pdf)
+
+## Ações afirmativas
+
+As reservas de vagas e os documentos exigidos dependem do processo seletivo.
 
 [Consultar orientações de matrícula e ingresso da USP para 2027](https://prg.usp.br/instrucoes-para-matricula-2027/)
 

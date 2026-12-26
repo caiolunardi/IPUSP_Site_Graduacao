@@ -154,3 +154,11 @@ V03 passa a ligar diretamente ao [Portal GRADIP](https://gradip-plataforma-beta.
 ## Candidata pós-AUD-02 (24/12/2026)
 
 Conferidos estruturalmente os 37 textos de trabalho, incluindo duas minutas retidas: 200 ocorrências de links relativos válidos, 112 endereços HTTPS distintos e 3 destinos mailto distintos. A parte ativa contém 35 páginas; nenhum link relativo aponta a O02 ou S07. O02 aponta à página institucional anterior, consultada diretamente. Foram retirados os seis links de vídeo até a autorização, e o endereço 47013-100 com identificação divergente; os links externos novos foram verificados em fonte oficial quando acessíveis. O PDF de AEX oficial abriu e confirma o Júpiter; as normas de exercícios domiciliares e revisão de provas foram localizadas nas versões atuais; o horário ENEM-USP foi conferido em indexação FUVEST. O endereço alternativo MEC apresentou desafio, por isso não substitui automaticamente o anterior. Não houve nova varredura HTTP integral, autenticação nem testes de serviço. Conferir links no lançamento.
+
+## Complemento de 26/12/2026 — ingresso por Competições do Conhecimento
+
+| Página(s) | URL | Evidência | Observação |
+| --- | --- | --- | --- |
+| I01, S05 | [Edital PRG/DIVACAD nº 1/2026 (PDF)](https://www.fuvest.br/wp-content/uploads/olimpiadas2027-resolucao.pdf) | Conteúdo integral indexado pela fonte oficial FUVEST, consultado em 26/12/2026; abertura direta da URL sem fragmento não confirmada | Publicação no DOE de 16/12/2026; código de autenticidade 2026.12.15.1.3.42.1.4.2.6.2361595. Anexos I e IV: IP, uma vaga, mínimo de 2 pontos. Item 2.1 e anexo III: inscrições das 8h de 04/01 às 12h de 15/01/2027. Reconferir o acesso direto e retificações antes da implantação. |
+
+A [Resolução USP nº 8815/2025 consolidada](https://leginf.usp.br/resolucoes/resolucao-no-8815-de-03-de-junho-de-2025-copy-2/) também foi aberta e conferida; a referência fica na ficha editorial de I01. Este complemento registra apenas o novo destino externo dos textos públicos; não refaz nem altera as contagens históricas das verificações anteriores.

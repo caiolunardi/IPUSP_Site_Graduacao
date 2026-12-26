@@ -2,7 +2,7 @@
 
 Inscrições e prazos de interesse de candidatos e estudantes de graduação. As condições completas estão nos respectivos editais.
 
-**Atualizado em 24 de dezembro de 2026.**
+**Atualizado em 26 de dezembro de 2026.**
 
 ## Para entrar no curso
 
@@ -10,6 +10,7 @@ Inscrições e prazos de interesse de candidatos e estudantes de graduação. As
 | --- | --- | --- |
 | Transferência interna para o IPUSP | Até 5 de janeiro de 2027, às 12h. Prova online em 17 de janeiro, às 9h. | [Inscrição na FUVEST](https://www.fuvest.br/transferencia-ipusp/) e [edital IP/ATAC 43/2026 (PDF)](https://www.ip.usp.br/site/wp-content/uploads/2026/12/Edital-Transferencia-Interna-IP.pdf) |
 | ENEM-USP 2027 | Até 8 de janeiro de 2027, às 12h. | [Página do ENEM-USP](https://www.fuvest.br/enem-usp/) |
+| Competições do Conhecimento 2027 (olimpíadas) | Das 8h de 4 de janeiro às 12h de 15 de janeiro de 2027. | [Edital PRG/DIVACAD nº 1/2026 (PDF)](https://www.fuvest.br/wp-content/uploads/olimpiadas2027-resolucao.pdf); inscrição pelo site da FUVEST. |
 | Vestibular FUVEST 2027 | Inscrições encerradas. Acompanhe as chamadas. | [Página do vestibular](https://www.fuvest.br/vestibular-da-usp/) |
 
 Quem pode concorrer em cada processo está em [Formas de ingresso](../../etapa-04/textos/I01_FORMAS_DE_INGRESSO.md) e [Transferência interna e externa](../../etapa-04/textos/I02_TRANSFERENCIA_INTERNA_E_EXTERNA.md).
