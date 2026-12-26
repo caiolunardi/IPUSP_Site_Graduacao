@@ -96,7 +96,7 @@ O [inventário comparativo](../planejamento/INVENTARIO_COMPARATIVO.md) e o [regi
 
 - **C03/A06 — Licenciatura:** Manual da Licenciatura 2021 e Formulario_ATPA_2021.docx permanecem em revisão de vigência, sem link público adicional.
 - **S05/S07:** anexos somente após a área emissora confirmar edição, situação, vigência e divulgação autorizada.
-- **S01:** dados atualizados de atendimento e equipe ainda dependem do Serviço de Graduação; sem fotografia individual.
+- **S01:** dados de atendimento e composição da equipe confirmados pelo Serviço de Graduação (24 e 26/12/2026); publicar somente nomes e contatos institucionais. Não reproduzir fotografias individuais nem e-mails pessoais.
 
 A [conferência de links e destinos](CONFERENCIA_LINKS.md) registra os resultados das consultas públicas; o [registro de pendências](PENDENCIAS_DE_VALIDACAO.md) conserva as decisões institucionais que ainda dependem dos responsáveis.
 **Disposição do lote inicial após AUD-02:** nenhuma imagem ou vídeo será inserido até autorização e verificação. Materiais de O02 permanecem no site atual até proposta da área, sem migração ou redirecionamento.
